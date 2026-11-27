@@ -1,0 +1,92 @@
+# IPL 2027 auction register: players named in published reports (24-25 Nov 2026), with base price in lakh where reported.
+# Sources: Yahoo Sports / The Cricket News (overseas list), India Today (Indian players), Khel Now (ex-India uncapped).
+# Format: Name|country code|base price (lakh, blank = set by the game). Scott Boland withdrew.
+Ben Stokes|ENG|200
+David Warner|AUS|200
+Jake Fraser-McGurk|AUS|200
+Jhye Richardson|AUS|200
+Mahli Beardman|AUS|200
+Spencer Johnson|AUS|200
+Jonny Bairstow|ENG|200
+Sam Billings|ENG|200
+Sonny Baker|ENG|200
+Tom Curran|ENG|200
+Adam Milne|NZ|200
+Ben Sears|NZ|200
+Bevon Jacobs|NZ|200
+Daryl Mitchell|NZ|200
+Devon Conway|NZ|200
+Rachin Ravindra|NZ|200
+Trent Boult|NZ|200
+Will O'Rourke|NZ|200
+Fazalhaq Farooqi|AFG|200
+Mujeeb Ur Rahman|AFG|200
+Rahmanullah Gurbaz|AFG|200
+Anrich Nortje|SA|200
+Gerald Coetzee|SA|200
+Matheesha Pathirana|SL|200
+Wanindu Hasaranga|SL|200
+Shai Hope|WI|200
+Shimron Hetmyer|WI|200
+Avesh Khan|IND|200
+Deepak Chahar|IND|200
+Allah Mohammad Ghazanfar|AFG|150
+Daniel Sams|AUS|150
+Riley Meredith|AUS|150
+David Wiese|NAM|150
+Rassie van der Dussen|SA|150
+Jayden Seales|WI|150
+Keemo Paul|WI|150
+Ashton Agar|AUS|125
+Billy Stanlake|AUS|125
+Kyle Mayers|WI|125
+Matthew Forde|WI|125
+Gulbadin Naib|AFG|100
+Ibrahim Zadran|AFG|100
+Mohammad Nabi|AFG|100
+Chris Lynn|AUS|100
+Matthew Kuhnemann|AUS|100
+Nikhil Chaudhary|AUS|100
+Tymal Mills|ENG|100
+Blair Tickner|NZ|100
+Matthew Fisher|NZ|100
+Nathan Smith|NZ|100
+Zak Foulkes|NZ|100
+Duan Jansen|SA|100
+Marques Ackerman|SA|100
+Matthew Breetzke|SA|100
+Ottneil Baartman|SA|100
+Charith Asalanka|SL|100
+Dushmantha Chameera|SL|100
+Kusal Mendis|SL|100
+Maheesh Theekshana|SL|100
+Sonal Dinusha|SL|100
+Andre Fletcher|WI|100
+John Campbell|WI|100
+Newman Nyamhuri|ZIM|100
+Rishad Hossain|BAN|100
+Akash Deep|IND|100
+Jaydev Unadkat|IND|100
+Tushar Deshpande|IND|100
+Umesh Yadav|IND|100
+Hasan Mahmud|BAN|
+Mahedi Hasan|BAN|
+Mohammad Rubel|BAN|
+Parvez Hossain Emon|BAN|
+Ripon Mondol|BAN|
+Saif Hassan|BAN|
+Shamim Hossain|BAN|
+Shoriful Islam|BAN|
+Tanzim Hasan Sakib|BAN|
+Taskin Ahmed|BAN|
+Towhid Hridoy|BAN|
+Ishant Sharma|IND|
+Navdeep Saini|IND|
+Mandeep Singh|IND|
+Sandeep Warrier|IND|
+Nitish Rana|IND|
+Chetan Sakariya|IND|
+Mayank Markande|IND|
+Aaryavir Sehwag|IND|30
+Mohit Ulva|IND|30
+Kavyan Patel|IND|30

@@ -21,3 +21,4 @@ Usman Khan|WK|72|5
 Hassan Nawaz|BAT|71|8
 Khushdil Shah|AR|68|50
 Iftikhar Ahmed|AR|68|52
+Ben Stokes|AR|72|68

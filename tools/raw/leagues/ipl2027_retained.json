@@ -1,0 +1,942 @@
+{
+"CSK": [
+{
+"name": "Ruturaj Gaikwad",
+"nat": "IND",
+"price": 1800
+},
+{
+"name": "Sanju Samson",
+"nat": "IND",
+"price": 1800
+},
+{
+"name": "Kartik Sharma",
+"nat": "IND",
+"price": 1420
+},
+{
+"name": "Shivam Dube",
+"nat": "IND",
+"price": 1200
+},
+{
+"name": "Noor Ahmad",
+"nat": "AFG",
+"price": 1000
+},
+{
+"name": "Liam Livingstone",
+"nat": "ENG",
+"price": 600
+},
+{
+"name": "Rahul Chahar",
+"nat": "IND",
+"price": 520
+},
+{
+"name": "Anshul Kamboj",
+"nat": "IND",
+"price": 340
+},
+{
+"name": "Jack Edwards",
+"nat": "AUS",
+"price": 300
+},
+{
+"name": "Dewald Brevis",
+"nat": "SA",
+"price": 220
+},
+{
+"name": "Gurjapneet Singh",
+"nat": "IND",
+"price": 220
+},
+{
+"name": "Akeal Hosein",
+"nat": "WIN",
+"price": 200
+},
+{
+"name": "Jamie Overton",
+"nat": "ENG",
+"price": 150
+},
+{
+"name": "Sarfaraz Khan",
+"nat": "IND",
+"price": 75
+},
+{
+"name": "Mukesh Choudhary",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Ramakrishna Ghosh",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Shreyas Gopal",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Ayush Mhatre",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Urvil Patel",
+"nat": "IND",
+"price": 30
+}
+],
+"DC": [
+{
+"name": "Axar Patel",
+"nat": "IND",
+"price": 1650
+},
+{
+"name": "Rishabh Pant",
+"nat": "IND",
+"price": 1500
+},
+{
+"name": "KL Rahul",
+"nat": "IND",
+"price": 1400
+},
+{
+"name": "Tristan Stubbs",
+"nat": "SA",
+"price": 1000
+},
+{
+"name": "Auqib Nabi",
+"nat": "IND",
+"price": 840
+},
+{
+"name": "Mukesh Kumar",
+"nat": "IND",
+"price": 800
+},
+{
+"name": "Ashutosh Sharma",
+"nat": "IND",
+"price": 380
+},
+{
+"name": "David Miller",
+"nat": "SA",
+"price": 200
+},
+{
+"name": "Kyle Jamieson",
+"nat": "NZ",
+"price": 200
+},
+{
+"name": "Lungi Ngidi",
+"nat": "SA",
+"price": 200
+},
+{
+"name": "Sameer Rizvi",
+"nat": "IND",
+"price": 95
+},
+{
+"name": "Prithvi Shaw",
+"nat": "IND",
+"price": 75
+},
+{
+"name": "Madhav Tiwari",
+"nat": "IND",
+"price": 40
+},
+{
+"name": "Zeeshan Ansari",
+"nat": "IND",
+"price": 40
+},
+{
+"name": "Tripurana Vijay",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Vipraj Nigam",
+"nat": "IND",
+"price": 30
+}
+],
+"GT": [
+{
+"name": "Rashid Khan",
+"nat": "AFG",
+"price": 1800
+},
+{
+"name": "Shubman Gill",
+"nat": "IND",
+"price": 1650
+},
+{
+"name": "Jos Buttler",
+"nat": "ENG",
+"price": 1575
+},
+{
+"name": "Mohammed Siraj",
+"nat": "IND",
+"price": 1225
+},
+{
+"name": "Kagiso Rabada",
+"nat": "SA",
+"price": 1075
+},
+{
+"name": "Prasidh Krishna",
+"nat": "IND",
+"price": 950
+},
+{
+"name": "Sai Sudharsan",
+"nat": "IND",
+"price": 850
+},
+{
+"name": "Jason Holder",
+"nat": "WIN",
+"price": 700
+},
+{
+"name": "Rahul Tewatia",
+"nat": "IND",
+"price": 400
+},
+{
+"name": "Harshal Patel",
+"nat": "IND",
+"price": 400
+},
+{
+"name": "Washington Sundar",
+"nat": "IND",
+"price": 320
+},
+{
+"name": "Sai Kishore",
+"nat": "IND",
+"price": 200
+},
+{
+"name": "Glenn Phillips",
+"nat": "NZ",
+"price": 200
+},
+{
+"name": "Tom Banton",
+"nat": "ENG",
+"price": 200
+},
+{
+"name": "Arshad Khan",
+"nat": "IND",
+"price": 130
+},
+{
+"name": "Gurnoor Brar",
+"nat": "IND",
+"price": 130
+},
+{
+"name": "Ashok Sharma",
+"nat": "IND",
+"price": 90
+},
+{
+"name": "Jayant Yadav",
+"nat": "IND",
+"price": 75
+},
+{
+"name": "Kumar Kushagra",
+"nat": "IND",
+"price": 65
+},
+{
+"name": "Anuj Rawat",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Manav Suthar",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Nishant Sindhu",
+"nat": "IND",
+"price": 30
+}
+],
+"KKR": [
+{
+"name": "Cameron Green",
+"nat": "AUS",
+"price": 2520
+},
+{
+"name": "Rinku Singh",
+"nat": "IND",
+"price": 1300
+},
+{
+"name": "Sunil Narine",
+"nat": "WIN",
+"price": 1200
+},
+{
+"name": "Varun Chakravarthy",
+"nat": "IND",
+"price": 1200
+},
+{
+"name": "Harshit Rana",
+"nat": "IND",
+"price": 400
+},
+{
+"name": "Ramandeep Singh",
+"nat": "IND",
+"price": 400
+},
+{
+"name": "Angkrish Raghuvanshi",
+"nat": "IND",
+"price": 300
+},
+{
+"name": "Finn Allen",
+"nat": "NZ",
+"price": 200
+},
+{
+"name": "Tim Seifert",
+"nat": "NZ",
+"price": 150
+},
+{
+"name": "Vaibhav Arora",
+"nat": "IND",
+"price": 180
+},
+{
+"name": "Rovman Powell",
+"nat": "WIN",
+"price": 150
+},
+{
+"name": "Manish Pandey",
+"nat": "IND",
+"price": 75
+},
+{
+"name": "Anukul Roy",
+"nat": "IND",
+"price": 40
+},
+{
+"name": "Kartik Tyagi",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Prashant Solanki",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Sarthak Ranjan",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Saurabh Dubey",
+"nat": "IND",
+"price": 30
+}
+],
+"LSG": [
+{
+"name": "Nicholas Pooran",
+"nat": "WIN",
+"price": 2100
+},
+{
+"name": "Kuldeep Yadav",
+"nat": "IND",
+"price": 1350
+},
+{
+"name": "Mayank Yadav",
+"nat": "IND",
+"price": 1100
+},
+{
+"name": "Josh Inglis",
+"nat": "AUS",
+"price": 860
+},
+{
+"name": "Abdul Samad",
+"nat": "IND",
+"price": 420
+},
+{
+"name": "Ayush Badoni",
+"nat": "IND",
+"price": 400
+},
+{
+"name": "Mohsin Khan",
+"nat": "IND",
+"price": 400
+},
+{
+"name": "Mitchell Marsh",
+"nat": "AUS",
+"price": 340
+},
+{
+"name": "Mukul Choudhary",
+"nat": "IND",
+"price": 260
+},
+{
+"name": "Shahbaz Ahmed",
+"nat": "IND",
+"price": 240
+},
+{
+"name": "Sam Curran",
+"nat": "ENG",
+"price": 240
+},
+{
+"name": "Akshat Raghuwanshi",
+"nat": "IND",
+"price": 220
+},
+{
+"name": "Aiden Markram",
+"nat": "SA",
+"price": 200
+},
+{
+"name": "Akash Singh",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Arjun Tendulkar",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Arshin Kulkarni",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Digvesh Rathi",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Prince Yadav",
+"nat": "IND",
+"price": 30
+}
+],
+"MI": [
+{
+"name": "Jasprit Bumrah",
+"nat": "IND",
+"price": 1800
+},
+{
+"name": "Arshdeep Singh",
+"nat": "IND",
+"price": 1800
+},
+{
+"name": "Suryakumar Yadav",
+"nat": "IND",
+"price": 1635
+},
+{
+"name": "Rohit Sharma",
+"nat": "IND",
+"price": 1630
+},
+{
+"name": "Tilak Varma",
+"nat": "IND",
+"price": 800
+},
+{
+"name": "Will Jacks",
+"nat": "ENG",
+"price": 525
+},
+{
+"name": "Naman Dhir",
+"nat": "IND",
+"price": 525
+},
+{
+"name": "Sherfane Rutherford",
+"nat": "WIN",
+"price": 260
+},
+{
+"name": "Shardul Thakur",
+"nat": "IND",
+"price": 200
+},
+{
+"name": "Mitchell Santner",
+"nat": "NZ",
+"price": 200
+},
+{
+"name": "Ryan Rickelton",
+"nat": "SA",
+"price": 100
+},
+{
+"name": "Quinton de Kock",
+"nat": "SA",
+"price": 100
+},
+{
+"name": "Corbin Bosch",
+"nat": "SA",
+"price": 75
+},
+{
+"name": "Raj Angad Bawa",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Ashwani Kumar",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Raghu Sharma",
+"nat": "IND",
+"price": 30
+}
+],
+"PBKS": [
+{
+"name": "Shreyas Iyer",
+"nat": "IND",
+"price": 2675
+},
+{
+"name": "Yuzvendra Chahal",
+"nat": "IND",
+"price": 1800
+},
+{
+"name": "Hardik Pandya",
+"nat": "IND",
+"price": 1800
+},
+{
+"name": "Marcus Stoinis",
+"nat": "AUS",
+"price": 1100
+},
+{
+"name": "Marco Jansen",
+"nat": "SA",
+"price": 700
+},
+{
+"name": "Shashank Singh",
+"nat": "IND",
+"price": 550
+},
+{
+"name": "Ben Dwarshuis",
+"nat": "AUS",
+"price": 440
+},
+{
+"name": "Prabhsimran Singh",
+"nat": "IND",
+"price": 400
+},
+{
+"name": "Priyansh Arya",
+"nat": "IND",
+"price": 380
+},
+{
+"name": "Cooper Connolly",
+"nat": "AUS",
+"price": 300
+},
+{
+"name": "Azmatullah Omarzai",
+"nat": "AFG",
+"price": 240
+},
+{
+"name": "Vijaykumar Vyshak",
+"nat": "IND",
+"price": 180
+},
+{
+"name": "Yash Thakur",
+"nat": "IND",
+"price": 160
+},
+{
+"name": "Harpreet Brar",
+"nat": "IND",
+"price": 150
+},
+{
+"name": "Vishnu Vinod",
+"nat": "IND",
+"price": 95
+},
+{
+"name": "Xavier Bartlett",
+"nat": "AUS",
+"price": 80
+},
+{
+"name": "Harnoor Pannu",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Musheer Khan",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Suryansh Shedge",
+"nat": "IND",
+"price": 30
+}
+],
+"RR": [
+{
+"name": "Yashasvi Jaiswal",
+"nat": "IND",
+"price": 1800
+},
+{
+"name": "Riyan Parag",
+"nat": "IND",
+"price": 1400
+},
+{
+"name": "Ravindra Jadeja",
+"nat": "IND",
+"price": 1400
+},
+{
+"name": "Dhruv Jurel",
+"nat": "IND",
+"price": 1400
+},
+{
+"name": "Jofra Archer",
+"nat": "ENG",
+"price": 1250
+},
+{
+"name": "Mohammed Shami",
+"nat": "IND",
+"price": 800
+},
+{
+"name": "Ravi Bishnoi",
+"nat": "IND",
+"price": 720
+},
+{
+"name": "Sandeep Sharma",
+"nat": "IND",
+"price": 400
+},
+{
+"name": "Nandre Burger",
+"nat": "SA",
+"price": 350
+},
+{
+"name": "Dasun Shanaka",
+"nat": "SL",
+"price": 200
+},
+{
+"name": "Vaibhav Sooryavanshi",
+"nat": "IND",
+"price": 110
+},
+{
+"name": "Donovan Ferreira",
+"nat": "SA",
+"price": 100
+},
+{
+"name": "Sushant Mishra",
+"nat": "IND",
+"price": 90
+},
+{
+"name": "Shubham Dubey",
+"nat": "IND",
+"price": 80
+},
+{
+"name": "Manimaran Siddharth",
+"nat": "IND",
+"price": 75
+},
+{
+"name": "Lhuan-dre Pretorius",
+"nat": "SA",
+"price": 30
+},
+{
+"name": "Aman Rao Perla",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Brijesh Sharma",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Yash Raj Punja",
+"nat": "IND",
+"price": 30
+}
+],
+"RCB": [
+{
+"name": "Virat Kohli",
+"nat": "IND",
+"price": 2100
+},
+{
+"name": "Josh Hazlewood",
+"nat": "AUS",
+"price": 1250
+},
+{
+"name": "Phil Salt",
+"nat": "ENG",
+"price": 1150
+},
+{
+"name": "Rajat Patidar",
+"nat": "IND",
+"price": 1100
+},
+{
+"name": "Jitesh Sharma",
+"nat": "IND",
+"price": 1100
+},
+{
+"name": "Bhuvneshwar Kumar",
+"nat": "IND",
+"price": 1075
+},
+{
+"name": "Venkatesh Iyer",
+"nat": "IND",
+"price": 700
+},
+{
+"name": "Rasikh Salam",
+"nat": "IND",
+"price": 600
+},
+{
+"name": "Krunal Pandya",
+"nat": "IND",
+"price": 575
+},
+{
+"name": "Yash Dayal",
+"nat": "IND",
+"price": 500
+},
+{
+"name": "Tim David",
+"nat": "AUS",
+"price": 300
+},
+{
+"name": "Suyash Sharma",
+"nat": "IND",
+"price": 260
+},
+{
+"name": "Devdutt Padikkal",
+"nat": "IND",
+"price": 200
+},
+{
+"name": "Jacob Duffy",
+"nat": "NZ",
+"price": 200
+},
+{
+"name": "Nuwan Thushara",
+"nat": "SL",
+"price": 160
+},
+{
+"name": "Romario Shepherd",
+"nat": "WIN",
+"price": 150
+},
+{
+"name": "Jordan Cox",
+"nat": "ENG",
+"price": 75
+},
+{
+"name": "Abhinandan Singh",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Kanishk Chouhan",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Vicky Ostwal",
+"nat": "IND",
+"price": 30
+}
+],
+"SRH": [
+{
+"name": "Heinrich Klaasen",
+"nat": "SA",
+"price": 2300
+},
+{
+"name": "Pat Cummins",
+"nat": "AUS",
+"price": 1800
+},
+{
+"name": "Abhishek Sharma",
+"nat": "IND",
+"price": 1400
+},
+{
+"name": "Ishan Kishan",
+"nat": "IND",
+"price": 1125
+},
+{
+"name": "Nitish Kumar Reddy",
+"nat": "IND",
+"price": 600
+},
+{
+"name": "T. Natarajan",
+"nat": "IND",
+"price": 500
+},
+{
+"name": "Khaleel Ahmed",
+"nat": "IND",
+"price": 480
+},
+{
+"name": "Nathan Ellis",
+"nat": "AUS",
+"price": 200
+},
+{
+"name": "Salil Arora",
+"nat": "IND",
+"price": 150
+},
+{
+"name": "Eshan Malinga",
+"nat": "SL",
+"price": 120
+},
+{
+"name": "Brydon Carse",
+"nat": "ENG",
+"price": 100
+},
+{
+"name": "Smaran Ravichandran",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Aniket Verma",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Harsh Dubey",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Krains Fuletra",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Praful Hinge",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Sakib Hussain",
+"nat": "IND",
+"price": 30
+},
+{
+"name": "Shivang Kumar",
+"nat": "IND",
+"price": 30
+}
+]
+}

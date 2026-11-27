@@ -22,7 +22,9 @@ export const LEAGUES = {
     // Retention cycle: a mega auction every three years (last 2025), minis in between.
     cycle: { every: 3, last: 2025, megaMax: 6 },
     // Calendar (month, day). Retentions and the auction belong to next year's season.
-    calendar: { retain: [11, 15], auction: [12, 16], season: [3, 28], seasonEnd: [5, 31], trade: [11, 1] },
+    // 2027: retentions by 17 Nov, auction 16 Dec (Goa), season 10 Mar - 15 May.
+    calendar: { retain: [11, 15], auction: [12, 16], season: [3, 10], seasonEnd: [5, 15], trade: [11, 1] },
+    clashesWith: 'psl',
     prestige: 100, valueScale: 1, ratingOffset: 0,
   },
   psl: {
@@ -37,8 +39,13 @@ export const LEAGUES = {
     // the three resets in any year: PSL 2028, Hundred 2029, SA20 2030, ...
     cycle: { every: 3, anchor: 2028, megaMax: 4, miniMax: 8 },
     // After the IPL's: retentions and auction follow the IPL auction, and the season follows the IPL's start.
-    calendar: { retain: [1, 20], auction: [2, 11], season: [3, 29], seasonEnd: [5, 6], trade: [3, 12] },
-    prestige: 70, valueScale: 1.75, ratingOffset: 6.5,
+    // PSL 12: direct signings 23 Oct - 23 Nov, retentions by 13 Jan, auction 23 Jan, season 18 Mar - 2 May,
+    // inside the IPL's window, so a coach can work in one of the two, not both.
+    calendar: { direct: [10, 23], retain: [1, 13], auction: [1, 23], season: [3, 18], seasonEnd: [5, 2], trade: [1, 6] },
+    // The secondary league: lower standing with boards and players, but each club may sign one marquee
+    // overseas star directly (one who hasn't played either of the last two PSLs), outside the auction.
+    secondary: true, clashesWith: 'ipl', directSignings: { perTeam: 1, minRating: 81 },
+    prestige: 55, valueScale: 1.75, ratingOffset: 6.5,
   },
   sa20: {
     id: 'sa20', short: 'SA20', name: 'SA20', home: 'South Africa', homes: ['South Africa'], nationality: 'South African',

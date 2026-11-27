@@ -1,0 +1,85 @@
+{{Short description|Personnel signings for 2027 Pakistan Super League}}
+{{Use Pakistani English|date=November 2026}}
+{{Use dmy dates|date=November 2026}}
+
+{{Infobox sports draft
+| name = 2027 Pakistan Super League personnel signings and auction
+| sport = [[Cricket]]
+| dates = 23 January 2027
+| time = 
+| location = 
+| network = 
+| overall = 
+| rounds = 
+| league = [[2027 Pakistan Super League]]
+| teams = 8
+| fewest = 
+| most = 
+| prev = [[2026 Pakistan Super League personnel signings and auction|2026]]
+| next = [[2028 Pakistan Super League personnel signings and auction|2028]]
+}}
+
+The '''[[player auction]]''' for the '''[[2027 Pakistan Super League|12th season]]''' of [[Pakistan Super League]] (PSL) is scheduled to be held on 23 January 2027.
+
+==Background==
+In October 2026, the [[Pakistan Cricket Board]] (PCB) announced that the [[2027 Pakistan Super League|12th edition]] of the [[Pakistan Super League]] is scheduled to be held from 18 March to 2 May 2027.<ref>{{cite news |last1=Nagi |first1=Ahsan Iftikhar |title=PSL to clash with IPL again in 2027 |url=https://www.cricinfo.com/story/psl-to-clash-with-ipl-again-in-2027-1557605 |work=Cricinfo |date=8 October 2026 |language=en}}</ref>
+
+The squad-building process for the eight franchises — [[Hyderabad Kingsmen]], [[Islamabad United]], [[Karachi Kings]], [[Lahore Qalandars]], [[Multan Sultans]], [[Peshawar Zalmi]], [[Quetta Gladiators]] and [[Rawalpindiz]] — is to include direct signings, player retentions, a trade window and the [[player auction]].<ref name=Dawn>{{cite news |title=PCB confirms window for HBL PSL 12 |url=https://www.dawn.com/news/2035623/pcb-confirms-window-for-hbl-psl-12 |work=Dawn |date=8 October 2026 |language=en}}</ref>
+
+The [[2026 Pakistan Super League personnel signings and auction|inaugural auction]], held in February 2026, concluded with the eight franchises acquiring 103 players on two-year contracts covering the 11th and 12th editions, with franchises allowed to retain up to seven players for the 2027 season.<ref name=Dawn/> However, any side retaining seven players will have to release a top-tier player of the 2026 auction into the general player pool.<ref name="Dawn3">{{cite news |title=PSL franchises allowed seven retentions, must release top-tier player if maximum limit exercised |url=https://www.dawn.com/news/2040968/psl-franchises-allowed-seven-retentions-must-release-top-tier-player-if-maximum-limit-exercised |work=Dawn |date=30 October 2026 |language=en}}</ref>
+
+==Signing and auction rules==
+Each franchise is allowed to sign one [[marquee player]] who did not feature in either of the last two editions, under the direct signing rules.<ref name=Dawn2>{{cite news |title=PCB opens direct signings window for PSL teams, announces pre-season roadmap |url=https://www.dawn.com/news/2039227/pcb-opens-direct-signings-window-for-psl-teams-announces-pre-season-roadmap |work=Dawn |date=23 October 2026 |language=en}}</ref>
+
+Each franchise will operate under a salary cap of {{PKR|450 million}} during the auction. If a franchise makes a direct signing for the 12th edition, retains its direct signing from the 11th season, or opts for both, the salary cap will increase to {{PKR|505 million}}. Moreover, each franchise must allocate at least {{PKR|365 million}} towards its squad.<ref name="Dawn3"/><ref>{{cite news |title=PSL 12 auction framework finalised |url=https://tribune.com.pk/story/2637738/psl-12-auction-framework-finalised |work=The Express Tribune |date=30 October 2026 |language=en}}</ref>
+
+==Direct signings==
+On 23 October 2026, PCB opened the direct signings window for all eight franchises until 23 November 2026.<ref name=Dawn2/> Hyderabad Kingsmen decided not to utilise the direct-signing option for the 12th season.<ref name="DawnSport">{{cite news |title=Rawalpindiz secure Matthew Short as direct signing; Hyderabad Kingsmen opt out |url=https://www.dawn.com/news/2047000/rawalpindiz-secure-matthew-short-as-direct-signing-hyderabad-kingsmen-opt-out |work=Dawn |date=25 November 2026 |language=en}}</ref>
+
+{| class="wikitable sortable"
+! Player Name
+! Salary
+! Team
+|-
+| Opted out || {{PKR|}} || [[Hyderabad Kingsmen]]
+|-
+| [[Matt Henry (cricketer)|Matt Henry]] || {{PKR|70.70 million}} || [[Islamabad United]]
+|-
+| [[Adil Rashid]] || {{PKR|62 million}} || [[Karachi Kings]]
+|-
+| [[Kamindu Mendis]] || {{PKR|63.80 million}} || [[Lahore Qalandars]]
+|-
+| [[Lance Morris]] || {{PKR|55 million}} || [[Multan Sultans]]
+|-
+|  || {{PKR|}} || [[Peshawar Zalmi]]
+|-
+| [[Lockie Ferguson]] || {{PKR|76.30 million}} || [[Quetta Gladiators]]
+|-
+| [[Matthew Short]] || {{PKR|91.50 million}} || [[Rawalpindiz]]
+|}
+
+Sources: <ref>{{cite news |last1=Nagi |first1=Ahsan Iftikhar |title=PSL 2027: United select Henry, Gladiators grab Ferguson as marquee picks |url=https://www.cricinfo.com/story/psl-2027-islamabad-select-matt-henry-quetta-pick-up-lockie-ferguson-lance-morris-matt-short-adil-rashid-kamindu-mendis-1564146 |work=Cricinfo |date=25 November 2026 |language=en}}</ref><ref>{{cite news |title=Islamabad United snap up Henry, Rashid joins Karachi as direct signings |url=https://www.dawn.com/news/2046942/islamabad-united-snap-up-henry-rashid-joins-karachi-as-direct-signings |work=Dawn |date=25 November 2026 |language=en}}</ref><ref name="DawnSport"/>
+
+==Retentions==
+The player retentions window is set to end on 13 January 2027.<ref name="Dawn3"/>
+
+<!--==Transfer and trade==-->
+
+==Auction==
+The player auction is scheduled for 23 January 2027.<ref name=Dawn2/>
+
+<!--==Withdrawn players==-->
+
+==References==
+{{reflist}}
+
+==External links==
+*{{cite web |title=HBL PSL 12 Road Map Confirmed: Direct Signings Open, Player Auction Set for 23 January |url=https://www.pcb.com.pk/press-release-detail/hbl-psl-12-road-map-confirmed-direct-signings-open-player-auction-set-for-23-january.html |publisher=Pakistan Cricket Board |date=23 October 2026}}
+*{{cite web |title=HBL PSL 12 Framework Locked In: Franchises Agree Retention Rules, Auction Terms and Squad Structures in Full |url=https://www.pcb.com.pk/press-release-detail/hbl-psl-12-framework-locked-in-franchises-agree-retention-rules-auction-terms-and-squad-structures-i.html |publisher=Pakistan Cricket Board |date=30 October 2026}}
+
+{{Pakistan Super League}}
+
+{{DEFAULTSORT:2027 Pakistan Super League players auction}}
+[[Category:2027 Pakistan Super League|Auction]]
+[[Category:January 2027 in Pakistan]]
+[[Category:Pakistan Super League player drafts]]

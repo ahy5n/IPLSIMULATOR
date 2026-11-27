@@ -13,7 +13,7 @@ import { masthead, footer } from './shell.js';
 
 export function unmount() {}
 
-const KIND_WORD = { trade: 'Trade window', retain: 'Retentions', auction: 'Auction', season: 'Season', develop: 'Development' };
+const KIND_WORD = { trade: 'Trade window', direct: 'Direct signings', retain: 'Retentions', auction: 'Auction', season: 'Season', develop: 'Development' };
 
 export function render(root, ctx) {
   const g = ctx.game;
@@ -77,7 +77,7 @@ export function render(root, ctx) {
       <div class="section-head"><h3>Inbox</h3><span class="muted" style="font-size:.85rem">${open.length} waiting</span></div>
       <div class="panel feed">${open.map((m) => `<div class="feed-item" style="grid-template-columns:1fr auto">
         <span>${m.kind === 'offer' ? '<span class="tag tag-accent">Job offer</span>' : m.kind === 'trade' ? `<span class="tag tag-data">${m.finder ? 'Trade finder' : 'Trade offer'}</span>` : '<span class="tag tag-bad">Board</span>'} ${esc(m.text)}${m.gain != null ? ` <span class="tag ${m.gain >= 0 ? 'tag-good' : 'tag-bad'}">Your rating ${m.gain >= 0 ? '+' : ''}${m.gain}</span>` : ''}
-          <span class="sub-line">${m.kind === 'offer' ? `Club standing ${teamPrestige(c, m.lg, m.team)} · ${c.coaches[USER].jobs[m.lg] ? `you'd leave ${esc(teamOf(m.lg, c.coaches[USER].jobs[m.lg]).name)}` : `a new ${LEAGUES[m.lg].short} job alongside your others`}` : ''}${m.expires ? ` · answer by ${fmtDate(m.expires)}` : ''}</span></span>
+          <span class="sub-line">${m.kind === 'offer' ? `Club standing ${teamPrestige(c, m.lg, m.team)} · ${offerNote(m)}` : ''}${m.expires ? ` · answer by ${fmtDate(m.expires)}` : ''}</span></span>
         <span class="row" style="gap:6px">${m.kind === 'fired' ? `<button class="btn btn-sm" data-ok="${m.id}">OK</button>` : `<button class="btn btn-sm btn-primary" data-accept="${m.id}">Accept</button><button class="btn btn-sm" data-decline="${m.id}">Decline</button>`}</span>
       </div>`).join('')}</div>
     </section>`;
@@ -105,6 +105,15 @@ export function render(root, ctx) {
         <button class="btn btn-primary" data-act="askoffers" ${ui.block.size ? '' : 'disabled'}>Ask for offers${ui.block.size ? ` for ${ui.block.size} player${ui.block.size === 1 ? '' : 's'}` : ''}</button>
       </div>
     </section>`;
+  }
+
+  // What taking an offer means for your other jobs (one per league; the IPL and PSL overlap).
+  function offerNote(m) {
+    const jobs = c.coaches[USER].jobs;
+    if (jobs[m.lg]) return `you'd leave ${esc(teamOf(m.lg, jobs[m.lg]).name)}`;
+    const clash = LEAGUES[m.lg].clashesWith;
+    if (clash && jobs[clash]) return `you'd leave ${esc(teamOf(clash, jobs[clash]).name)}: the ${LEAGUES[clash].short} and ${LEAGUES[m.lg].short} run at the same time`;
+    return `a new ${LEAGUES[m.lg].short} job alongside your others`;
   }
 
   function calendarView() {

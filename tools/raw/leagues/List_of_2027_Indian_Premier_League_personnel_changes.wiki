@@ -1,0 +1,1022 @@
+{{short description|none}}
+{{Use dmy dates|date=October 2026}}
+{{Use Indian English|date=October 2026}}
+{{Infobox sports draft
+| name = 2027 Indian Premier League auction
+| sport = [[Cricket]]
+| dates = 16 December 2026 <ref name="CricinfoIPLAuction2027">{{cite web |last=Cricinfo Staff |title=IPL 2027 auction to be held in Goa in December |url=https://www.cricinfo.com/story/ipl-2027-auction-to-be-held-in-goa-in-december-1555498 |website=[[ESPNcricinfo]] |date=September 23, 2026 |access-date=October 21, 2026 |language=en}}</ref>
+
+| time = 14:30 [[Indian Standard Time|IST]]
+| location = [[Goa]], [[India]] <ref name="CricbuzzAuctionDate2027">{{cite web |last=Cricbuzz Staff |title=IPL 2027 mini-auction to be hosted in Goa on December 16 |url=https://thesportstak.com/cricket/ipl/story/ipl-auction-returns-to-india-goa-to-host-2027-mini-auction-on-december-16-abste-3554276-2026-10-18 |website=The Sports Tak (via Cricbuzz) |date=October 18, 2026 |access-date=October 21, 2026 |language=en}}</ref>
+
+| network = [[Star Sports (India)|Star Sports]] (TV)<br/>[[JioHotstar]] (Digital)
+| overall = 
+| rounds = 
+| league = [[2027 Indian Premier League]]
+| teams = 10
+| most = 
+| fewest = 
+| prev = [[List of 2026 Indian Premier League personnel changes|2026]]
+| next = [[List of 2028 Indian Premier League personnel changes|2028]]
+}}
+
+The [[2027 Indian Premier League]] was the 20th edition of the [[Indian Premier League]] (IPL), a professional [[Twenty20]] (T20) [[cricket]] league held in India, which was organised by the [[Board of Control for Cricket in India]] (BCCI). It has been held annually since the [[2008 Indian Premier League|first edition in 2008]].
+
+The franchises were required to submit their retention lists before 17 November 2026<ref>{{Cite web|url=https://www.olympics.com/en/news/indian-premier-league-ipl-2027-auction-date-goa|title=IPL 2027 auction set for December 16 in Goa; retention deadline November 15|access-date=26 October 2026|work=Olympic}}</ref> (initially it was 15 November). The auction will be held on 16 December 2026 in [[Goa]], [[India]].<ref>{{Cite web|url=https://www.cricinfo.com/story/ipl-2027-auction-to-be-held-on-december-16-1560085|title=IPL 2027 auction to be held on December 16|access-date=26 October 2026|work=Cricinfo}}</ref>
+
+==Pre-auction==
+{| class="wikitable plainrowheaders"
+|+ Retired players
+! scope="col" | Date
+! scope="col" | Name
+! scope="col" | [[2026 Indian Premier League|2026 team]]
+! scope="col" | {{abbr|Age|Age at the time of taking retirement}}
+! scope="col" | {{Ref.}}
+|-
+| 30 July 2026
+! scope="row" | {{sortname|Ajinkya|Rahane}}
+| [[Kolkata Knight Riders]] || 38 || <ref name="CricbuzzRahaneRetire">{{cite web |last=Cricbuzz Staff |title=Ajinkya Rahane announces retirement from all forms of the game |url=https://www.cricbuzz.com/cricket-news/139698/ajinkya-rahane-announces-retirement-from-all-forms-of-the-game-cricbuzzcom |website=[[Cricbuzz]] |date=July 29, 2026 |access-date=October 21, 2026 |language=en}}</ref>
+|-
+| 17 November 2026
+! scope="row" | {{sortname|MS|Dhoni}}
+| [[Chennai Super Kings]] || 45 || <ref>{{cite web |access-date=17 November 2026 |title=Dhoni ends IPL playing career as CSK appoints him team mentor |url-access=limited |url=https://www.thehindu.com/sport/cricket/chennai-super-kings-ms-dhoni-team-mentor-retire-nov-17-2026/article71711142.ece/amp/ |work=[[The Hindu]]}}</ref>
+
+|}
+
+{| class="wikitable plainrowheaders"
+|+ Traded players
+! scope="col" | Date
+! scope="col" | Name
+! scope="col" | Salary
+! scope="col" | From
+! scope="col" | To
+! scope="col" | {{Ref.}}
+|-
+| rowspan="2" | 23 June 2026
+! scope="row" | {{sortname|Rishabh|Pant}}
+| {{INRConvert|15|c|lk=on}} || [[Lucknow Super Giants]] || rowspan="1" | [[Delhi Capitals]] || rowspan="2" | <ref>{{cite press release|url=https://www.iplt20.com/news/article/rishabh-pant-and-kuldeep-yadav-complete-high-profile-trade-between-dc-and-lsg|title=Rishabh Pant and Kuldeep Yadav complete high-profile trade between DC and LSG|date=23 June 2026|website=iplt20.com}}</ref>
+|-
+! scope="row" | {{sortname|Kuldeep|Yadav}}
+| {{INRConvert|13.50|c|lk=on}} || rowspan="2" | [[Delhi Capitals]] || rowspan="1" | [[Lucknow Super Giants]]
+|-
+| rowspan="2" | 14 October 2026
+! scope="row" | {{sortname|T.|Natarajan}}
+| {{INRConvert|5|c|lk=on}} || rowspan="1" | [[Sunrisers Hyderabad]] || rowspan="2" | <ref>{{cite press release|url=https://www.iplt20.com/news/article/t-natarajan-returns-to-sunrisers-hyderabad-zeeshan-ansari-moves-to-delhi-capitals|title=T. Natarajan returns to Sunrisers Hyderabad; Zeeshan Ansari moves to Delhi Capitals|date=14 October 2026|website=iplt20.com}}</ref>
+|-
+! scope="row" | {{sortname|Zeeshan|Ansari}}
+| {{INRConvert|40|l|lk=on}} || rowspan="3" | [[Sunrisers Hyderabad]] || rowspan="1" | [[Delhi Capitals]] 
+|-
+| rowspan="4" | 5 November 2026
+! scope="row" | {{sortname|Liam|Livingstone}}
+| {{INRConvert|6|c|lk=on}} || rowspan="2" | [[Chennai Super Kings]] || rowspan="4" | <ref>{{cite press release|url=https://www.iplt20.com/news/article/csk-and-srh-agree-to-four-player-trade|title=CSK and SRH agree to four-player trade|date=5 November 2026|website=iplt20.com}}</ref>
+|-
+! scope="row" | [[Jack Edwards (cricketer, born 2000)|Jack Edwards]]
+| {{INRConvert|3|c|lk=on}}
+|-
+! scope="row" | {{sortname|Khaleel|Ahmed}}
+| {{INRConvert|4.8|c|lk=on}} || rowspan="2" | [[Chennai Super Kings]] || rowspan="2" | [[Sunrisers Hyderabad]]
+|-
+! scope="row" | {{sortname|Nathan|Ellis}}
+| {{INRConvert|2|c|lk=on}}
+|-
+| rowspan="2" | 11 November 2026
+! scope="row" | {{sortname|Hardik|Pandya}}
+| {{INRConvert|18|c|lk=on}} || [[Mumbai Indians]] || rowspan="1" | [[Punjab Kings]] || rowspan="2" | <ref>{{cite press release|url=https://www.iplt20.com/news/article/hardik-pandya-and-arshdeep-singh-complete-major-trade-between-pbks-and-mi|title=Hardik Pandya and Arshdeep Singh complete major trade between PBKS and MI|date=11 November 2026|website=iplt20.com}}</ref>
+|-
+! scope="row" | {{sortname|Arshdeep|Singh}}
+| {{INRConvert|18|c|lk=on}} || rowspan="1" | [[Punjab Kings]] || rowspan="1" | [[Mumbai Indians]]
+|-
+| rowspan="4" | 17 November 2026
+! scope="row" | {{sortname|Harshal|Patel}}
+| {{INRConvert|4|c|lk=on}} || [[Sunrisers Hyderabad]] || rowspan="1" | [[Gujarat Titans]] || <ref>{{cite press release|url=https://www.iplt20.com/news/article/harshal-patel-traded-to-gujarat-titans-from-sunrisers-hyderabad|title=Harshal Patel traded to Gujarat Titans from Sunrisers Hyderabad|date=17 November 2026|website=iplt20.com}}</ref>
+|-
+! scope="row" | {{sortname|Mohammed|Shami}}
+| {{INRConvert|8|c|lk=on}} || rowspan="2" |[[Lucknow Super Giants]] || rowspan="2" | [[Rajasthan Royals]] || rowspan="3" | <ref>{{cite press release|url=https://www.iplt20.com/news/article/mohd-shami-and-m-siddharth-traded-to-rajasthan-royals-sam-curran-traded-to-lucknow-super-giants|title=Mohd Shami and M. Siddharth traded to Rajasthan Royals, Sam Curran traded to Lucknow Super Giants|date=17 November 2026|website=iplt20.com}}</ref>
+|-
+! scope="row" | 
+{{sortname|Manimaran|Siddharth}}
+| {{INRConvert|75|l|lk=on}}
+|-
+! scope="row" | {{sortname|Sam|Curran}}
+| {{INRConvert|2.4|c|lk=on}} || rowspan="1" | [[Rajasthan Royals]] || rowspan="1" | [[Lucknow Super Giants]]
+|-
+|}
+
+==Player retention==
+=== Retention policy ===
+The ten franchises could retain any number of players from their previous year's roster, including those who were traded or signed as replacements. The franchises were instructed to submit their retention lists before 17 November 2026.<ref>{{Cite web |title=IPL 2027 Retention: All you need to know ahead of deadline on November 17 |url=https://www.olympics.com/en/news/indian-premier-league-ipl-2027-auction-date-goa |access-date=16 November 2026 |work=[[Olympics]]}}</ref> The retentions were announced on 17 September 2026.
+
+{{col-begin}}
+{{col-break|width=50%}}
+{| class="wikitable plainrowheaders"
+|+ style="background:#{{IPL Team colors 1|csk}}" | [[Chennai Super Kings|<span style="color:{{IPL Team colors 2|csk}}">Chennai Super Kings</span>]]
+|-
+! scope="col" | No.
+! scope="col" | Player
+! scope="col" | Nationality
+! scope="col" | Salary
+|-
+| 1
+! scope="row" | {{sortname|Ruturaj|Gaikwad}}
+| {{cr|IND}} || {{INRConvert|18|c|lk=on}}
+|-
+| 2
+! scope="row" | {{sortname|Sanju|Samson}}
+| {{cr|IND}} || {{INRConvert|18|c|lk=on}}
+|-
+| 3
+! scope="row" | {{sortname|Kartik|Sharma}}
+| {{cr|IND}} || {{INRConvert|14.2|c|lk=on}}
+|-
+| 4
+! scope="row" | {{sortname|Shivam|Dube}}
+| {{cr|IND}} || {{INRConvert|12|c|lk=on}}
+|-
+| 5
+! scope="row" | {{sortname|Noor|Ahmad}}
+| {{cr|AFG}} || {{INRConvert|10|c|lk=on}}
+|-
+| 6
+! scope="row" | {{sortname|Liam|Livingstone}}
+| {{cr|ENG}} || {{INRConvert|6|c|lk=on}}
+|-
+| 7
+! scope="row" | {{sortname|Rahul|Chahar}}
+| {{cr|IND}} || {{INRConvert|5.2|c|lk=on}}
+|-
+| 8
+! scope="row" | {{sortname|Anshul|Kamboj}}
+| {{cr|IND}} || {{INRConvert|3.4|c|lk=on}}
+|-
+| 9
+! scope="row" | [[Jack Edwards (cricketer, born 2000)|Jack Edwards]]
+| {{cr|AUS}} || {{INRConvert|3|c|lk=on}}
+|-
+| 10
+! scope="row" | {{sortname|Dewald|Brevis}}
+| {{cr|SA}} || {{INRConvert|2.2|c|lk=on}}
+|-
+| 11
+! scope="row" | {{sortname|Gurjapneet|Singh}}
+| {{cr|IND}} || {{INRConvert|2.2|c|lk=on}}
+|-
+| 12
+! scope="row" | {{sortname|Akeal|Hosein}}
+| {{cr|WIN}} || {{INRConvert|2|c|lk=on}}
+|-
+| 13
+! scope="row" | {{sortname|Jamie|Overton}}
+| {{cr|ENG}} || {{INRConvert|1.5|c|lk=on}}
+|-
+| 14
+! scope="row" | {{sortname|Sarfaraz|Khan}}
+| {{cr|IND}} || {{INRConvert|75|l|lk=on}}
+|-
+| 15
+! scope="row" | {{sortname|Mukesh|Choudhary}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 16
+! scope="row" | {{sortname|Ramakrishna|Ghosh}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 17
+! scope="row" | {{sortname|Shreyas|Gopal}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 18
+! scope="row" | {{sortname|Ayush|Mhatre}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 19
+! scope="row" | {{sortname|Urvil|Patel}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|}
+{{col-break|width=50%}}
+{| class="wikitable plainrowheaders"
+|+ style="background:#{{IPL Team colors 1|dc}}" | [[Delhi Capitals|<span style="color:{{IPL Team colors 2|dc}}">Delhi Capitals</span>]]
+|-
+! scope="col" | No.
+! scope="col" | Player
+! scope="col" | Nationality
+! scope="col" | Salary
+|-
+| 1
+! scope="row" | {{sortname|Axar|Patel}}
+| {{cr|IND}} || {{INRConvert|16.5|c|lk=on}}
+|-
+| 2
+! scope="row" | {{sortname|Rishabh|Pant}}
+| {{cr|IND}} || {{INRConvert|15|c|lk=on}}
+|-
+| 3
+! scope="row" | {{sortname|KL|Rahul}}
+| {{cr|IND}} || {{INRConvert|14|c|lk=on}}
+|-
+| 4
+! scope="row" | {{sortname|Tristan|Stubbs}}
+| {{cr|SA}} || {{INRConvert|10|c|lk=on}}
+|-
+| 5
+! scope="row" | {{sortname|Auqib|Nabi}}
+| {{cr|IND}} || {{INRConvert|8.4|c|lk=on}}
+|-
+| 6
+! scope="row" | {{sortname|Mukesh|Kumar|dab=cricketer}}
+| {{cr|IND}} || {{INRConvert|8|c|lk=on}}
+|-
+| 7
+! scope="row" | {{sortname|Ashutosh|Sharma|dab=cricketer}}
+| {{cr|IND}} || {{INRConvert|3.8|c|lk=on}}
+|-
+| 8
+! scope="row" | {{sortname|David|Miller}}
+| {{cr|SA}} || {{INRConvert|2|c|lk=on}}
+|-
+| 9
+! scope="row" | {{sortname|Kyle|Jamieson}}
+| {{cr|NZ}} || {{INRConvert|2|c|lk=on}}
+|-
+| 10
+! scope="row" | {{sortname|Lungi|Ngidi}}
+| {{cr|SA}} || {{INRConvert|2|c|lk=on}}
+|-
+| 11
+! scope="row" | {{sortname|Sameer|Rizvi}}
+| {{cr|IND}} || {{INRConvert|95|l|lk=on}}
+|-
+| 12
+! scope="row" | {{sortname|Prithvi|Shaw}}
+| {{cr|IND}} || {{INRConvert|75|l|lk=on}}
+|-
+| 13
+! scope="row" | {{sortname|Madhav|Tiwari}}
+| {{cr|IND}} || {{INRConvert|40|l|lk=on}}
+|-
+| 14
+! scope="row" | {{sortname|Zeeshan|Ansari}}
+| {{cr|IND}} || {{INRConvert|40|l|lk=on}}
+|-
+| 15
+! scope="row" | {{sortname|Tripurana|Vijay}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 16
+! scope="row" | {{sortname|Vipraj|Nigam}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+|}
+{{col-end}}
+{{clear}}
+{{col-begin}}
+{{col-break|width=50%}}
+{| class="wikitable plainrowheaders"
+|+ style="background:#{{IPL Team colors 1|gt}}" | [[Gujarat Titans|<span style="color:{{IPL Team colors 2|gt}}">Gujarat Titans</span>]]
+|-
+! scope="col" | No.
+! scope="col" | Player
+! scope="col" | Nationality
+! scope="col" | Salary
+|-
+| 1
+! scope="row" | {{sortname|Rashid|Khan}}
+| {{cr|AFG}} || {{INRConvert|18|c|lk=on}}
+|-
+| 2
+! scope="row" | {{sortname|Shubman|Gill}}
+| {{cr|IND}} || {{INRConvert|16.5|c|lk=on}}
+|-
+| 3
+! scope="row" | {{sortname|Jos|Buttler}}
+| {{cr|ENG}} || {{INRConvert|15.75|c|lk=on}}
+|-
+| 4
+! scope="row" | {{sortname|Mohammed|Siraj}}
+| {{cr|IND}} || {{INRConvert|12.25|c|lk=on}}
+|-
+| 5
+! scope="row" | {{sortname|Kagiso|Rabada}}
+| {{cr|SA}} || {{INRConvert|10.75|c|lk=on}}
+|-
+| 6
+! scope="row" | {{sortname|Prasidh|Krishna}}
+| {{cr|IND}} || {{INRConvert|9.5|c|lk=on}}
+|-
+| 7
+! scope="row" | {{sortname|Sai|Sudharsan}}
+| {{cr|IND}} || {{INRConvert|8.5|c|lk=on}}
+|-
+| 8
+! scope="row" | {{sortname|Jason|Holder}}
+| {{cr|WIN}} || {{INRConvert|7|c|lk=on}}
+|-
+| 9
+! scope="row" | {{sortname|Rahul|Tewatia}}
+| {{cr|IND}} || {{INRConvert|4|c|lk=on}}
+|-
+| 10
+! scope="row" | {{sortname|Harshal|Patel}}
+| {{cr|IND}} || {{INRConvert|4|c|lk=on}}
+|-
+| 11
+! scope="row" | {{sortname|Washington|Sundar}}
+| {{cr|IND}} || {{INRConvert|3.2|c|lk=on}}
+|-
+| 12
+! scope="row" | {{sortname|Sai|Kishore}}
+| {{cr|IND}} || {{INRConvert|2|c|lk=on}}
+|-
+| 13
+! scope="row" | {{sortname|Glenn|Phillips|dab=cricketer}}
+| {{cr|NZ}} || {{INRConvert|2|c|lk=on}}
+|-
+| 14
+! scope="row" | {{sortname|Tom|Banton}}
+| {{cr|ENG}} || {{INRConvert|2|c|lk=on}}
+|-
+| 15
+! scope="row" | {{sortname|Arshad|Khan|dab=Indian cricketer}}
+| {{cr|IND}} || {{INRConvert|1.3|c|lk=on}}
+|-
+| 16
+! scope="row" | {{sortname|Gurnoor|Brar}}
+| {{cr|IND}} || {{INRConvert|1.3|c|lk=on}}
+|-
+| 17
+! scope="row" | {{sortname|Ashok|Sharma}}
+| {{cr|IND}} || {{INRConvert|90|l|lk=on}}
+|-
+| 18
+! scope="row" | {{sortname|Jayant|Yadav}}
+| {{cr|IND}} || {{INRConvert|75|l|lk=on}}
+|-
+| 19
+! scope="row" | {{sortname|Kumar|Kushagra}}
+| {{cr|IND}} || {{INRConvert|65|l|lk=on}}
+|-
+| 20
+! scope="row" | {{sortname|Anuj|Rawat}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 21
+! scope="row" | {{sortname|Manav|Suthar}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 22
+! scope="row" | {{sortname|Nishant|Sindhu}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+|}
+{{col-break|width=50%}}
+{| class="wikitable plainrowheaders"
+|+ style="background:#{{IPL Team colors 1|kkr}}" | [[Kolkata Knight Riders|<span style="color:{{IPL Team colors 2|kkr}}">Kolkata Knight Riders</span>]]
+|-
+! scope="col" | No.
+! scope="col" | Player
+! scope="col" | Nationality
+! scope="col" | Salary
+|-
+| 1
+! scope="row" | {{sortname|Cameron|Green}}
+| {{cr|AUS}} || {{INRConvert|25.2|c|lk=on}}
+|-
+| 2
+! scope="row" | {{sortname|Rinku|Singh|dab=cricketer}}
+| {{cr|IND}} || {{INRConvert|13|c|lk=on}}
+|-
+| 3
+! scope="row" | {{sortname|Sunil|Narine}}
+| {{cr|WIN}} || {{INRConvert|12|c|lk=on}}
+|-
+| 4
+! scope="row" | {{sortname|Varun|Chakravarthy}}
+| {{cr|IND}} || {{INRConvert|12|c|lk=on}}
+|-
+| 5
+! scope="row" | {{sortname|Harshit|Rana}}
+| {{cr|IND}} || {{INRConvert|4|c|lk=on}}
+|-
+| 6
+! scope="row" | {{sortname|Ramandeep|Singh|dab=cricketer}}
+| {{cr|IND}} || {{INRConvert|4|c|lk=on}}
+|-
+| 7
+! scope="row" | {{sortname|Angkrish|Raghuvanshi}}
+| {{cr|IND}} || {{INRConvert|3|c|lk=on}}
+|-
+| 8
+! scope="row" | {{sortname|Finn|Allen}}
+| {{cr|NZ}} || {{INRConvert|2|c|lk=on}}
+|-
+| 9
+! scope="row" | {{sortname|Tim|Seifert}}
+| {{cr|NZ}} || {{INRConvert|1.5|c|lk=on}}
+|-
+| 10
+! scope="row" | {{sortname|Vaibhav|Arora}}
+| {{cr|IND}} || {{INRConvert|1.8|c|lk=on}}
+|-
+| 11
+! scope="row" | {{sortname|Rovman|Powell}}
+| {{cr|WIN}} || {{INRConvert|1.5|c|lk=on}}
+|-
+| 12
+! scope="row" | {{sortname|Manish|Pandey}}
+| {{cr|IND}} || {{INRConvert|75|l|lk=on}}
+|-
+| 13
+! scope="row" | {{sortname|Anukul|Roy}}
+| {{cr|IND}} || {{INRConvert|40|l|lk=on}}
+|-
+| 14
+! scope="row" | {{sortname|Kartik|Tyagi}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 15
+! scope="row" | {{sortname|Prashant|Solanki}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 16
+! scope="row" | {{sortname|Sarthak|Ranjan}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 17
+! scope="row" | {{sortname|Saurabh|Dubey}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+|}
+{{col-end}}
+{{clear}}
+{{col-begin}}
+{{col-break|width=50%}}
+{| class="wikitable plainrowheaders"
+|+ style="background:#{{IPL Team colors 1|lsg}}" | [[Lucknow Super Giants|<span style="color:{{IPL Team colors 2|lsg}}">Lucknow Super Giants</span>]]
+|-
+! scope="col" | No.
+! scope="col" | Player
+! scope="col" | Nationality
+! scope="col" | Salary
+|-
+| 1
+! scope="row" | {{sortname|Nicholas|Pooran}}
+| {{cr|WIN}} || {{INRConvert|21|c|lk=on}}
+|-
+| 2
+! scope="row" | {{sortname|Kuldeep|Yadav}}
+| {{cr|IND}} || {{INRConvert|13.5|c|lk=on}}
+|-
+| 3
+! scope="row" | {{sortname|Mayank|Yadav}}
+| {{cr|IND}} || {{INRConvert|11|c|lk=on}}
+|-
+| 4
+! scope="row" | {{sortname|Josh|Inglis}}
+| {{cr|AUS}} || {{INRConvert|8.6|c|lk=on}}
+|-
+| 5
+! scope="row" | {{sortname|Abdul|Samad|dab=Indian cricketer}}
+| {{cr|IND}} || {{INRConvert|4.2|c|lk=on}}
+|-
+| 6
+! scope="row" | {{sortname|Ayush|Badoni}}
+| {{cr|IND}} || {{INRConvert|4|c|lk=on}}
+|-
+| 7
+! scope="row" | {{sortname|Mohsin|Khan|dab=Indian cricketer}}
+| {{cr|IND}} || {{INRConvert|4|c|lk=on}}
+|-
+| 8
+! scope="row" | {{sortname|Mitchell|Marsh}}
+| {{cr|AUS}} || {{INRConvert|3.4|c|lk=on}}
+|-
+| 9
+! scope="row" | {{sortname|Mukul|Choudhary}}
+| {{cr|IND}} || {{INRConvert|2.6|c|lk=on}}
+|-
+| 10
+! scope="row" | {{sortname|Shahbaz|Ahmed|dab=cricketer}}
+| {{cr|IND}} || {{INRConvert|2.4|c|lk=on}}
+|-
+| 11
+! scope="row" | {{sortname|Sam|Curran}}
+| {{cr|ENG}} || {{INRConvert|2.4|c|lk=on}}
+|-
+| 12
+! scope="row" | {{sortname|Akshat|Raghuwanshi}}
+| {{cr|IND}} || {{INRConvert|2.2|c|lk=on}}
+|-
+| 13
+! scope="row" | {{sortname|Aiden|Markram}}
+| {{cr|SA}} || {{INRConvert|2|c|lk=on}}
+|-
+| 14
+! scope="row" | {{sortname|Akash|Singh|dab=cricketer, born 2002}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 15
+! scope="row" | {{sortname|Arjun|Tendulkar}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 16
+! scope="row" | {{sortname|Arshin|Kulkarni}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 17
+! scope="row" | {{sortname|Digvesh|Rathi}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 18
+! scope="row" | {{sortname|Prince|Yadav}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|}
+{{col-break|width=50%}}
+{| class="wikitable plainrowheaders"
+|+ style="background:#{{IPL Team colors 1|mi}}" | [[Mumbai Indians|<span style="color:{{IPL Team colors 2|mi}}">Mumbai Indians</span>]]
+|-
+! scope="col" | No.
+! scope="col" | Player
+! scope="col" | Nationality
+! scope="col" | Salary
+|-
+| 1
+! scope="row" | {{sortname|Jasprit|Bumrah}}
+| {{cr|IND}} || {{INRConvert|18|c|lk=on}}
+|-
+| 2
+! scope="row" | {{sortname|Arshdeep|Singh}}
+| {{cr|IND}} || {{INRConvert|18|c|lk=on}}
+|-
+| 3
+! scope="row" | {{sortname|Suryakumar|Yadav}}
+| {{cr|IND}} || {{INRConvert|16.35|c|lk=on}}
+|-
+| 4
+! scope="row" | {{sortname|Rohit|Sharma}}
+| {{cr|IND}} || {{INRConvert|16.30|c|lk=on}}
+|-
+| 5
+! scope="row" | {{sortname|Tilak|Varma}}
+| {{cr|IND}} || {{INRConvert|8|c|lk=on}}
+|-
+| 6
+! scope="row" | {{sortname|Will|Jacks}}
+| {{cr|ENG}} || {{INRConvert|5.25|c|lk=on}}
+|-
+| 7
+! scope="row" | {{sortname|Naman|Dhir}}
+| {{cr|IND}} || {{INRConvert|5.25|c|lk=on}}
+|-
+| 8
+! scope="row" | {{sortname|Sherfane|Rutherford}}
+| {{cr|WIN}} || {{INRConvert|2.6|c|lk=on}}
+|-
+| 9
+! scope="row" | {{sortname|Shardul|Thakur}}
+| {{cr|IND}} || {{INRConvert|2|c|lk=on}}
+|-
+| 10
+! scope="row" | {{sortname|Mitchell|Santner}}
+| {{cr|NZ}} || {{INRConvert|2|c|lk=on}}
+|-
+| 11
+! scope="row" | {{sortname|Ryan|Rickelton}}
+| {{cr|SA}} || {{INRConvert|1|c|lk=on}}
+|-
+| 12
+! scope="row" | {{sortname|Quinton de|Kock}}
+| {{cr|SA}} || {{INRConvert|1|c|lk=on}}
+|-
+| 13
+! scope="row" | {{sortname|Corbin|Bosch}}
+| {{cr|SA}} || {{INRConvert|75|l|lk=on}}
+|-
+| 14
+! scope="row" | {{sortname|Raj Angad|Bawa}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 15
+! scope="row" | {{sortname|Ashwani|Kumar|dab=cricketer}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 16
+! scope="row" | {{sortname|Raghu|Sharma|dab=cricketer}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+|}
+{{col-end}}
+{{clear}}
+{{col-begin}}
+{{col-break|width=50%}}
+{| class="wikitable plainrowheaders"
+|+ style="background:#{{IPL Team colors 1|pbks}}" | [[Punjab Kings|<span style="color:{{IPL Team colors 2|pbks}}">Punjab Kings</span>]]
+|-
+! scope="col" | No.
+! scope="col" | Player
+! scope="col" | Nationality
+! scope="col" | Salary
+|-
+| 1
+! scope="row" | {{sortname|Shreyas|Iyer}}
+| {{cr|IND}} || {{INRConvert|26.75|c|lk=on}}
+|-
+| 2
+! scope="row" | {{sortname|Yuzvendra|Chahal}}
+| {{cr|IND}} || {{INRConvert|18|c|lk=on}}
+|-
+| 3
+! scope="row" | {{sortname|Hardik|Pandya}}
+| {{cr|IND}} || {{INRConvert|18|c|lk=on}}
+|-
+| 4
+! scope="row" | {{sortname|Marcus|Stoinis}}
+| {{cr|AUS}} || {{INRConvert|11|c|lk=on}}
+|-
+| 5
+! scope="row" | {{sortname|Marco|Jansen}}
+| {{cr|SA}} || {{INRConvert|7|c|lk=on}}
+|-
+| 6
+! scope="row" | {{sortname|Shashank|Singh}}
+| {{cr|IND}} || {{INRConvert|5.5|c|lk=on}}
+|-
+| 7
+! scope="row" | {{sortname|Ben|Dwarshuis}}
+| {{cr|AUS}} || {{INRConvert|4.4|c|lk=on}}
+|-
+| 8
+! scope="row" | {{sortname|Prabhsimran|Singh}}
+| {{cr|IND}} || {{INRConvert|4|c|lk=on}}
+|-
+| 9
+! scope="row" | {{sortname|Priyansh|Arya}}
+| {{cr|IND}} || {{INRConvert|3.8|c|lk=on}}
+|-
+| 10
+! scope="row" | {{sortname|Cooper|Connolly}}
+| {{cr|AUS}} || {{INRConvert|3|c|lk=on}}
+|-
+| 11
+! scope="row" | {{sortname|Azmatullah|Omarzai}}
+| {{cr|AFG}} || {{INRConvert|2.4|c|lk=on}}
+|-
+| 12
+! scope="row" | {{sortname|Vijaykumar|Vyshak}}
+| {{cr|IND}} || {{INRConvert|1.8|c|lk=on}}
+|-
+| 13
+! scope="row" | {{sortname|Yash|Thakur}}
+| {{cr|IND}} || {{INRConvert|1.6|c|lk=on}}
+|-
+| 14
+! scope="row" | {{sortname|Harpreet|Brar}}
+| {{cr|IND}} || {{INRConvert|1.5|c|lk=on}}
+|-
+| 15
+! scope="row" | {{sortname|Vishnu|Vinod}}
+| {{cr|IND}} || {{INRConvert|95|l|lk=on}}
+|-
+| 16
+! scope="row" | {{sortname|Xavier|Bartlett}}
+| {{cr|AUS}} || {{INRConvert|80|l|lk=on}}
+|-
+| 17
+! scope="row" | {{sortname|Harnoor|Pannu}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 18
+! scope="row" | {{sortname|Musheer|Khan}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 19
+! scope="row" | {{sortname|Suryansh|Shedge}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|}
+{{col-break|width=50%}}
+{| class="wikitable plainrowheaders"
+|+ style="background:#{{IPL Team colors 1|rr}}" | [[Rajasthan Royals|<span style="color:{{IPL Team colors 2|rr}}">Rajasthan Royals</span>]]
+|-
+! scope="col" | No.
+! scope="col" | Player
+! scope="col" | Nationality
+! scope="col" | Salary
+|-
+| 1
+! scope="row" | {{sortname|Yashasvi|Jaiswal}}
+| {{cr|IND}} || {{INRConvert|18|c|lk=on}}
+|-
+| 2
+! scope="row" | {{sortname|Riyan|Parag}}
+| {{cr|IND}} || {{INRConvert|14|c|lk=on}}
+|-
+| 3
+! scope="row" | {{sortname|Ravindra|Jadeja}}
+| {{cr|IND}} || {{INRConvert|14|c|lk=on}}
+|-
+| 4
+! scope="row" | {{sortname|Dhruv|Jurel}}
+| {{cr|IND}} || {{INRConvert|14|c|lk=on}}
+|-
+| 5
+! scope="row" | {{sortname|Jofra|Archer}}
+| {{cr|ENG}} || {{INRConvert|12.50|c|lk=on}}
+|-
+| 6
+! scope="row" | {{sortname|Mohammed|Shami}}
+| {{cr|IND}} || {{INRConvert|8|c|lk=on}}
+|-
+| 7
+! scope="row" | {{sortname|Ravi|Bishnoi}}
+| {{cr|IND}} || {{INRConvert|7.2|c|lk=on}}
+|-
+| 8
+! scope="row" | {{sortname|Sandeep|Sharma}}
+| {{cr|IND}} || {{INRConvert|4|c|lk=on}}
+|-
+| 9
+! scope="row" | {{sortname|Nandre|Burger}}
+| {{cr|SA}} || {{INRConvert|3.5|c|lk=on}}
+|-
+| 10
+! scope="row" | {{sortname|Dasun|Shanaka}}
+| {{cr|SL}} || {{INRConvert|2|c|lk=on}}
+|-
+| 11
+! scope="row" | {{sortname|Vaibhav|Sooryavanshi}}
+| {{cr|IND}} || {{INRConvert|1.1|c|lk=on}}
+|-
+| 12
+! scope="row" | {{sortname|Donovan|Ferreira}}
+| {{cr|SA}} || {{INRConvert|1|c|lk=on}}
+|-
+| 13
+! scope="row" | {{sortname|Sushant|Mishra}}
+| {{cr|IND}} || {{INRConvert|90|l|lk=on}}
+|-
+| 14
+! scope="row" | {{sortname|Shubham|Dubey}}
+| {{cr|IND}} || {{INRConvert|80|l|lk=on}}
+|-
+| 15
+! scope="row" | {{sortname|Manimaran|Siddharth}}
+| {{cr|IND}} || {{INRConvert|75|l|lk=on}}
+|-
+| 16
+! scope="row" | {{sortname|Lhuan-dre|Pretorius}}
+| {{cr|SA}} || {{INRConvert|30|l|lk=on}}
+|-
+| 17
+! scope="row" | {{sortname|Aman Rao|Perla}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 18
+! scope="row" | {{sortname|Brijesh|Sharma}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 19
+! scope="row" | {{sortname|Yash Raj|Punja}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+|}
+{{col-end}}
+{{clear}}
+{{col-begin}}
+{{col-break|width=50%}}
+{| class="wikitable plainrowheaders"
+|+ style="background:#{{IPL Team colors 1|rcb}}" | [[Royal Challengers Bengaluru|<span style="color:{{IPL Team colors 2|rcb}}">Royal Challengers Bengaluru</span>]]
+|-
+! scope="col" | No.
+! scope="col" | Player
+! scope="col" | Nationality
+! scope="col" | Salary
+|-
+| 1
+! scope="row" | {{sortname|Virat|Kohli}}
+| {{cr|IND}} || {{INRConvert|21|c|lk=on}}
+|-
+| 2
+! scope="row" | {{sortname|Josh|Hazlewood}}
+| {{cr|AUS}} || {{INRConvert|12.5|c|lk=on}}
+|-
+| 3
+! scope="row" | {{sortname|Phil|Salt}}
+| {{cr|ENG}} || {{INRConvert|11.5|c|lk=on}}
+|-
+| 4
+! scope="row" | {{sortname|Rajat|Patidar}}
+| {{cr|IND}} || {{INRConvert|11|c|lk=on}}
+|-
+| 5
+! scope="row" | {{sortname|Jitesh|Sharma}}
+| {{cr|IND}} || {{INRConvert|11|c|lk=on}}
+|-
+| 6
+! scope="row" | {{sortname|Bhuvneshwar|Kumar}}
+| {{cr|IND}} || {{INRConvert|10.75|c|lk=on}}
+|-
+| 7
+! scope="row" | {{sortname|Venkatesh|Iyer}}
+| {{cr|IND}} || {{INRConvert|7|c|lk=on}}
+|-
+| 8
+! scope="row" | {{sortname|Rasikh|Salam}}
+| {{cr|IND}} || {{INRConvert|6|c|lk=on}}
+|-
+| 8
+! scope="row" | {{sortname|Krunal|Pandya}}
+| {{cr|IND}} || {{INRConvert|5.75|c|lk=on}}
+|-
+| 10
+! scope="row" | {{sortname|Yash|Dayal}}
+| {{cr|IND}} || {{INRConvert|5|c|lk=on}}
+|-
+| 11
+! scope="row" | {{sortname|Tim|David}}
+| {{cr|AUS}} || {{INRConvert|3|c|lk=on}}
+|-
+| 12
+! scope="row" | {{sortname|Suyash|Sharma}}
+| {{cr|IND}} || {{INRConvert|2.6|c|lk=on}}
+|-
+| 13
+! scope="row" | {{sortname|Devdutt|Padikkal}}
+| {{cr|IND}} || {{INRConvert|2|c|lk=on}}
+|-
+| 14
+! scope="row" | {{sortname|Jacob|Duffy}}
+| {{cr|NZ}} || {{INRConvert|2|c|lk=on}}
+|-
+| 15
+! scope="row" | {{sortname|Nuwan|Thushara}}
+| {{cr|SL}} || {{INRConvert|1.6|c|lk=on}}
+|-
+| 16
+! scope="row" | {{sortname|Romario|Shepherd}}
+| {{cr|WIN}} || {{INRConvert|1.5|c|lk=on}}
+|-
+| 17
+! scope="row" | {{sortname|Jordan|Cox|Jordan Cox (cricketer)}}
+| {{cr|ENG}} || {{INRConvert|75|l|lk=on}}
+|-
+| 18
+! scope="row" | {{sortname|Abhinandan|Singh}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 19
+! scope="row" | {{sortname|Kanishk|Chouhan}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 20
+! scope="row" | {{sortname|Vicky|Ostwal}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+|}
+{{col-break|width=50%}}
+{| class="wikitable plainrowheaders"
+|+ style="background:#{{IPL Team colors 1|srh}}" | [[Sunrisers Hyderabad|<span style="color:{{IPL Team colors 2|srh}}">Sunrisers Hyderabad</span>]]
+|-
+! scope="col" | No.
+! scope="col" | Player
+! scope="col" | Nationality
+! scope="col" | Salary
+|-
+| 1
+! scope="row" | {{sortname|Heinrich|Klaasen}}
+| {{cr|SA}} || {{INRConvert|23|c|lk=on}}
+|-
+| 2
+! scope="row" | {{sortname|Pat|Cummins}}
+| {{cr|AUS}} || {{INRConvert|18|c|lk=on}}
+|-
+| 3
+! scope="row" | {{sortname|Abhishek|Sharma}}
+| {{cr|IND}} || {{INRConvert|14|c|lk=on}}
+|-
+| 4
+! scope="row" | {{sortname|Ishan|Kishan}}
+| {{cr|IND}} || {{INRConvert|11.25|c|lk=on}}
+|-
+| 5
+! scope="row" | {{sortname|Nitish Kumar|Reddy}}
+| {{cr|IND}} || {{INRConvert|6|c|lk=on}}
+|-
+| 6
+! scope="row" | {{sortname|T.|Natarajan}}
+| {{cr|IND}} || {{INRConvert|5|c|lk=on}}
+|-
+| 7
+! scope="row" | {{sortname|Khaleel|Ahmed}}
+| {{cr|IND}} || {{INRConvert|4.8|c|lk=on}}
+|-
+| 8
+! scope="row" | {{sortname|Nathan|Ellis}}
+| {{cr|AUS}} || {{INRConvert|2|c|lk=on}}
+|-
+| 9
+! scope="row" | {{sortname|Salil|Arora}}
+| {{cr|IND}} || {{INRConvert|1.5|c|lk=on}}
+|-
+| 10
+! scope="row" | {{sortname|Eshan|Malinga}}
+| {{cr|SL}} || {{INRConvert|1.2|c|lk=on}}
+|-
+| 11
+! scope="row" | {{sortname|Brydon|Carse}}
+| {{cr|ENG}} || {{INRConvert|1|c|lk=on}}
+|-
+| 12
+! scope="row" | {{sortname|Smaran|Ravichandran}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 13
+! scope="row" | {{sortname|Aniket|Verma}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 14
+! scope="row" | {{sortname|Harsh|Dubey}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 15
+! scope="row" | {{sortname|Krains|Fuletra}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 16
+! scope="row" | {{sortname|Praful|Hinge}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 17
+! scope="row" | {{sortname|Sakib|Hussain}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+| 18
+! scope="row" | {{sortname|Shivang|Kumar}}
+| {{cr|IND}} || {{INRConvert|30|l|lk=on}}
+|-
+|}
+{{col-end}}
+{{clear}}
+
+==Auction==
+
+==Support staff changes==
+<!-- only noteworthy staff changes should be included here; not everything needs to be mentioned here -->
+{| class="wikitable sortable plainrowheaders"
+|+ Support staff changes for the 2027 Indian Premier League
+! scope="col" | Team
+! scope="col" | Position
+! scope="col" | Outgoing
+! scope="col" | Incoming
+! scope="col" class="unsortable" | {{Ref.}}
+|-
+! rowspan="7" | [[Chennai Super Kings]]
+| Head coach || {{sortname|Stephen|Fleming}} || {{sortname|Zaheer|Khan}} || <ref name="CricinfoZaheerCSK">{{cite web |last=Cricinfo Staff |title=Chennai Super Kings bring in Zaheer Khan as head coach for IPL 2027 |url=https://www.espn.in/cricket/story/_/id/49998068/chennai-super-kings-bring-zaheer-khan-head-coach |website=[[ESPNcricinfo]] |date=September 21, 2026 |access-date=October 21, 2026 |language=en}}</ref>
+|-
+| Mentor || {{N/A}} || {{sortname|MS|Dhoni}} || <ref>{{Cite news | url=https://english.mathrubhumi.com/sports/cricket/ms-dhoni-csk-team-mentor-ipl-2027-rejbpfpj | title=MS Dhoni gets new role at CSK; to become Team Mentor from IPL 2027 | work=Mathrubhumi English | date=17 November 2026 | access-date=17 November 2026}}</ref>
+
+|-
+| Assistant coach || {{N/A}} || {{sortname|Albie|Morkel}}<br>{{sortname|Gareth|Batty}}<br>{{sortname|Sridharan|Sriram}} || rowspan="5" | <ref name="CSKSupportStaff">{{cite web |last=CSK Staff |title=Chennai Super Kings announce support staff: Mohit Sharma, Albie Morkel and Gareth Batty Come on Board|url=https://www.chennaisuperkings.com/news/newsdetailspage/5818/3 |website=[[Chennai Super Kings]] |date=October 27, 2026 |access-date=October 27, 2026 |language=en}}</ref>
+|-
+| Batting coach || {{sortname|Michael|Hussey}} || {{n/a}} 
+|-
+| Bowling coach || {{sortname|Eric|Simons}} || {{sortname|Mohit|Sharma}} 
+|-
+| Assistant batting coach || {{sortname|Rajiv|Kumar|Rajiv Kumar (cricketer)}} || {{n/a}} 
+|-
+| Assistant bowling coach || {{sortname|Sridharan|Sriram}} || {{n/a}} 
+|-
+! rowspan="5" |[[Delhi Capitals]]
+| Head coach|| {{sortname|Hemang|Badani}} || rowspan="2" | {{sortname|Sourav|Ganguly}} ||<ref name="CricbuzzGangulyDC">{{cite web |last=Cricbuzz Staff |title=Sourav Ganguly appointed Delhi Capitals head coach |url=https://www.cricbuzz.com/cricket-news/140411/sourav-ganguly-appointed-delhi-capitals-head-coach-cricbuzzcom |website=[[Cricbuzz]] |date=October 6, 2026 |access-date=October 21, 2026 |language=en}}</ref>
+|-
+| Director of cricket|| {{sortname|Venugopal|Rao|Venugopal Rao (cricketer)}} ||
+|-
+| Assistant coach  || {{sortname|Ian|Bell}} || {{sortname|Yuvraj|Singh}} || <ref name="CricbuzzYuvrajDC">{{cite web |last=Cricbuzz Staff |title=Yuvraj Singh appointed Delhi Capitals assistant and batting coach ahead of IPL 2027 |url=https://www.cricbuzz.com/cricket-news/140505/yuvraj-singh-appointed-dc-assistant-and-batting-coach-ahead-of-ipl-2027-cricbuzzcom |website=[[Cricbuzz]] |date=October 13, 2026 |access-date=October 21, 2026 |language=en}}</ref>
+
+|-
+| Fast bowling coach || {{sortname|Munaf|Patel}} || {{sortname|Chaminda|Vaas}} || <ref name="CricbuzzVaasDC">{{cite web |last=Cricbuzz Staff |title=DC appoint Chaminda Vaas as fast bowling coach |url=https://www.cricbuzz.com/cricket-news/140548/ipl-2027-delhi-capitals-appoint-chaminda-vaas-as-fast-bowling-coach-cricbuzzcom |website=[[Cricbuzz]] |date=October 17, 2026 |access-date=October 21, 2026 |language=en}}</ref>
+
+|-
+| Spin bowling coach || {{N/A}} || {{sortname|Amit|Mishra}} || <ref name="CricbuzzMishraDC">{{cite web |last=Cricbuzz Staff |title=Amit Mishra returns to Delhi Capitals as spin bowling coach |url=https://www.cricbuzz.com/cricket-news/140600/amit-mishra-returns-to-delhi-capitals-as-spin-bowling-coach |website=[[Cricbuzz]] |date=October 21, 2026 |access-date=October 21, 2026 |language=en}}</ref>
+|-
+! rowspan="6" | [[Mumbai Indians]]
+| Head coach || [[Mahela Jayawardene]] || [[Kieron Pollard]] ||
+|-
+| Batting coach || {{sortname|Kieron|Pollard}} || {{sortname|Robin|Uthappa}} ||
+|-
+| Bowling coach || {{sortname|Lasith|Malinga}}<br>{{sortname|Paras|Mhambrey}} ||{{sortname|Mitchell|McClenaghan}} ||
+|-
+| Fielding coach || {{sortname|Carl|Hopkinson}} || {{sortname|T.|Dilip|Dilip T.|}} ||
+|-
+| Development bowling coach || {{NA}} || {{sortname|Dhawal|Kulkarni}} ||
+|}
+
+==Withdrawn players==
+
+==References==
+{{reflist}}
+
+<!-- {{2027 Indian Premier League}} -->
+{{Indian Premier League}}
+{{Portal bar|India|Cricket}}
+
+<!-- [[Category:2027 Indian Premier League|auction]] -->
+[[Category:Indian Premier League personnel changes]]
+[[Category:2027 Indian Premier League]]

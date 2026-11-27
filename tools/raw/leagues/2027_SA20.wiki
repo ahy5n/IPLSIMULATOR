@@ -66,7 +66,7 @@ In the auction, [[Joburg Super Kings]] made six signings, including [[Faf du Ple
 ![[Durban's Super Giants]] 
 | [[Kingsmead Cricket Ground]]
 | [[Aiden Markram]]
-| [[Lance Klusener]]<ref>{{cite web |title=Lance Klusener Reappointed as Head Coach of Durban's Super Giants for Fourth Season |url=https://www.durbanssupergiants.com/durban-super-giants/categories/press-release/lance-klusener-reappointed-head-coach-durbans-super-giants-sa20-2025-26 |access-date=3 August 2026 |website=SA20}}</ref>
+| [[Kane Williamson]]<ref>{{cite web |title=Durban's Super Giants set to appoint Williamson as head coach for SA20|url=https://www.cricinfo.com/story/sa20-dsg-durban-s-super-giants-set-to-appoint-kane-williamson-as-head-coach-for-2027-season-1563842 |access-date=25 November 2026 |website=Cricinfo}}</ref>
 |-
 ! [[Joburg Super Kings]] 
 | [[Wanderers Stadium]]
@@ -114,7 +114,8 @@ The player auction is set to take place on 7 October 2026.<ref>{{Cite web|url=ht
 |publisher=Club Cricket South Africa
 |access-date=3 August 2026
 }}</ref><ref>{{Cite web|url=https://www.cricbuzz.com/cricket-news/140427/sa20-auction-pollard-rowles-headline-super-kings-buys|title=SA20 Auction: Pollard, Rowles headline Super Kings buys|access-date=7 October 2026|work=Cricbuzz}}</ref><ref>{{Cite web|url=https://www.clubcricket.co.za/latestnews/sa20-player-auction-updates/|title=SA20 player auction recap > who joined, where, for how much?|access-date=7 October 2026|work=Cricinfo}}</ref><ref>{{Cite web|url=https://www.clubcricket.co.za/latestnews/sa20-season-five-updates/|title=SA20 squads for season 5 – who has been signed for 2027 tournament?|access-date=7 October 2026|work=Cricinfo}}</ref>
-{| class="wikitable" width="75%" style="text-align:left ;white-space:nowrap ; font-size:100%"
+{{Wide table start}}
+{| class="wikitable" style="text-align:left; white-space:nowrap;"
 |-
 !style="background:#de3b40; color: white; text-align:center;"|[[Durban's Super Giants|<span style="color:white;">Durban's Super Giants</span>]]
 !style="background:yellow; color:#00733C; text-align:center;"|[[Joburg Super Kings|<span style="color:#00733C;">Joburg Super Kings</span>]]
@@ -146,23 +147,23 @@ The player auction is set to take place on 7 October 2026.<ref>{{Cite web|url=ht
 | valign=top|
 * [[Faf du Plessis]]
 * [[Donovan Ferreira]]
-* {{cricon|WIN}} [[Kieron Pollard]]
-* {{cricon|WIN}} [[Jason Holder]]
-* [[Leus Du Plooy]]
 * [[Dian Forrester]]
+* {{cricon|USA}} [[Andries Gous]]
+* {{cricon|WIN}} [[Jason Holder]]
+* [[Duan Jansen]]
 * {{cricon|ENG}} [[Jamie Overton]]
+* {{cricon|ENG}} [[Leus Du Plooy]]
+* [[Rilee Rossouw]]
 * [[Prenelan Subrayen]]
 * [[Jarren Bacher]]
 * [[Janco Smit]]
-* [[Duan Jansen]]
 * [[Matthew de Villiers]]
-* [[Rilee Rossouw]]
 * {{cricon|WIN}} [[Akeal Hosein]]
 * {{cricon|ENG}} [[James Vince]]
 * [[Jason Rowles]]
 * [[Dayyaan Galiem]]
 * {{cricon|ZIM}} [[Blessing Muzarabani]]
-* {{cricon|USA}} [[Andries Gous]]
+* {{cricon|ENG}} [[Aneurin Donald]]
 | valign=top|
 * {{cricon|AFG}} [[Rashid Khan]]
 * [[George Linde]]
@@ -245,6 +246,7 @@ The player auction is set to take place on 7 October 2026.<ref>{{Cite web|url=ht
 * [[CJ King]]
 |-
 |}
+{{Wide table end}}
 
 ==Venues==
 {| class="wikitable" style="text-align:center;"

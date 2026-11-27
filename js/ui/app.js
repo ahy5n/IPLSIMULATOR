@@ -12,11 +12,12 @@ import * as seasonScreen from './season.js';
 import * as retainScreen from './retain.js';
 import * as tradeScreen from './trade.js';
 import * as hubScreen from './hub.js';
-import { refreshPlayerFacts, createCareer, beginRetain, finishRetain, beginAuction, auctionScenario, finishAuction, beginSeason, seasonScenario, finishSeason, leagueBase, USER } from '../engine/career.js';
+import * as directScreen from './direct.js';
+import { finishDirect, refreshPlayerFacts, createCareer, beginRetain, finishRetain, beginAuction, auctionScenario, finishAuction, beginSeason, seasonScenario, finishSeason, leagueBase, USER } from '../engine/career.js';
 import { activateLeague } from '../engine/league.js';
 
 const SAVE_KEY = 'ipl-auction-sim:save:v1';
-const SCREENS = { setup: setupScreen, pre: preScreen, auction: auctionScreen, results: resultsScreen, season: seasonScreen, retain: retainScreen, trade: tradeScreen, hub: hubScreen };
+const SCREENS = { setup: setupScreen, pre: preScreen, auction: auctionScreen, results: resultsScreen, season: seasonScreen, retain: retainScreen, trade: tradeScreen, hub: hubScreen, direct: directScreen };
 
 const root = document.getElementById('app');
 const cache = {};
@@ -60,6 +61,11 @@ const ctx = {
     const g = ctx.game, c = g.career, lg = ev.lg, me = c.coaches[USER].jobs[lg];
     g.league = lg; g.setup.team = me;
     activateLeague(lg);
+    if (ev.kind === 'direct') {
+      c.pending = { ev: ev.id, kind: 'direct', lg };
+      ctx.save(); ctx.go('direct');
+      return;
+    }
     if (ev.kind === 'retain') {
       c.pending = { ev: ev.id, kind: 'retain', lg };
       const r = beginRetain(c, ev);
@@ -83,12 +89,19 @@ const ctx = {
     if (!pd) return ctx.go('hub');
     g.league = pd.lg; g.setup.team = g.career.coaches[USER].jobs[pd.lg];
     activateLeague(pd.lg);
-    if (pd.kind === 'retain') ctx.go('retain');
+    if (pd.kind === 'direct') ctx.go('direct');
+    else if (pd.kind === 'retain') ctx.go('retain');
     else if (pd.kind === 'auction') { ctx.scn = auctionScenario(g.career); ctx.go(g.auction?.phase === 'done' ? 'results' : 'pre'); }
     else { ctx.scn = seasonScenario(g.career); ctx.go('season'); }
   },
 
   pendingEvent() { const c = ctx.game.career; return c.events.find((e) => e.id === c.pending?.ev); },
+
+  careerDirectDone() {
+    const g = ctx.game;
+    finishDirect(g.career, ctx.pendingEvent());
+    ctx.save(); ctx.go('hub');
+  },
 
   careerAuctionDone() {
     const g = ctx.game;

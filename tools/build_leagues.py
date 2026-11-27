@@ -16,12 +16,14 @@ import json, math, os, re, sys, time, urllib.parse, urllib.request, hashlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, 'tools', 'raw', 'leagues')
 OUT = os.path.join(ROOT, 'data', 'career')
-TODAY = (2026, 10, 17)
+TODAY = (2026, 11, 27)
 UA = 'Mozilla/5.0 ipl-auction-sim data builder (local)'
 
 PAGES = {
     'psl': '2026 Pakistan Super League',
     'psl-signings': '2026 Pakistan Super League personnel signings and auction',
+    'psl27-signings': '2027 Pakistan Super League personnel signings and auction',
+    'ipl27': 'List of 2027 Indian Premier League personnel changes',
     'sa20': '2027 SA20',
     'sa20-signings': 'List of 2027 SA20 auctions and personnel signings',
     'hundred': '2026 The Hundred season',
@@ -41,7 +43,7 @@ TEAMS = {
         ('RWP', 'Rawalpindiz', ['Rawalpindiz', 'Pindiz', 'Rawalpindi Pindiz'], '#C8102E', '#0A2240', 'Pindi Cricket Stadium', 'Justin Kemp'),
     ],
     'sa20': [
-        ('DSG', "Durban's Super Giants", ["Durban's Super Giants"], '#147FD9', '#E2B33C', 'Kingsmead, Durban', 'Lance Klusener'),
+        ('DSG', "Durban's Super Giants", ["Durban's Super Giants"], '#147FD9', '#E2B33C', 'Kingsmead, Durban', 'Kane Williamson'),
         ('JSK', 'Joburg Super Kings', ['Joburg Super Kings'], '#F5D000', '#00733C', 'Wanderers, Johannesburg', 'Albie Morkel'),
         ('MICT', 'MI Cape Town', ['MI Cape Town'], '#004BA0', '#D1AB3E', 'Newlands, Cape Town', 'Robin Peterson'),
         ('PR', 'Paarl Royals', ['Paarl Royals'], '#FF348A', '#1C2C5B', 'Boland Park, Paarl', 'Trevor Penney'),
@@ -59,12 +61,13 @@ TEAMS = {
         ('WF', 'Welsh Fire', ['Welsh Fire'], '#B5121B', '#111111', 'Sophia Gardens, Cardiff', 'Mike Hussey'),
     ],
 }
-IPL_COACHES = {'CSK': 'Stephen Fleming', 'KKR': 'Abhishek Nayar', 'PBKS': 'Ricky Ponting', 'RR': 'Kumar Sangakkara',
-               'RCB': 'Andy Flower', 'DC': 'Hemang Badani', 'GT': 'Ashish Nehra', 'LSG': 'Justin Langer',
-               'MI': 'Mahela Jayawardene', 'SRH': 'Daniel Vettori'}
+# 2027 head coaches (Zaheer Khan, Sourav Ganguly and Kieron Pollard are new this season).
+IPL_COACHES = {'CSK': 'Zaheer Khan', 'KKR': 'Abhishek Nayar', 'PBKS': 'Ricky Ponting', 'RR': 'Kumar Sangakkara',
+               'RCB': 'Andy Flower', 'DC': 'Sourav Ganguly', 'GT': 'Ashish Nehra', 'LSG': 'Justin Langer',
+               'MI': 'Kieron Pollard', 'SRH': 'Daniel Vettori'}
 # Reputation 0-100: titles, years in the job and standing in the game. A judgement call, kept in one place.
 COACH_REP = {
-    'Stephen Fleming': 90, 'Mahela Jayawardene': 87, 'Ricky Ponting': 84, 'Ashish Nehra': 84, 'Andy Flower': 85,
+    'Zaheer Khan': 68, 'Kane Williamson': 64, 'Stephen Fleming': 90, 'Mahela Jayawardene': 87, 'Ricky Ponting': 84, 'Ashish Nehra': 84, 'Andy Flower': 85,
     'Kumar Sangakkara': 78, 'Daniel Vettori': 77, 'Justin Langer': 77, 'Hemang Badani': 66, 'Abhishek Nayar': 64,
     'Jason Gillespie': 72, 'Luke Ronchi': 67, 'Ravi Bopara': 58, 'Russell Domingo': 69, 'Tim Paine': 57,
     'Ottis Gibson': 70, 'Moin Khan': 61, 'Justin Kemp': 55, 'Lance Klusener': 67, 'Albie Morkel': 58,
@@ -73,10 +76,10 @@ COACH_REP = {
 }
 # Well-known coaches without a franchise head-coach job in these four leagues, so the job market has
 # candidates. Availability is the game's assumption, not a claim about their plans.
-FREE_COACHES = {'Tom Moody': 80, 'Trevor Bayliss': 79, 'Mickey Arthur': 74, 'Gary Kirsten': 81, 'Mark Boucher': 70,
+FREE_COACHES = {'Stephen Fleming': 90, 'Mahela Jayawardene': 87, 'Hemang Badani': 66, 'Lance Klusener': 67, 'Tom Moody': 80, 'Trevor Bayliss': 79, 'Mickey Arthur': 74, 'Gary Kirsten': 81, 'Mark Boucher': 70,
                 'Simon Katich': 68, 'Graham Ford': 67, 'Darren Lehmann': 71, 'Aaqib Javed': 63, 'Faf du Plessis': 60}
 COACH_COUNTRY = {
-    'Stephen Fleming': 'New Zealand', 'Mahela Jayawardene': 'Sri Lanka', 'Ricky Ponting': 'Australia', 'Ashish Nehra': 'India',
+    'Zaheer Khan': 'India', 'Kane Williamson': 'New Zealand', 'Stephen Fleming': 'New Zealand', 'Mahela Jayawardene': 'Sri Lanka', 'Ricky Ponting': 'Australia', 'Ashish Nehra': 'India',
     'Andy Flower': 'Zimbabwe', 'Kumar Sangakkara': 'Sri Lanka', 'Daniel Vettori': 'New Zealand', 'Justin Langer': 'Australia',
     'Hemang Badani': 'India', 'Abhishek Nayar': 'India', 'Jason Gillespie': 'Australia', 'Luke Ronchi': 'New Zealand',
     'Ravi Bopara': 'England', 'Russell Domingo': 'South Africa', 'Tim Paine': 'Australia', 'Ottis Gibson': 'West Indies',
@@ -183,6 +186,71 @@ def team_lookup(league):
         for a in aliases + [name]:
             m[a] = tid
     return m
+
+
+IPL_TEAM_IDS = {'Chennai Super Kings': 'CSK', 'Mumbai Indians': 'MI', 'Royal Challengers Bengaluru': 'RCB', 'Kolkata Knight Riders': 'KKR',
+                'Rajasthan Royals': 'RR', 'Sunrisers Hyderabad': 'SRH', 'Delhi Capitals': 'DC', 'Punjab Kings': 'PBKS',
+                'Gujarat Titans': 'GT', 'Lucknow Super Giants': 'LSG'}
+# Remaining purses before the 2027 auction (iplt20.com, Nov 2026), in lakh.
+IPL27_PURSE = {'CSK': 2805, 'DC': 3950, 'GT': 875, 'KKR': 4165, 'LSG': 4745, 'MI': 3025, 'PBKS': 1860, 'RR': 2705, 'RCB': 1415, 'SRH': 4015}
+IPL27_RETIRED = {'ajinkyarahane', 'msdhoni'}
+# Released players reported as NOT on the 2027 register.
+IPL27_NOT_REGISTERED = {'mustafizurrahman', 'shakibalhasan'}
+CODE_COUNTRY = {'IND': 'India', 'ENG': 'England', 'AUS': 'Australia', 'NZ': 'New Zealand', 'SA': 'South Africa', 'WI': 'West Indies',
+                'SL': 'Sri Lanka', 'AFG': 'Afghanistan', 'BAN': 'Bangladesh', 'ZIM': 'Zimbabwe', 'NAM': 'Namibia', 'PAK': 'Pakistan'}
+
+
+def parse_ipl27_retained():
+    """Each team's retained players for IPL 2027 with salaries (lakh), from the personnel-changes page."""
+    s = raw_page('ipl27')
+    block = s[s.index('==Player retention=='):s.index('==Auction==')]
+    out = {}
+    for tbl in block.split('{| class')[1:]:
+        cap = re.search(r'\|\+[^\n]*\[\[([^|\]]+)', tbl)
+        tid = IPL_TEAM_IDS.get(cap.group(1)) if cap else None
+        if not tid:
+            continue
+        for r in re.split(r'\n\|-', tbl):
+            nm = re.search(r'\{\{sortname\|([^|}]*)\|([^|}]*)(?:\|([^}|]*))?', r)
+            if nm:
+                name, title = (nm.group(1) + ' ' + nm.group(2)).strip(), (nm.group(3) or (nm.group(1) + ' ' + nm.group(2))).strip()
+            else:
+                m = re.search(r'!\s*scope="row"\s*\|\s*\[\[([^|\]]+)(?:\|([^\]]+))?\]\]', r)
+                if not m:
+                    continue
+                name, title = (m.group(2) or m.group(1)).strip(), m.group(1).strip()
+            nat = re.search(r'\{\{cr\|([A-Z]+)', r)
+            sal = re.search(r'INRConvert\|([\d.]+)\|(c|l)', r)
+            out.setdefault(tid, []).append(dict(name=name, title=title, flag=CODE_COUNTRY.get(nat.group(1)) if nat else None,
+                                                price=round(float(sal.group(1)) * (100 if sal.group(2) == 'c' else 1)) if sal else None))
+    return out
+
+
+def parse_ipl27_register():
+    """Players reported on the IPL 2027 auction register, with base prices where reported (lakh)."""
+    out = []
+    for line in open(os.path.join(ROOT, 'tools', 'ipl2027_register.txt')):
+        line = line.strip()
+        if line and not line.startswith('#'):
+            name, code, base = (line.split('|') + ['', ''])[:3]
+            out.append(dict(name=name, title=name, flag=CODE_COUNTRY.get(code), base=int(base) if base else None))
+    return out
+
+
+def parse_psl27_direct():
+    """PSL 12 direct signings (Oct-Nov 2026): one marquee player per franchise, fee in PKR lakh."""
+    s = raw_page('psl27-signings')
+    sec = s[s.index('==Direct signings=='):s.index('==Retentions==')]
+    out = []
+    for row in re.split(r'\n\|-', sec):
+        m = LINK.search(row)
+        fee = re.search(r'\{\{PKR\|([\d.]+) million\}\}', row)
+        team = re.findall(r'\[\[([^|\]]+)\]\]', row)
+        if m and fee and team:
+            tid = team_lookup('psl').get(team[-1])
+            if tid and m.group(1) not in team_lookup('psl'):
+                out.append(dict(team=tid, name=(m.group(2) or m.group(1)).strip(), title=m.group(1).strip(), flag=None, fee=round(float(fee.group(1)) * 10)))
+    return out
 
 
 PSL_AUCTION = set()
@@ -362,6 +430,12 @@ def ib_stats(ib):
                 return None
         best, rank = dict(col=col, m=num('matches'), runs=num('runs'), avg=num('bat avg'), wk=num('wickets'), bavg=num('bowl avg')), r
     return best
+
+
+def ib_international(ib):
+    """Has he played international cricket? (A Test, ODI or T20I column in his infobox.)"""
+    cols = [ib_field(ib, f'column{k}').upper() for k in range(1, 5)]
+    return any(c in ('TEST', 'ODI', 'T20I') or 'ONE DAY INTERNATIONAL' in c or 'TEST CRICKET' in c or 'TWENTY20 INTERNATIONAL' in c for c in cols)
 
 
 def ib_country(ib):
@@ -560,7 +634,11 @@ def main():
     except (OSError, ValueError):
         pass
     known_ids = {k['id'] for k in known.values()}
-    titles = sorted({e['title'] for sq, _ in leagues.values() for es in sq.values() for e in es if e['title']})
+    ipl27 = parse_ipl27_retained()
+    register27 = parse_ipl27_register()
+    direct27 = parse_psl27_direct()
+    extra = [e['title'] for es in ipl27.values() for e in es] + [e['title'] for e in register27] + [e['title'] for e in direct27]
+    titles = sorted({e['title'] for sq, _ in leagues.values() for es in sq.values() for e in es if e['title']} | set(extra))
     ib = fetch_infoboxes(titles) if '--fetch' in sys.argv or not os.path.exists(os.path.join(RAW, 'infoboxes.json')) else json.load(open(os.path.join(RAW, 'infoboxes.json')))
     if [t for t in titles if t not in ib] or '--refetch-empty' in sys.argv:
         ib = fetch_infoboxes(titles, '--refetch-empty' in sys.argv)
@@ -584,70 +662,79 @@ def main():
     def add_known(k):
         p = {f: k.get(f) for f in ('id', 'name', 'country', 'role', 'bowlType', 'bat', 'bowl', 'ovr', 'pos', 'bt', 'bs', 'br', 'age', 'capped')}
         p['age'] = k.get('age')
+        p['intl'] = bool(k.get('capped'))
+        return p
+
+    def resolve(e, lg, fees):
+        """The player behind a squad-list entry: an existing IPL player, or a new one rated from Wikipedia."""
+        key = aliases.get(norm(e['name']), norm(e['name']))
+        k = known.get(key)
+        hp = hpages.get(norm(e['name'])) if lg == 'hundred' else None
+        info = ib.get(e['title'] or '', '')
+        dob = (hp and hp['dob']) or ib_dob(info)
+        # Same name, different player (e.g. India's and Pakistan's Abdul Samad): different country
+        # or a birth date that doesn't fit his age.
+        c_here = e['flag'] or (hp and hp['country']) or ib_country(info)
+        if k:
+            if dob and k.get('age'):
+                same = abs(age_on(dob) - (k['age'] + 1)) <= 1   # IPL list ages are from Dec 2025
+            else:
+                same = not c_here or c_here == k['country']
+            if not same:
+                k = None
+        if k:
+            p = players.get(k['id']) or add_known(k)
+            p['intl'] = bool(k.get('capped')) or ib_international(info)
+            # Ages now, from a birth date where we have one (the IPL list gives ages at Dec 2025).
+            d = dob or ipl_dob.get(norm(k['name']))
+            p['age'] = age_on(d) if d else (k.get('age') or 26) + 1
+        else:
+            st = ib_stats(info)
+            country = e['flag'] or (hp and hp['country']) or ib_country(info) or HOME[lg]
+            bt = type_from_style((hp and hp['bowling']) or ib_field(info, 'bowling'))
+            role = (hp and hp['role']) or role_from(info, bt, st)
+            x = features(st)
+            fee = fees.get(norm(e['name']))
+            # League fee is a second signal: a big buy is a good player even with thin numbers.
+            base = 50 + jitter(e['name'], 3)
+            bat = sum(a * b for a, b in zip(wbat, x)) if st and st.get('m') else base
+            bowl = sum(a * b for a, b in zip(wbowl, x)) if st and st.get('m') else base
+            # One-day numbers flatter accumulators who score slowly in T20: cap what they can imply.
+            if st and st['col'] in ('ODI', 'LIST A', 'LA'):
+                bat = min(bat, 72)
+            # What the club pays is a second opinion on the player's level (PSL and SA20 list fees).
+            implied = fee_rating(lg, fee) if lg != 'psl' or norm(e['name']) in PSL_AUCTION else None
+            if implied is not None:
+                main = 'bat' if role in ('BAT', 'WK') or (role == 'AR' and bat >= bowl) else 'bowl'
+                cur = bat if main == 'bat' else bowl
+                new = 0.55 * cur + 0.45 * implied if st and st.get('m') else implied
+                if main == 'bat': bat = new
+                else: bowl = new
+            if role == 'AR' and min(bat, bowl) < 35:
+                role = 'BAT' if bat > bowl else 'BOWL'
+            if role in ('BAT', 'WK'):
+                bowl = 8 + jitter(e['name'] + 'b', 6) if not bt else min(bowl, 30)
+            elif role == 'BOWL':
+                bat = min(bat, 22 + jitter(e['name'] + 'b', 6))
+            bat, bowl = max(5, min(88, round(bat + jitter(e['name'] + 'x', 2)))), max(5, min(88, round(bowl + jitter(e['name'] + 'y', 2))))
+            pid = slug(e['name'])
+            if any(slug(x['name']) == pid for x in known.values()):
+                pid += '-' + slug(country)   # a different player with an IPL namesake
+            while pid in players and norm(players[pid]['name']) != norm(e['name']):
+                pid += '-2'
+            p = players.get(pid) or dict(id=pid, name=e['name'], country=country, role=role,
+                                         bowlType=('spin' if bt in ('OB', 'LB', 'SLA', 'LWS') else 'pace') if bt else None,
+                                         bat=bat, bowl=bowl, ovr=overall(role, bat, bowl), pos=pos_from_role(ib_field(info, 'role')) or default_bands(role, bat, bowl),
+                                         bt=bt if bowl >= 40 else None, bs=None, br=[], age=age_on(dob) if dob else 26 + round(jitter(e['name'] + 'a', 4)),
+                                         capped=bool(hp['capped']) if hp else (bool(st and st['col'] == 'T20I') or bool(re.search(r'odi|test|t20i', info, re.I))))
+        p.setdefault('intl', ib_international(info))
         return p
 
     for lg, (squads, fees) in leagues.items():
         for tid, entries in squads.items():
             for e in entries:
-                key = aliases.get(norm(e['name']), norm(e['name']))
-                k = known.get(key)
+                p = resolve(e, lg, fees)
                 hp = hpages.get(norm(e['name'])) if lg == 'hundred' else None
-                info = ib.get(e['title'] or '', '')
-                dob = (hp and hp['dob']) or ib_dob(info)
-                # Same name, different player (e.g. India's and Pakistan's Abdul Samad): different country
-                # or a birth date that doesn't fit his age.
-                c_here = e['flag'] or (hp and hp['country']) or ib_country(info)
-                if k:
-                    if dob and k.get('age'):
-                        same = abs(age_on(dob) - (k['age'] + 1)) <= 1   # IPL list ages are from Dec 2025
-                    else:
-                        same = not c_here or c_here == k['country']
-                    if not same:
-                        k = None
-                if k:
-                    p = players.get(k['id']) or add_known(k)
-                    # Ages now, from a birth date where we have one (the IPL list gives ages at Dec 2025).
-                    d = dob or ipl_dob.get(norm(k['name']))
-                    p['age'] = age_on(d) if d else (k.get('age') or 26) + 1
-                else:
-                    st = ib_stats(info)
-                    country = e['flag'] or (hp and hp['country']) or ib_country(info) or HOME[lg]
-                    bt = type_from_style((hp and hp['bowling']) or ib_field(info, 'bowling'))
-                    role = (hp and hp['role']) or role_from(info, bt, st)
-                    x = features(st)
-                    fee = fees.get(norm(e['name']))
-                    # League fee is a second signal: a big buy is a good player even with thin numbers.
-                    base = 50 + jitter(e['name'], 3)
-                    bat = sum(a * b for a, b in zip(wbat, x)) if st and st.get('m') else base
-                    bowl = sum(a * b for a, b in zip(wbowl, x)) if st and st.get('m') else base
-                    # One-day numbers flatter accumulators who score slowly in T20: cap what they can imply.
-                    if st and st['col'] in ('ODI', 'LIST A', 'LA'):
-                        bat = min(bat, 72)
-                    # What the club pays is a second opinion on the player's level (PSL and SA20 list fees).
-                    implied = fee_rating(lg, fee) if lg != 'psl' or norm(e['name']) in PSL_AUCTION else None
-                    if implied is not None:
-                        main = 'bat' if role in ('BAT', 'WK') or (role == 'AR' and bat >= bowl) else 'bowl'
-                        cur = bat if main == 'bat' else bowl
-                        new = 0.55 * cur + 0.45 * implied if st and st.get('m') else implied
-                        if main == 'bat': bat = new
-                        else: bowl = new
-                    if role == 'AR' and min(bat, bowl) < 35:
-                        role = 'BAT' if bat > bowl else 'BOWL'
-                    if role in ('BAT', 'WK'):
-                        bowl = 8 + jitter(e['name'] + 'b', 6) if not bt else min(bowl, 30)
-                    elif role == 'BOWL':
-                        bat = min(bat, 22 + jitter(e['name'] + 'b', 6))
-                    bat, bowl = max(5, min(88, round(bat + jitter(e['name'] + 'x', 2)))), max(5, min(88, round(bowl + jitter(e['name'] + 'y', 2))))
-                    pid = slug(e['name'])
-                    if any(slug(x['name']) == pid for x in known.values()):
-                        pid += '-' + slug(country)   # a different player with an IPL namesake
-                    while pid in players and norm(players[pid]['name']) != norm(e['name']):
-                        pid += '-2'
-                    p = players.get(pid) or dict(id=pid, name=e['name'], country=country, role=role,
-                                                 bowlType=('spin' if bt in ('OB', 'LB', 'SLA', 'LWS') else 'pace') if bt else None,
-                                                 bat=bat, bowl=bowl, ovr=overall(role, bat, bowl), pos=pos_from_role(ib_field(info, 'role')) or default_bands(role, bat, bowl),
-                                                 bt=bt if bowl >= 40 else None, bs=None, br=[], age=age_on(dob) if dob else 26 + round(jitter(e['name'] + 'a', 4)),
-                                                 capped=bool(hp['capped']) if hp else (bool(st and st['col'] == 'T20I') or bool(re.search(r'odi|test|t20i', info, re.I))))
                 # Overseas status as the league registers him: a flag in the PSL and SA20 squad tables,
                 # the "Overseas player" note on the Hundred team pages (UK passport holders, Scots and
                 # Jersey players are local there).
@@ -734,25 +821,42 @@ def main():
     if missing:
         print('archetypes for players not in any squad:', ', '.join(missing))
 
-    # IPL: the real 2026 squads (retained + bought at the 2026 auction).
+    # IPL 2027: the real retained squads (17 Nov 2026) with salaries; everyone else from the 2026 squads
+    # who hasn't retired is on the auction register, along with the newly registered names.
     ipl_players = {p['id']: p for p in json.load(open(os.path.join(ROOT, 'data', 'scenarios', 'ipl-2026', 'players.json')))}
     teams26 = json.load(open(os.path.join(ROOT, 'data', 'scenarios', 'ipl-2026', 'teams.json')))
     actual = json.load(open(os.path.join(ROOT, 'data', 'scenarios', 'ipl-2026', 'actual.json')))
     contracts['ipl'] = {t['id']: [] for t in teams26}
-    def known_now(k):
-        p = add_known(k)
-        d = ipl_dob.get(norm(k['name']))
-        p['age'] = age_on(d) if d else (k.get('age') or 26) + 1   # list ages are from Dec 2025
-        return p
-    for t in teams26:
-        for pid in t['retained']:
-            p = ipl_players[pid]
-            players.setdefault(pid, known_now(p))
-            contracts['ipl'][t['id']].append({'id': pid, 'price': p.get('price')})
-    for pid, sale in (actual.items() if isinstance(actual, dict) else ((a['id'], a) for a in actual)):
-        if sale.get('team'):
-            players.setdefault(pid, known_now(ipl_players[pid]))
-            contracts['ipl'][sale['team']].append({'id': pid, 'price': sale.get('price')})
+    retained_ids = set()
+    for tid, rows in ipl27.items():
+        for e in rows:
+            p = resolve(e, 'ipl', {})
+            players[p['id']] = p
+            retained_ids.add(p['id'])
+            contracts['ipl'][tid].append({'id': p['id'], 'price': e['price']})
+    squad26 = [pid for t in teams26 for pid in t['retained']] + [pid for pid, a in actual.items() if a.get('team')]
+    register = {}
+    for e in register27:
+        p = resolve(e, 'ipl', {})
+        players[p['id']] = p
+        if p['id'] not in retained_ids:
+            register[p['id']] = e['base']
+    for pid in squad26:
+        k = ipl_players[pid]
+        if pid in retained_ids or norm(k['name']) in IPL27_RETIRED or norm(k['name']) in IPL27_NOT_REGISTERED:
+            continue
+        p = players.get(pid) or resolve(dict(name=k['name'], title=k['name'], flag=None), 'ipl', {})
+        players[p['id']] = p
+        register.setdefault(p['id'], None)
+    retired = sorted(pid for pid in squad26 if norm(ipl_players[pid]['name']) in IPL27_RETIRED)
+
+    # PSL 12 direct signings join their franchises.
+    for d in direct27:
+        p = resolve(d, 'psl', {})
+        p.setdefault('status', {})['psl'] = 'overseas' if p['country'] != 'Pakistan' else 'local'
+        players[p['id']] = p
+        if not any(c['id'] == p['id'] for cs in contracts['psl'].values() for c in cs):
+            contracts['psl'].setdefault(d['team'], []).append({'id': p['id'], 'price': d['fee'], 'direct': True})
 
     # Coaches
     coaches = {}
@@ -774,7 +878,8 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     json.dump(dict(date='-'.join(map(str, TODAY)), players=sorted(players.values(), key=lambda p: p['id']), contracts=contracts,
                    coaches=sorted(coaches.values(), key=lambda c: c['id']), teams=teams,
-                   champions={lg: dict(year=2026, champion=c, runnerUp=r) for lg, (c, r) in champions.items()}),
+                   champions={lg: dict(year=2026, champion=c, runnerUp=r) for lg, (c, r) in champions.items()},
+                   registers={'ipl': {'2027': register}}, purses={'ipl': {'2027': IPL27_PURSE}}, retired=retired),
               open(os.path.join(OUT, 'world.json'), 'w'), separators=(',', ':'))
     # Checks: archetypes that don't fit where a player bats.
     odd = [f"{p['name']} ({p['bs']}, {'/'.join(p['pos'])})" for p in players.values()

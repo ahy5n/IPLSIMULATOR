@@ -25,7 +25,7 @@ import * as D from './dynasty.js';
 
 const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x));
 export const USER = 'you';
-const KIND_ORDER = { develop: 0, trade: 1, retain: 2, auction: 3, season: 4 };
+const KIND_ORDER = { develop: 0, trade: 1, direct: 1.5, retain: 2, auction: 3, season: 4 };
 
 // ---------- dates ----------
 export const dateKey = (d) => d[0] * 10000 + d[1] * 100 + d[2];
@@ -88,7 +88,10 @@ export function createCareer(data, { league, team, mode = 'offers', difficulty =
     v: 1, seed, rngState: seed >>> 0, date, mode, difficulty, auctionMode,
     players, contracts, teams, coaches, leagues, events: [], inbox: [], news: [], fitness: {}, form: {}, yearStats: {},
     nextProspect: 1, nextId: 1, pending: null,
+    // Real auction registers (who has entered, base prices) and purses where they're published.
+    registers: data.registers || {}, purses: data.purses || {},
   };
+  for (const id of data.retired || []) if (players[id]) players[id].retired = true;
   // Starting tenure and bonds: everyone has done at least a season with his current team and coach.
   for (const lg of LEAGUE_IDS) {
     for (const [id, c] of Object.entries(contracts[lg])) {
@@ -119,7 +122,7 @@ export function refreshPlayerFacts(career, data) {
   for (const d of data.players) {
     const p = career.players[d.id];
     if (!p) continue;
-    for (const f of ['pos', 'bs', 'br', 'status', 'country', 'role', 'bt', 'bowlType', 'name']) {
+    for (const f of ['pos', 'bs', 'br', 'status', 'country', 'role', 'bt', 'bowlType', 'name', 'intl']) {
       if (d[f] !== undefined && JSON.stringify(p[f]) !== JSON.stringify(d[f])) { p[f] = d[f]; n++; }
     }
   }
@@ -137,7 +140,8 @@ function addEvent(career, ev) {
 // Every event for the seasons that start in calendar year `y` (and their off-season before).
 export function schedule(career, y) {
   for (const lg of LEAGUE_IDS) {
-    for (const kind of ['trade', 'retain', 'auction', 'season']) {
+    for (const kind of ['trade', 'direct', 'retain', 'auction', 'season']) {
+      if (!LEAGUES[lg].calendar[kind]) continue;
       addEvent(career, { kind, lg, year: y, date: eventDate(lg, kind, y) });
     }
   }
@@ -150,12 +154,12 @@ export function upcoming(career, n = 12) { return career.events.filter((e) => !e
 
 // Interactive events: the ones in a league you coach (retentions, auction, season).
 export function isUserEvent(career, ev) {
-  return !!ev.lg && ['retain', 'auction', 'season'].includes(ev.kind) && !!career.coaches[USER].jobs[ev.lg];
+  return !!ev.lg && ['direct', 'retain', 'auction', 'season'].includes(ev.kind) && !!career.coaches[USER].jobs[ev.lg];
 }
 
 export function eventTitle(ev) {
   const L = ev.lg ? LEAGUES[ev.lg] : null;
-  const label = { trade: 'trade window', retain: 'retentions', auction: 'auction', season: 'season' }[ev.kind];
+  const label = { trade: 'trade window', direct: 'direct signings', retain: 'retentions', auction: 'auction', season: 'season' }[ev.kind];
   if (ev.kind === 'develop') return 'Player development and new prospects';
   if (ev.kind === 'season') return `${L.short} ${ev.year} season`;
   return `${L.short} ${ev.year} ${label}`;
@@ -187,7 +191,6 @@ export function eligible(career, lg, id) {
   if (!p || p.retired) return false;
   if (lg !== 'ipl' && p.country === 'India') return false;
   if (lg === 'ipl' && p.country === 'Pakistan') return false;
-  if (lg === 'ipl' && career.contracts.psl[id]) return false;
   if (lg === 'psl' && career.contracts.ipl[id]) return false;
   return true;
 }
@@ -294,7 +297,13 @@ export function beginAuction(career, ev, { userTeam = null } = {}) {
   const full = ev.lg === 'ipl' ? career.leagues[ev.lg].lastFull === ev.year : isFullAuction(ev.lg, ev.year);
   w.forceKind = full ? 'mega' : 'mini';
   w.rtm = career.leagues[ev.lg].rtm || {};
+  // A published auction register: only registered players are in the auction, at their real base prices.
+  const reg = career.registers?.[ev.lg]?.[String(ev.year)];
+  if (reg) for (const [id, p] of Object.entries(w.players)) if (!p.team && !(id in reg)) delete w.players[id];
   const cur = D.buildAuction(w, career.teams[ev.lg]);
+  if (reg) for (const id of cur.pool) if (reg[id]) w.players[id].base = reg[id];
+  const purses = career.purses?.[ev.lg]?.[String(ev.year)];
+  if (purses) for (const t of cur.teams) if (purses[t.id] != null) t.purse = purses[t.id];
   // Keep the pool to a sensible size for the open slots.
   const open = cur.teams.reduce((n, t) => n + Math.max(0, LEAGUES[ev.lg].squad.max - t.retained.length), 0);
   cur.pool = cur.pool.slice(0, Math.max(60, open * 4));
@@ -338,6 +347,17 @@ export function finishAuction(career, ev, state) {
     }
   }
   fillShortSquads(career, ev.lg, ev.year);
+  // The PSL runs alongside the IPL: a PSL player bought in the IPL leaves his PSL club.
+  const clash = LEAGUES[ev.lg].clashesWith;
+  if (clash && !LEAGUES[ev.lg].secondary) {
+    for (const s of state.sold) {
+      const other = career.contracts[clash][s.id];
+      if (!other) continue;
+      delete career.contracts[clash][s.id];
+      const club = career.teams[clash].find((t) => t.id === other.team);
+      news(career, { lg: clash, text: `${career.players[s.id].name} leaves ${club.name} after his ${LEAGUES[ev.lg].short} deal with ${s.team}.` });
+    }
+  }
   const top = state.sold.slice().sort((a, b) => b.price - a.price).slice(0, 3);
   if (top.length) news(career, { lg: ev.lg, text: `${LEAGUES[ev.lg].short} auction: ${top.map((s) => `${career.players[s.id].name} to ${s.team}`).join(', ')} were the biggest buys.`, money: top.map((s) => s.price) });
   career.pending = null;
@@ -587,6 +607,14 @@ function appoint(career, coach, lg, teamId) {
 // Take a job: at the start, by accepting an offer, or by choice in free-choice mode.
 export function takeJob(career, lg, teamId, { reason = 'offer' } = {}) {
   const you = career.coaches[USER];
+  // The IPL and PSL run at the same time: taking a job in one means leaving the other.
+  const clash = LEAGUES[lg].clashesWith;
+  if (clash && you.jobs[clash] && reason !== 'start') {
+    const left = career.teams[clash].find((t) => t.id === you.jobs[clash]);
+    leaveJob(career, you, clash, { fired: false });
+    news(career, { lg: clash, text: `You have left ${left.name}: the ${LEAGUES[clash].short} and ${LEAGUES[lg].short} seasons overlap.` });
+    withRng(career, (rng) => fillVacancies(career, clash, rng));
+  }
   const displaced = coachOf(career, lg, teamId);
   if (displaced && !displaced.user) leaveJob(career, displaced, lg, { fired: false });
   const old = you.jobs[lg];
@@ -904,6 +932,69 @@ function aiOfferTo(career, lg, state, scn, me, b, rng) {
   return null;
 }
 
+// ---------- direct signings (PSL) ----------
+// Each club may sign one marquee overseas player outside the auction, as long as he hasn't played either
+// of the last two editions. Fees run PKR 55m-92m (the 2027 signings); big names who expect an IPL deal
+// are harder to persuade. Returns candidates sorted best first: { id, fee, interest 0..1 }.
+export function directCandidates(career, lg, year) {
+  const rule = LEAGUES[lg].directSignings;
+  if (!rule) return [];
+  activateLeague(lg);
+  const P = leaguePlayers(career, lg);
+  const out = [];
+  for (const [id, p] of Object.entries(P)) {
+    const cp = career.players[id];
+    // Marquee means an established international.
+    if (p.team || !p.overseas || !cp.intl || p.retired || (p.age ?? 30) > 37 || p.ovr < rule.minRating) continue;
+    if (cp.tenure?.[lg] || (cp.played || []).some((x) => x.lg === lg && x.date[0] >= year - 2)) continue;
+    // Base underlying rating (IPL scale) decides how keen he is: the best expect IPL money.
+    const under = cp.ovr;
+    const roll = (hash32(`direct:${id}:${year}`) % 1000) / 1000;
+    const interest = Math.max(0.1, Math.min(0.95, (under >= 84 ? 0.35 : under >= 79 ? 0.6 : 0.85) + (roll - 0.5) * 0.3));
+    const fee = Math.round(Math.max(1350, Math.min(2300, marketValue({ ...p, base: 30 }) * 0.45)) / 5) * 5;
+    out.push({ id, fee, interest });
+  }
+  return out.sort((a, b) => P[b.id].ovr - P[a.id].ovr);
+}
+
+export function interestLabel(x) { return x >= 0.75 ? 'Keen' : x >= 0.5 ? 'Open to it' : x >= 0.3 ? 'Needs convincing' : 'Unlikely'; }
+
+// Approach a candidate for your club. Returns { signed, name }.
+export function approachDirect(career, ev, id) {
+  const lg = ev.lg, me = career.coaches[USER].jobs[lg];
+  const tries = (career.pending?.directTries ?? 0) + 1;
+  if (career.pending) career.pending.directTries = tries;
+  const c = directCandidates(career, lg, ev.year).find((x) => x.id === id);
+  if (!c) throw new Error('He is no longer available');
+  const signed = withRng(career, (rng) => rng.next() < c.interest);
+  if (signed) signDirect(career, lg, me, c, ev.year);
+  return { signed, name: career.players[id].name, fee: c.fee };
+}
+
+function signDirect(career, lg, teamId, c, year) {
+  career.contracts[lg][c.id] = { team: teamId, price: c.fee, since: year, direct: true };
+  career.players[c.id].tenure[lg] = { team: teamId, seasons: 0 };
+  const team = career.teams[lg].find((t) => t.id === teamId);
+  news(career, { lg, text: `${team.name} sign ${career.players[c.id].name} as their direct signing.` });
+}
+
+// The window closes: AI clubs that haven't signed anyone try for the best players who'll come.
+export function finishDirect(career, ev) {
+  const lg = ev.lg;
+  withRng(career, (rng) => {
+    for (const t of rng.shuffle(career.teams[lg])) {
+      if (coachOf(career, lg, t.id)?.user) continue;
+      if (Object.values(career.contracts[lg]).some((c) => c.team === t.id && c.direct && c.since === ev.year)) continue;
+      if (rng.next() < 0.15) continue;   // some clubs pass (Hyderabad did in 2027)
+      for (const c of directCandidates(career, lg, ev.year).slice(0, 12)) {
+        if (rng.next() < c.interest) { signDirect(career, lg, t.id, c, ev.year); break; }
+      }
+    }
+  });
+  if (career.pending?.kind === 'direct') career.pending = null;
+  ev.done = true;
+}
+
 // ---------- yearly development ----------
 const NAMES = {
   Pakistan: [['Hamza', 'Usman', 'Shahzaib', 'Zain', 'Abdullah', 'Faizan', 'Haris', 'Arham', 'Rohail', 'Mubeen'], ['Khan', 'Afridi', 'Malik', 'Butt', 'Qureshi', 'Javed', 'Raza', 'Iqbal', 'Shah', 'Akhtar']],
@@ -1007,6 +1098,7 @@ export function runEvent(career, ev) {
   expireInbox(career);
   if (ev.kind === 'develop') return runDevelop(career, ev);
   if (ev.kind === 'trade') return runTradeWindow(career, ev);
+  if (ev.kind === 'direct') return finishDirect(career, ev);
   if (ev.kind === 'retain') { const r = beginRetain(career, ev); return finishRetain(career, ev, r.world); }
   if (ev.kind === 'auction') { const { scn, state } = beginAuction(career, ev); simulateRest(state, scn); return finishAuction(career, ev, state); }
   if (ev.kind === 'season') {
