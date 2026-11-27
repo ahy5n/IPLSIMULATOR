@@ -10,7 +10,7 @@ import { marketValue } from '../engine/valuation.js';
 import { teamStrength } from '../engine/squad.js';
 import { tradeState, commitTrade, willingness, willingnessLabel, suggestTrades } from '../engine/career.js';
 import { activateLeague, LEAGUES } from '../engine/league.js';
-import { badge, osTag, roleTag, statBlock, groupByPosition } from './components.js';
+import { badge, osTag, roleTag, statBlock, groupByPosition, tileStyle } from './components.js';
 import { masthead, footer } from './shell.js';
 
 export function unmount() {}
@@ -105,7 +105,7 @@ export function render(root, ctx) {
       <section class="stack">
         <div class="section-head"><h3>Trade with</h3></div>
         <div class="team-grid">${scn.teams.filter((t) => t.id !== me).map((t) => `
-          <button class="team-pick" data-partner="${t.id}" aria-pressed="${ui.partner === t.id}" style="--c1:${t.color};--c2:${t.color2}">
+          <button class="team-pick" data-partner="${t.id}" aria-pressed="${ui.partner === t.id}" style="${tileStyle(t)}">
             <span><strong>${t.id}</strong><span class="nm" style="display:block">${money(a.teams[t.id].purse)} · ${a.teams[t.id].squad.length} players</span></span>
           </button>`).join('')}</div>
       </section>

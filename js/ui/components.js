@@ -8,6 +8,17 @@ export function badge(team, size = '') {
   return `<span class="badge ${size}" style="--c1:${team.color};--c2:${team.color2}" aria-hidden="true"></span>`;
 }
 
+// Text colour that reads on a team's main colour (dark ink on yellow, white on navy).
+export function teamInk(hex) {
+  const m = /^#?([0-9a-f]{6})$/i.exec(hex || '');
+  if (!m) return '#ffffff';
+  const n = parseInt(m[1], 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+  return 0.299 * r + 0.587 * g + 0.114 * b > 165 ? '#0e1116' : '#ffffff';
+}
+
+// Inline style for a team tile: its colours and a readable text colour.
+export function tileStyle(t) { return `--c1:${t.color};--c2:${t.color2};--tf:${teamInk(t.color)}`; }
+
 export function teamChip(team) {
   return `<span class="chip">${badge(team, 'badge-sm')}<span>${esc(team.id)}</span></span>`;
 }

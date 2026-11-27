@@ -3,7 +3,7 @@ import { SCENARIOS, loadRetentions } from '../data.js';
 import { MODES } from '../engine/rules.js';
 import { DIFFICULTY } from '../engine/valuation.js';
 import { esc, money } from '../format.js';
-import { badge } from './components.js';
+import { badge, tileStyle } from './components.js';
 import { masthead, footer } from './shell.js';
 import { LEAGUES, LEAGUE_IDS } from '../engine/league.js';
 import { fmtDate } from '../engine/career.js';
@@ -12,7 +12,7 @@ const choice = { game: 'career', scenario: 'ipl-2026', team: null, mode: 'full',
 
 const LEAGUE_TEXT = {
   ipl: '10 teams · 25-man squads, 8 overseas · two impact players · auction every December, mega every third year.',
-  psl: '8 teams · 16 to 20 players, up to 7 overseas · keep up to 8 a year, only 4 in a reset year (2028, 2031, ..., with the IPL\'s mega auctions).',
+  psl: '8 teams · 16 to 20 players, up to 7 overseas · PSL 12 rules: keep up to 7 (keep all 7 and one top-tier player must go), one direct signing, only 4 kept in a reset year (2028, 2031, ...).',
   sa20: '6 teams · 17 to 19 players, 7 overseas · January season · keep up to 8, only 4 in a reset year (2030, 2033, ...).',
   hundred: '8 teams · 100-ball matches, 3 overseas in the XI · keep up to 8, only 4 in a reset year (2029, 2032, ...).',
 };
@@ -84,7 +84,7 @@ export function render(root, ctx) {
         <section class="stack">
           <div class="section-head"><h3>Your club</h3><span class="muted" style="font-size:.85rem">You replace its current head coach</span></div>
           <div class="team-grid">${teams.map((t) => `
-            <button class="team-pick" data-cteam="${t.id}" aria-pressed="${choice.cteam === t.id}" style="--c1:${t.color};--c2:${t.color2}">
+            <button class="team-pick" data-cteam="${t.id}" aria-pressed="${choice.cteam === t.id}" style="${tileStyle(t)}">
               ${badge(t)}<span><strong>${t.id}</strong><span class="nm" style="display:block">${esc(t.name)}${coachOf(t.id) ? ` · ${esc(coachOf(t.id).name)}` : ''}</span></span>
             </button>`).join('')}</div>
         </section>
@@ -136,7 +136,7 @@ export function render(root, ctx) {
       <section class="stack">
         <div class="section-head"><h3>Your franchise</h3><span class="muted" style="font-size:.85rem">The other nine are AI</span></div>
         <div class="team-grid">${data.teams.map((t) => `
-          <button class="team-pick" data-team="${t.id}" aria-pressed="${choice.team === t.id}" style="--c1:${t.color};--c2:${t.color2}">
+          <button class="team-pick" data-team="${t.id}" aria-pressed="${choice.team === t.id}" style="${tileStyle(t)}">
             ${badge(t)}<span><strong>${t.id}</strong><span class="nm" style="display:block">${teamLine(sc, t, data)}</span></span>
           </button>`).join('')}</div>
         <p class="muted" style="font-size:.86rem">${choice.team ? esc(data.teamById[choice.team].name) + ' selected.' : sc.id === 'ipl-2025' ? 'Pick a team. PBKS start with ₹110.5 Cr and four RTM cards; RR and KKR kept six and have none.' : 'Pick a team to continue.'}</p>

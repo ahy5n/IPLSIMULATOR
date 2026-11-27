@@ -37,7 +37,8 @@ export const LEAGUES = {
     // Full reset every third year (keep at most 4), keep up to 8 otherwise. The PSL resets in the IPL's
     // mega-auction years (2028, 2031, ...); the SA20 and Hundred take the other years, so only one of
     // the three resets in any year: PSL 2028, Hundred 2029, SA20 2030, ...
-    cycle: { every: 3, anchor: 2028, megaMax: 4, miniMax: 8 },
+    // PSL 12 rules: keep up to 7; a club keeping all 7 must release one top-tier player (fee PKR 4.2 Cr+).
+    cycle: { every: 3, anchor: 2028, megaMax: 4, miniMax: 7, topTierRelease: Math.round(420 / (5050 / IPL_CAP)) },
     // After the IPL's: retentions and auction follow the IPL auction, and the season follows the IPL's start.
     // PSL 12: direct signings 23 Oct - 23 Nov, retentions by 13 Jan, auction 23 Jan, season 18 Mar - 2 May,
     // inside the IPL's window, so a coach can work in one of the two, not both.

@@ -2,7 +2,7 @@
 export function masthead(right = '') {
   return `<header class="masthead">
     <a class="brand" href="#" data-nav="home" aria-label="IPL Auction Simulator home">
-      <span class="brand-name">Auction Simulator</span><span class="brand-sub">IPL · PSL · SA20 · The Hundred</span>
+      <span class="brand-name">T20 <b>Franchise</b> Sim</span><span class="brand-sub">IPL · PSL · SA20 · The Hundred</span>
     </a>${right}</header>`;
 }
 

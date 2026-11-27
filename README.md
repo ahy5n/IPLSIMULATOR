@@ -1,4 +1,4 @@
-# IPL Auction Simulator
+# T20 Franchise Sim
 
 A free, mobile-first website with two games:
 
@@ -22,7 +22,7 @@ Tests run in the browser: open http://localhost:8765/tests/ (add `?only=systems`
 | Milestone | Status |
 |---|---|
 | 1. Data | Done. IPL 2026 (369 players, 173 retentions, 77 real sales) and IPL 2025 (575 players, 46 retentions, RTM cards, 180 real sales). |
-| 2. Auction engine | Done. Pure logic in `js/engine/`, 99 browser tests. |
+| 2. Auction engine | Done. Pure logic in `js/engine/`, 101 browser tests. |
 | 3. Auction room | Done. Full and quick rules, three speeds, pause, "Skip to last two" fast forward, sim shortcuts, nominations, right-to-match prompts. Squads listed by batting position. |
 | 4. After the auction | Done. Grades, value analysis against real prices, share card, season prediction, trade window. |
 | 5. Season | Done. Fixtures, XI with two impact players, XI carry-over, batting bands, pitch conditions, form, fitness, chemistry, injuries and replacements, table, playoffs, awards. |
@@ -38,13 +38,17 @@ Tests run in the browser: open http://localhost:8765/tests/ (add `?only=systems`
 | League | Teams | Squad | Overseas (squad / XI) | Format | Playoffs | Signing cycle |
 |---|---|---|---|---|---|---|
 | IPL | 10 | 18–25 | 8 / 4, two impact players | T20, 14 games each | Q1, Eliminator, Q2, Final | Auction every December, mega every third year (last 2025) |
-| PSL | 8 | 16–20 | 7 / 4 | T20, two groups, 10 games each | Q1, Eliminator, Q2, Final | Keep up to 8 a year; reset every third year with the IPL's mega auction, keep only 4 (2028, 2031, ...) |
+| PSL | 8 | 16–20 | 7 / 4 | T20, two groups, 10 games each | Q1, Eliminator, Q2, Final | PSL 12 rules: one direct signing (Oct), keep up to 7 a year (keeping 7 means releasing a top-tier player); reset every third year with the IPL's mega auction, keep only 4 (2028, 2031, ...) |
 | SA20 | 6 | 17–19 | 7 / 4 | T20, double round robin | Q1, Eliminator, Q2, Final | Keep up to 8 a year; reset every third year, keep only 4 (2030, 2033, ...) |
 | The Hundred | 8 | 16–18 | 4 / 3 | 100 balls (sets of five, 20 a bowler), 8 games each incl. a regional rival | 2nd v 3rd, winner meets 1st | Keep up to 8 a year; reset every third year, keep only 4 (2029, 2032, ...) |
 
 Ratings: each league reads on its own scale. Players carry one underlying rating (the IPL's scale); a league whose average XI player is rated lower adds the gap to everyone (PSL +6.5, Hundred +4.5, SA20 +4; measured Oct 2026), so its stars look like stars: Babar Azam is 82 underlying and 88 in the PSL. Match results don't change, because every player in a league moves by the same amount.
 
-Calendar: the IPL's retentions (15 Nov) and auction (16 Dec) come before the PSL's (20 Jan, 11 Feb), and the IPL season starts before the PSL's. The SA20's trade window (25 Aug), retentions (1 Sep) and auction (7 Oct) all come after The Hundred finishes. A squad still short of its league minimum after an auction signs local domestic players at the minimum fee.
+Calendar: a new career starts on 27 Nov 2026 with the IPL 2027 auction (16 Dec). Then the PSL's trade window (6 Jan), retentions (13 Jan) and auction (23 Jan), the SA20 season (from 17 Jan), The Hundred's retentions (31 Jan) and auction (11 Mar), the IPL season (10 Mar – 15 May) alongside the PSL season (18 Mar – 2 May), and The Hundred (from 21 Jul). The SA20's trade window, retentions and auction come after The Hundred. A squad still short of its league minimum after an auction signs local domestic players at the minimum fee.
+
+**IPL 2027 auction (real data).** The 184 retained players and each club's purse are the official 15 Nov 2026 lists (₹297.95 Cr to spend on 66 slots). The pool is the registered list in `tools/ipl2027_register.txt` with reserve prices; retired players (MS Dhoni, Ajinkya Rahane) and players who didn't register are left out. The BCCI's final shortlist is due on 4 Dec, so the register is a reconstruction from press reports until then.
+
+**The PSL is the secondary league.** Its season runs at the same time as the IPL's, so a coach holds one job or the other, never both, and a player bought at the IPL auction leaves his PSL contract. Prestige is lower, so IPL clubs tempt PSL coaches away. Under the PSL 12 rules each club may sign one marquee overseas international directly before the retentions (someone who hasn't played either of the last two PSLs); the fee sits on top of the cap, and stars who expect an IPL deal need persuading. You get three approaches; AI clubs sign theirs when the window closes. Retentions allow up to 7, but a club keeping 7 must release one top-tier player (fee PKR 42m or more).
 
 Money: every engine works in lakh of the IPL scale. Each league converts with a fixed rate chosen so its real cap equals the IPL's ₹125 Cr (PSL 50.5 crore PKR, SA20 R41m, The Hundred £2.05m); caps grow 4% a year. Player values are scaled per league to its real fees (PSL 1.75×, SA20 1.5×, Hundred 1.25× the curve on each league's rating scale), because smaller squads share the same cap.
 
@@ -56,7 +60,7 @@ Money: every engine works in lakh of the IPL scale. Each league converts with a 
 
 **One world.** One player database. Indian players are not released for overseas leagues and Pakistani players are not picked in the IPL; the IPL and PSL seasons overlap, so nobody holds both contracts. Fitness carries between leagues (it recovers with rest, and a third league in twelve months starts players a little short); form carries over in part; ratings develop once a year (1 October) from age and the year's numbers in every league. New prospects register each year for each league's home country.
 
-**Data** (`tools/build_leagues.py` → `data/career/world.json`). Squads, fees and coaches from Wikipedia (the eight 2026 Hundred team pages add roles, birth dates and overseas lists): PSL 2026 (first PSL auction, 8 teams), SA20 2027 (after the 7 Oct 2026 auction), The Hundred 2026 (men's), IPL 2026 squads and coaches. Players already in the IPL data keep their curated ratings; leading players outside it have hand-checked ratings in `tools/league_ratings.txt`; the rest are rated from their Wikipedia limited-overs numbers (T20, else T20I, else ODI or List A adjusted for format) with a fit against the curated players, blended with what their club paid at auction. Fees Wikipedia doesn't list are estimated so each squad spends about 92% of its cap. Coach reputations and the list of coaches available for hire are the game's judgement.
+**Data** (`tools/build_leagues.py` → `data/career/world.json`). Squads, fees and coaches from Wikipedia (the eight 2026 Hundred team pages add roles, birth dates and overseas lists): PSL 2026 (first PSL auction, 8 teams) and the PSL 12 direct signings, SA20 2027 (after the 7 Oct 2026 auction), The Hundred 2026 (men's), IPL 2026 squads and coaches. Players already in the IPL data keep their curated ratings; leading players outside it have hand-checked ratings in `tools/league_ratings.txt`; the rest are rated from their Wikipedia limited-overs numbers (T20, else T20I, else ODI or List A adjusted for format) with a fit against the curated players, blended with what their club paid at auction. Fees Wikipedia doesn't list are estimated so each squad spends about 92% of its cap. Coach reputations and the list of coaches available for hire are the game's judgement.
 
 **Coaches.** You start as head coach of the club you pick (its coach becomes available). Each coach has a reputation and, per job, the board's confidence. After each season the board compares the finish with where the squad was rated: overachieve and confidence rises; fall short and it drops fast. **Finish bottom and you're sacked** unless you've banked goodwill at that club: a title earns 3, a final 2, reaching the playoffs or beating expectations by three places 1 (at most 6), and surviving a bottom finish spends 2. Goodwill starts at zero in every new job (last season's finalists' coaches start with some). Vacancies go to the best available coach. In *offers on merit* mode you're offered jobs whose reputation bar you clear (bigger clubs and leagues ask more), and strong seasons bring approaches from other leagues. You can hold one job per league. In *free choice* mode you can take any job outside its season.
 
@@ -140,7 +144,7 @@ To use it: push this folder to a GitHub repository, enable Pages with "GitHub Ac
 
 ```
 index.html            page shell
-css/app.css           all styles (dark and light)
+css/app.css           all styles: scoreboard look, Barlow Condensed and Inter, team-colour tiles, dark and light
 js/data.js            scenario list and loaders
 js/engine/            pure logic: rules, valuation, auction (with RTM), squad, batting, conditions,
                       match, status (form, fitness, chemistry, injuries), season, grading, dynasty

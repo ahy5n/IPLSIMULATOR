@@ -244,6 +244,11 @@ export function suggestRetentions(world, teamId) {
     if (out.length >= keepMax(world) || (p.overseas && os >= OVERSEAS_MAX) || cost + sal > cap * 0.85) continue;
     out.push(id); cost += sal; if (p.overseas) os++;
   }
+  // PSL: keeping the maximum with every top-tier player isn't allowed; let the least valuable of them go.
+  if (topTierBreach(world, out)) {
+    const top = out.filter((id) => (P[id].price || 0) >= world.topTier).sort((a, b) => (value(P[a]) - P[a].price) - (value(P[b]) - P[b].price));
+    out.splice(out.indexOf(top[0]), 1);
+  }
   return out;
 }
 
@@ -257,6 +262,17 @@ export function retentionProblem(world, ids) {
   if (ids.length > keepMax(world)) return `You can retain at most ${keepMax(world)} players`;
   if (os > OVERSEAS_MAX) return `At most ${OVERSEAS_MAX} overseas players (you have ${os})`;
   if (retentionCost(world, ids) > capOf(world)) return 'Retentions cost more than the salary cap';
+  const tt = topTierBreach(world, ids);
+  if (tt) return tt;
+  return null;
+}
+
+// PSL 12: a club keeping the maximum must release at least one of its top-tier players into the pool.
+function topTierBreach(world, ids) {
+  if (!world.topTier || !ids.length || ids.length < keepMax(world)) return null;
+  const team = world.players[ids[0]]?.team;
+  const top = teamPlayers(world, team).filter((id) => (world.players[id].price || 0) >= world.topTier);
+  if (top.length && top.every((id) => ids.includes(id))) return `Keeping ${ids.length} means releasing one of your top-tier players (${top.map((id) => world.players[id].name).join(', ')})`;
   return null;
 }
 

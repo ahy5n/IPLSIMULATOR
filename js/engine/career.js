@@ -64,7 +64,7 @@ export function createCareer(data, { league, team, mode = 'offers', difficulty =
       for (const r of rows) {
         // A player can't be under IPL and PSL contract at once (the seasons clash): the IPL deal stands.
         if (lg === 'psl' && Object.values(data.contracts.ipl).some((rs) => rs.some((x) => x.id === r.id))) continue;
-        contracts[lg][r.id] = { team: tid, price: Math.max(LEAGUES[lg].minPrice, Math.round((r.price ?? 0) / rate)), since: 2026 };
+        contracts[lg][r.id] = { team: tid, price: Math.max(LEAGUES[lg].minPrice, Math.round((r.price ?? 0) / rate)), since: r.direct ? 2027 : 2026, ...(r.direct ? { direct: true } : {}) };
       }
     }
   }
@@ -223,7 +223,7 @@ export function leagueWorld(career, lg, year) {
     league: lg, year, players: leaguePlayers(career, lg), history: hist, current: null, nextProspect: 1,
     // The IPL tracks its own mega years; the others run on the fixed, staggered cycle (league.js).
     lastMega: lg === 'ipl' ? st.lastFull : lastFullBefore(lg, year), cycle: L.cycle.every,
-    megaMax: L.cycle.megaMax, miniMax: L.cycle.miniMax ?? null, forceKind: null,
+    megaMax: L.cycle.megaMax, miniMax: L.cycle.miniMax ?? null, topTier: L.cycle.topTierRelease ?? null, forceKind: null,
     cap: lg === 'ipl' ? D.purseCap(year) : leagueCap(lg, year),
   };
 }

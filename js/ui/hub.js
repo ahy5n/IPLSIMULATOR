@@ -50,7 +50,7 @@ export function render(root, ctx) {
     const pd = c.pending;
     if (pd) {
       const ev = c.events.find((e) => e.id === pd.ev);
-      return `<section class="panel stack">
+      return `<section class="panel stack next-card">
         <span class="eyebrow">In progress · ${fmtDate(ev.date)}</span>
         <h2>${esc(eventTitle(ev))}</h2>
         <button class="btn btn-primary bid-btn" data-act="resume">Back to the ${KIND_WORD[ev.kind].toLowerCase()}</button>
@@ -60,7 +60,7 @@ export function render(root, ctx) {
     if (!ev) return '';
     const mine = isUserEvent(c, ev);
     const team = mine ? teamOf(ev.lg, c.coaches[USER].jobs[ev.lg]) : null;
-    return `<section class="panel stack">
+    return `<section class="panel stack next-card">
       <span class="eyebrow">Next · ${fmtDate(ev.date)}</span>
       <h2>${esc(eventTitle(ev))}</h2>
       <p class="muted">${mine ? `You're in charge of ${esc(team.name)}.` : 'The calendar runs every league in date order. Events in leagues you don\'t coach are simulated; it stops when something needs you.'}</p>

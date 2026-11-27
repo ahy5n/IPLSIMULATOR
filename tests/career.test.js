@@ -233,8 +233,10 @@ test('archetypes: every league has anchors, hitters, finishers and new-ball and 
 test('trade finder: offers for players on the block are deals the other club accepts, and land in the inbox', async () => {
   const { tradeFinder, askForOffers } = await import('../js/engine/career.js');
   const c = fresh({ league: 'ipl', team: 'SRH' });
-  const give = [teamSquad(c, 'ipl', 'SRH').find((id) => c.players[id].name === 'Kamindu Mendis')];
-  const deals = tradeFinder(c, 'ipl', give);
+  // A squad player some club wants (whoever is in the squad this season).
+  const squad = teamSquad(c, 'ipl', 'SRH').sort((x, y) => c.players[y].ovr - c.players[x].ovr).slice(2);
+  let give = null, deals = [];
+  for (const id of squad) { deals = tradeFinder(c, 'ipl', [id]); if (deals.length) { give = [id]; break; } }
   assert.ok(deals.length > 0, 'somebody makes an offer');
   for (const d of deals) { assert.ok(d.ev.accept); assert.deepEqual(d.offer.give, give); }
   const n = askForOffers(c, 'ipl', give);
@@ -296,4 +298,42 @@ test('sackings: finish bottom and you are out, unless you banked goodwill by doi
   order = ['SRH'].concat(c.teams.ipl.map((t) => t.id).filter((t) => t !== 'SRH'));
   boardReview(c, 'ipl', season(order), order);
   assert.equal(c.coaches.you.goodwill.ipl, 4);
+});
+
+test('PSL 12: keep up to 7, and a club keeping 7 must release a top-tier player; one direct signing each', async () => {
+  const { leagueWorld, directCandidates } = await import('../js/engine/career.js');
+  const { retentionProblemFor, suggestFor } = await import('../js/engine/dynasty.js');
+  const c = fresh();
+  activateLeague('psl');
+  const w = leagueWorld(c, 'psl', 2027);
+  for (const t of c.teams.psl) {
+    const keep = suggestFor(w, t.id);
+    assert.ok(keep.length <= 7, `${t.id} keeps ${keep.length}`);
+    assert.equal(retentionProblemFor(w, keep), null, `${t.id}: ${retentionProblemFor(w, keep)}`);
+  }
+  const sq = teamSquad(c, 'psl', 'LQ'), top = sq.filter((id) => w.players[id].price >= w.topTier);
+  if (top.length) {
+    const seven = top.concat(sq.filter((id) => !top.includes(id))).slice(0, 7);
+    if (seven.length === 7 && top.every((id) => seven.includes(id))) assert.ok(/top-tier/.test(retentionProblemFor(w, seven) || ''));
+  }
+  // The real 2027 direct signings are in, and future candidates are internationals not in the PSL.
+  assert.ok(Object.values(c.contracts.psl).filter((x) => x.direct).length >= 6);
+  for (const x of directCandidates(c, 'psl', 2028).slice(0, 10)) assert.ok(c.players[x.id].intl && !c.contracts.psl[x.id]);
+  activateLeague('ipl');
+});
+
+test('IPL 2027: real retained squads, official purses, and an auction from the register only', async () => {
+  const { beginAuction, nextEvent } = await import('../js/engine/career.js');
+  const c = fresh();
+  assert.equal(teamSquad(c, 'ipl', 'GT').length, 22);
+  assert.ok(!c.players['ms-dhoni'] || c.players['ms-dhoni'].retired, 'Dhoni has retired');
+  assert.ok(!('ms-dhoni' in c.registers.ipl['2027']));
+  const ev = nextEvent(c);
+  assert.equal(ev.kind, 'auction'); assert.equal(ev.lg, 'ipl');
+  const { scn, state } = beginAuction(c, ev);
+  assert.equal(state.teams.GT.purse, 875);
+  assert.ok(scn.pool.every((id) => id in c.registers.ipl['2027']), 'only registered players');
+  assert.ok(!scn.pool.includes('mustafizur-rahman'));
+  c.pending = null;
+  activateLeague('ipl');
 });
