@@ -71,12 +71,12 @@ In the auction, [[Joburg Super Kings]] made six signings, including [[Faf du Ple
 ! [[Joburg Super Kings]] 
 | [[Wanderers Stadium]]
 |
-| [[Albie Morkel]]<ref>{{cite web|url=https://www.espncricinfo.com/story/sa20-albie-morkel-named-head-coach-of-joburg-super-kings-1548113|title=Albie Morkel named head coach of Joburg Super Kings|work=Cricinfo|access-date=30 July 2026}}</ref>
+| [[Albie Morkel]]<ref>{{cite web|url=https://www.cricinfo.com/story/sa20-albie-morkel-named-head-coach-of-joburg-super-kings-1548113|title=Albie Morkel named head coach of Joburg Super Kings|work=Cricinfo|access-date=30 July 2026}}</ref>
 |-
 ![[MI Cape Town]]
 | [[Newlands Cricket Ground]]
 | [[Rashid Khan]]
-| [[Robin Peterson]]<ref name="espn_appoint">{{Cite web |title=MI Cape Town appoint Robin Peterson as head coach and Lasith Malinga as bowling coach|url=https://www.espncricinfo.com/story/mi-cape-town-appoint-peterson-as-head-coach-and-malinga-as-bowling-coach-1400178|access-date=2023-09-28 |website=ESPNcricinfo |language=en}}</ref>
+| [[Robin Peterson]]<ref name="espn_appoint">{{Cite web |title=MI Cape Town appoint Robin Peterson as head coach and Lasith Malinga as bowling coach|url=https://www.cricinfo.com/story/mi-cape-town-appoint-peterson-as-head-coach-and-malinga-as-bowling-coach-1400178|access-date=2023-09-28 |website=ESPNcricinfo |language=en}}</ref>
 |-
 ! [[Paarl Royals]]
 | [[Boland Park]]
@@ -102,7 +102,7 @@ Following [[Stephen Fleming]]'s departure from the [[Joburg Super Kings]]<ref>{{
 
 ==Squads==
 {{main|List of 2027 SA20 auctions and personnel signings}}
-The player auction is set to take place on 7 October 2026.<ref>{{Cite web|url=https://www.espncricinfo.com/story/sa20-2027-sunrisers-eastern-cape-sign-mitchell-marsh-for-next-season-1548744|title=SA20: Sunrisers Eastern Cape sign Mitch Marsh; Joburg leave out du Plessis, Tahir|access-date=5 August 2026|work=ESPNcricinfo}}</ref><ref>{{Cite web
+The player auction is set to take place on 7 October 2026.<ref>{{Cite web|url=https://www.cricinfo.com/story/sa20-2027-sunrisers-eastern-cape-sign-mitchell-marsh-for-next-season-1548744|title=SA20: Sunrisers Eastern Cape sign Mitch Marsh; Joburg leave out du Plessis, Tahir|access-date=5 August 2026|work=ESPNcricinfo}}</ref><ref>{{Cite web
 |url=https://www.sa20.co.za/news/season-5-squads
 |title=All the Season 5 squads as they stand
 |website=Betway SA20
@@ -299,7 +299,7 @@ The player auction is set to take place on 7 October 2026.<ref>{{Cite web|url=ht
 {{#invoke:Sports table|main|style=CricketRR
 |update=future 
 |start_date=17 January 2027 
-|source=[https://www.espncricinfo.com/series/sa20-2026-27-1547229/points-table-standings Cricinfo]
+|source=[https://www.cricinfo.com/series/sa20-2026-27-1547229/points-table-standings Cricinfo]
 |show_tie=no
 |show_bonus_points=yes
 |winpoints=4
@@ -376,7 +376,7 @@ The player auction is set to take place on 7 October 2026.<ref>{{Cite web|url=ht
 {{hatnote|All times listed below are [[South African Standard Time]] ([[UTC+2]]).}}
 
 The full fixture list was released on 23 July 2026.<ref>{{cite web
-|url=https://www.espncricinfo.com/series/sa20-2026-27-1547229/match-schedule-fixtures-and-results
+|url=https://www.cricinfo.com/series/sa20-2026-27-1547229/match-schedule-fixtures-and-results
 |title=SA20 2027 Fixtures and Results
 |website=ESPNcricinfo
 |publisher=ESPNcricinfo
@@ -411,7 +411,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547230.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/sunrisers-eastern-cape-vs-pretoria-capitals-1st-match-1547230/live-cricket-score Scorecard]
 | venue = [[St George's Park Cricket Ground]], [[Gqeberha]]
 | umpires =
 | motm =
@@ -436,7 +436,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547231.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/paarl-royals-vs-joburg-super-kings-2nd-match-1547231/live-cricket-score Scorecard]
 | venue = [[Boland Park]], [[Paarl]]
 | umpires =
 | motm =
@@ -461,7 +461,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547232.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/pretoria-capitals-vs-durban-s-super-giants-3rd-match-1547232/live-cricket-score Scorecard]
 | venue = [[Centurion Park]], [[Centurion]]
 | umpires =
 | motm =
@@ -486,7 +486,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547233.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/mi-cape-town-vs-joburg-super-kings-4th-match-1547233/live-cricket-score Scorecard]
 | venue = [[Newlands Cricket Ground]], [[Cape Town]]
 | umpires =
 | motm =
@@ -511,7 +511,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547234.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/durban-s-super-giants-vs-sunrisers-eastern-cape-5th-match-1547234/live-cricket-score Scorecard]
 | venue = [[Kingsmead Cricket Ground]], [[Durban]]
 | umpires =
 | motm =
@@ -536,7 +536,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547235.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/mi-cape-town-vs-paarl-royals-6th-match-1547235/live-cricket-score Scorecard]
 | venue = [[Newlands Cricket Ground]], [[Cape Town]]
 | umpires =
 | motm =
@@ -560,7 +560,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547236.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/durban-s-super-giants-vs-pretoria-capitals-7th-match-1547236/live-cricket-score Scorecard]
 | venue = [[Kingsmead Cricket Ground]], [[Durban]]
 | umpires =
 | motm =
@@ -585,7 +585,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547237.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/joburg-super-kings-vs-sunrisers-eastern-cape-8th-match-1547237/live-cricket-score Scorecard]
 | venue = [[Wanderers Stadium]], [[Johannesburg]]
 | umpires =
 | motm =
@@ -610,7 +610,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547238.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/paarl-royals-vs-mi-cape-town-9th-match-1547238/live-cricket-score Scorecard]
 | venue = [[Boland Park]], [[Paarl]]
 | umpires =
 | motm =
@@ -635,7 +635,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547239.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/pretoria-capitals-vs-sunrisers-eastern-cape-10th-match-1547239/live-cricket-score Scorecard]
 | venue = [[Centurion Park]], [[Centurion]]
 | umpires =
 | motm =
@@ -660,7 +660,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547240.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/durban-s-super-giants-vs-paarl-royals-11th-match-1547240/live-cricket-score Scorecard]
 | venue = [[Kingsmead Cricket Ground]], [[Durban]]
 | umpires =
 | motm =
@@ -685,7 +685,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547241.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/sunrisers-eastern-cape-vs-joburg-super-kings-12th-match-1547241/live-cricket-score Scorecard]
 | venue = [[St George's Park Cricket Ground]], [[Gqeberha]]
 | umpires =
 | motm =
@@ -710,7 +710,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547242.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/paarl-royals-vs-pretoria-capitals-13th-match-1547242/live-cricket-score Scorecard]
 | venue = [[Boland Park]], [[Paarl]]
 | umpires =
 | motm =
@@ -734,7 +734,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547243.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/sunrisers-eastern-cape-vs-mi-cape-town-14th-match-1547243/live-cricket-score Scorecard]
 | venue = [[St George's Park Cricket Ground]], [[Gqeberha]]
 | umpires =
 | motm =
@@ -759,7 +759,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547244.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/joburg-super-kings-vs-durban-s-super-giants-15th-match-1547244/live-cricket-score Scorecard]
 | venue = [[Wanderers Stadium]], [[Johannesburg]]
 | umpires =
 | motm =
@@ -784,7 +784,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547245.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/pretoria-capitals-vs-paarl-royals-16th-match-1547245/live-cricket-score Scorecard]
 | venue = [[Centurion Park]], [[Centurion]]
 | umpires =
 | motm =
@@ -809,7 +809,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547246.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/mi-cape-town-vs-durban-s-super-giants-17th-match-1547246/live-cricket-score Scorecard]
 | venue = [[Newlands Cricket Ground]], [[Cape Town]]
 | umpires =
 | motm =
@@ -834,7 +834,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547247.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/joburg-super-kings-vs-paarl-royals-18th-match-1547247/live-cricket-score Scorecard]
 | venue = [[Wanderers Stadium]], [[Johannesburg]]
 | umpires =
 | motm =
@@ -859,7 +859,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547248.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/mi-cape-town-vs-sunrisers-eastern-cape-19th-match-1547248/live-cricket-score Scorecard]
 | venue = [[Newlands Cricket Ground]], [[Cape Town]]
 | umpires =
 | motm =
@@ -884,7 +884,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547249.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/pretoria-capitals-vs-joburg-super-kings-20th-match-1547249/live-cricket-score Scorecard]
 | venue = [[Centurion Park]], [[Centurion]]
 | umpires =
 | motm =
@@ -908,7 +908,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547250.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/durban-s-super-giants-vs-mi-cape-town-21st-match-1547250/live-cricket-score Scorecard]
 | venue = [[Kingsmead Cricket Ground]], [[Durban]]
 | umpires =
 | motm =
@@ -933,7 +933,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547251.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/paarl-royals-vs-sunrisers-eastern-cape-22nd-match-1547251/live-cricket-score Scorecard]
 | venue = [[Boland Park]], [[Paarl]]
 | umpires =
 | motm =
@@ -958,7 +958,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547252.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/joburg-super-kings-vs-pretoria-capitals-23rd-match-1547252/live-cricket-score Scorecard]
 | venue = [[Wanderers Stadium]], [[Johannesburg]]
 | umpires =
 | motm =
@@ -983,7 +983,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547253.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/sunrisers-eastern-cape-vs-durban-s-super-giants-24th-match-1547253/live-cricket-score Scorecard]
 | venue = [[St George's Park Cricket Ground]], [[Gqeberha]]
 | umpires =
 | motm =
@@ -1008,7 +1008,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547254.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/joburg-super-kings-vs-mi-cape-town-25th-match-1547254/live-cricket-score Scorecard]
 | venue = [[Wanderers Stadium]], [[Johannesburg]]
 | umpires =
 | motm =
@@ -1033,7 +1033,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547255.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/paarl-royals-vs-durban-s-super-giants-26th-match-1547255/live-cricket-score Scorecard]
 | venue = [[Boland Park]], [[Paarl]]
 | umpires =
 | motm =
@@ -1058,7 +1058,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547256.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/pretoria-capitals-vs-mi-cape-town-27th-match-1547256/live-cricket-score Scorecard]
 | venue = [[Centurion Park]], [[Centurion]]
 | umpires =
 | motm =
@@ -1082,7 +1082,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547257.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/durban-s-super-giants-vs-joburg-super-kings-28th-match-1547257/live-cricket-score Scorecard]
 | venue = [[Kingsmead Cricket Ground]], [[Durban]]
 | umpires =
 | motm =
@@ -1107,7 +1107,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547258.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/sunrisers-eastern-cape-vs-paarl-royals-29th-match-1547258/live-cricket-score Scorecard]
 | venue = [[St George's Park Cricket Ground]], [[Gqeberha]]
 | umpires =
 | motm =
@@ -1132,7 +1132,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547259.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/mi-cape-town-vs-pretoria-capitals-30th-match-1547259/live-cricket-score Scorecard]
 | venue = [[Newlands Cricket Ground]], [[Cape Town]]
 | umpires =
 | motm =
@@ -1216,7 +1216,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547260.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/tba-vs-tba-qualifier-1-1547260/live-cricket-score Scorecard]
 | venue = [[Boland Park]], [[Paarl]]
 | umpires =
 | motm =
@@ -1240,7 +1240,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547261.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/tba-vs-tba-eliminator-1547261/live-cricket-score Scorecard]
 | venue = [[Wanderers Stadium]], [[Johannesburg]]
 | umpires =
 | motm =
@@ -1264,7 +1264,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547262.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/tba-vs-tba-qualifier-2-1547262/live-cricket-score Scorecard]
 | venue = [[Wanderers Stadium]], [[Johannesburg]]
 | umpires =
 | motm =
@@ -1289,7 +1289,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 | runs2 =
 | wickets2 =
 | result =
-| report = [https://www.espncricinfo.com/ci/engine/match/1547263.html Scorecard]
+| report = [https://www.cricinfo.com/series/sa20-2026-27-1547229/tba-vs-tba-final-1547263/live-cricket-score Scorecard]
 | venue = [[Newlands Cricket Ground]], [[Cape Town]]
 | umpires =
 | motm =
@@ -1304,7 +1304,7 @@ The full fixture list was released on 23 July 2026.<ref>{{cite web
 
 ==External links==
 *{{Official website|https://www.sa20.co.za/}}
-* [https://www.espncricinfo.com/series/sa20-2026-27-1547229 Series home at ESPNcricinfo]
+* [https://www.cricinfo.com/series/sa20-2026-27-1547229 Series home at ESPNcricinfo]
 
 {{SA20}}
 {{Cricket in South Africa}}

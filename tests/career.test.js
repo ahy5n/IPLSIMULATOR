@@ -328,6 +328,16 @@ test('IPL 2027: real retained squads, official purses, and an auction from the r
   assert.equal(teamSquad(c, 'ipl', 'GT').length, 22);
   assert.ok(!c.players['ms-dhoni'] || c.players['ms-dhoni'].retired, 'Dhoni has retired');
   assert.ok(!('ms-dhoni' in c.registers.ipl['2027']));
+  // The BCCI's final list (3 Dec 2026): 282 players, 74 overseas, 25 at ₹2 Cr.
+  const reg = c.registers.ipl['2027'];
+  assert.equal(Object.keys(reg).length, 282);
+  assert.equal(Object.keys(reg).filter((id) => c.players[id].country !== 'India').length, 74);
+  assert.equal(Object.values(reg).filter((b) => b === 200).length, 25);
+  assert.ok(!('david-warner' in reg), 'not shortlisted');
+  // Late changes: Jansen pulled out of the IPL; PBKS and GT swapped Brar and Shedge.
+  assert.ok(!teamSquad(c, 'ipl', 'PBKS').includes('marco-jansen'));
+  assert.ok(teamSquad(c, 'ipl', 'PBKS').includes('gurnoor-brar'));
+  assert.ok(teamSquad(c, 'ipl', 'GT').includes('suryansh-shedge'));
   const ev = nextEvent(c);
   assert.equal(ev.kind, 'auction'); assert.equal(ev.lg, 'ipl');
   const { scn, state } = beginAuction(c, ev);

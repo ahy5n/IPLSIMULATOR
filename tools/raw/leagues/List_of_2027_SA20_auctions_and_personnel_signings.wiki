@@ -13,7 +13,7 @@
 | next     = [[List of 2028 SA20 auctions and personnel signings|2028]]
 }}
 
-This is a list of auction and personnel signings for the [[2027 SA20]] cricket tournament.<ref>{{Cite web|url=https://www.espncricinfo.com/story/sa20-2027-sunrisers-eastern-cape-sign-mitchell-marsh-for-next-season-1548744|title=SA20: Sunrisers Eastern Cape sign Mitch Marsh; Joburg leave out du Plessis, Tahir|access-date=5 August 2026|work=ESPNcricinfo}}</ref><ref>{{Cite web
+This is a list of auction and personnel signings for the [[2027 SA20]] cricket tournament.<ref>{{Cite web|url=https://www.cricinfo.com/story/sa20-2027-sunrisers-eastern-cape-sign-mitchell-marsh-for-next-season-1548744|title=SA20: Sunrisers Eastern Cape sign Mitch Marsh; Joburg leave out du Plessis, Tahir|access-date=5 August 2026|work=ESPNcricinfo}}</ref><ref>{{Cite web
 |url=https://www.sa20.co.za/news/mitchell-marsh-joins-root-curran-salt-in-star-studded-season-5-squad-reveal
 |title=Mitchell Marsh joins Root, Curran & Salt in star-studded Season 5 squad reveal
 |website=Betway SA20
@@ -486,7 +486,7 @@ A total of 156 players (95 South Africa and 61 overseas) entered the auction poo
 |Head Coach 
 |[[Stephen Fleming]]
 |[[Albie Morkel]] 
-|<ref>{{cite web|url=https://www.espncricinfo.com/story/sa20-albie-morkel-named-head-coach-of-joburg-super-kings-1548113|title=Albie Morkel named head coach of Joburg Super Kings|work=Cricinfo|access-date=30 July 2026}}</ref>
+|<ref>{{cite web|url=https://www.cricinfo.com/story/sa20-albie-morkel-named-head-coach-of-joburg-super-kings-1548113|title=Albie Morkel named head coach of Joburg Super Kings|work=Cricinfo|access-date=30 July 2026}}</ref>
 |-
 |Assistant Coach
 |[[Wandile Gwavu]]

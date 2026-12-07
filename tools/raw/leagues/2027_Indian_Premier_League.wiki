@@ -1,41 +1,335 @@
-<!DOCTYPE html>
-<html lang="en">
-<meta charset="utf-8">
-<title>Wikimedia Error</title>
-<style>
-* { margin: 0; padding: 0; }
-body { background: #fff; font: 15px/1.6 sans-serif; color: #333; }
-.content { margin: 7% auto 0; padding: 2em 1em 1em; max-width: 640px; display: flex; flex-direction: row; flex-wrap: wrap; }
-.footer { clear: both; margin-top: 14%; border-top: 1px solid #e5e5e5; background: #f9f9f9; padding: 2em 0; font-size: 0.8em; text-align: center; }
-img { margin: 0 2em 2em 0; }
-a img { border: 0; }
-h1 { margin-top: 1em; font-size: 1.2em; }
-.content-text { flex: 1; }
-p { margin: 0.7em 0 1em 0; }
-a { color: #0645ad; text-decoration: none; }
-a:hover { text-decoration: underline; }
-code { font-family: sans-serif; }
-summary { font-weight: bold; cursor: pointer; }
-details[open] { background: #970302; color: #dfdedd; }
-.text-muted { color: #777; }
-@media (prefers-color-scheme: dark) {
-  a { color: #9e9eff; }
-  body { background: transparent; color: #ddd; }
-  .footer { border-top: 1px solid #444; background: #060606; }
-  #logo { filter: invert(1) hue-rotate(180deg); }
-  .text-muted { color: #888; }
-}
-</style>
-<meta name="color-scheme" content="light dark">
-<div class="content" role="main">
-<a href="https://www.wikimedia.org"><img id="logo" src="https://www.wikimedia.org/static/images/wmf-logo.png" srcset="https://www.wikimedia.org/static/images/wmf-logo-2x.png 2x" alt="Wikimedia" width="135" height="101">
-</a>
-<div class="content-text">
-<h1>Error</h1>
+{{Short description|Twenty20 cricket tournament}}
+{{Use Indian English|date=June 2026}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox cricket tournament
+| name = 2027 Indian Premier League
+| image = 
+| fromdate = 10 March
+| todate = 15 May 2027
+| administrator = [[Board of Control for Cricket in India]]
+| cricket format = [[Twenty20]]
+| tournament format = [[Group stage]] and [[playoffs]]
+| participants = 10
+| matches = 74
+| champions = 
+| count = 
+| runner up = 
+| most valuable player = 
+| most runs = 
+| most wickets = 
+| website = {{URL|iplt20.com}}
+| previous_year = 2026
+| previous_tournament = 2026 Indian Premier League
+| next_year = 2028
+| next_tournament = 
+}}
+{{2027 Indian Premier League Teams|main=y}}
 
-<p>Not Found</p>
-</div>
-</div>
-<div class="footer"><p>If you report this error to the Wikimedia System Administrators, please include the details below.</p><p class="text-muted"><code>Request served via cp3075 cp3075, Varnish XID 1059061414<br>Upstream caches: cp3075 int<br>Error: 404, Not Found at Sat, 17 Oct 2026 20:06:03 GMT<br><details><summary>Sensitive client information</summary>IP address: 31.205.34.23</details></code></p>
-</div>
-</html>
+The '''2027 Indian Premier League''', also known as '''IPL 20''' and branded as '''TATA IPL 2027''', will be the 20th edition of the [[Indian Premier League]], a professional [[Twenty20]] [[cricket]] league. The tournament will feature 10 teams competing in 74 matches from 10 March to 15 May.
+
+[[Royal Challengers Bengaluru]] are the defending champions.
+
+== Background ==
+The [[Indian Premier League]] (IPL) is a professional [[Twenty20]] (T20) [[cricket]] league, organised by the [[Board of Control for Cricket in India]] (BCCI). It has been held annually since the [[2008 Indian Premier League|first edition in 2008]].<ref>{{Cite web |title=Indian Premier League |url=https://www.britannica.com/topic/Indian-Premier-League |access-date=16 December 2025 |website=[[Britannica.com]] |language=en-uk|archive-url=https://web.archive.org/web/20250317155833/https://www.britannica.com/topic/Indian-Premier-League|archive-date=17 March 2025|url-status=live}}</ref> [[Royal Challengers Bengaluru]] are the defending champions, having won their second consecutive title in the [[2026 Indian Premier League|previous season]] after defeating [[Gujarat Titans]] in the [[2026 Indian Premier League final|final]].<ref>{{Cite news |date=2026-05-31 |title=Virat Kohli hits winning runs as Royal Challengers Bengaluru retain IPL title |url=https://www.theguardian.com/sport/2026/may/31/virat-kohli-royal-challengers-bengaluru-retain-ipl-title-gujarat-titans |access-date=2026-06-08 |work=[[The Guardian]] |language=en-GB |issn=0261-3077}}</ref>
+
+=== Format ===
+The [[Indian Premier League#Organization|IPL Governing Council]] had announced that the IPL would expand to 84 matches for 2026 and 2027,<ref>{{Cite web |title=IPL 2025: No increase in the number of matches as BCCI wary of India's workload |url=https://www.cricinfo.com/story/ipl-2025-with-player-workload-in-mind-no-increase-in-number-of-matches-played-1452783 |access-date=2024-10-01 |publisher=[[ESPNcricinfo]] |language=en |archive-date=25 May 2025 |archive-url=https://web.archive.org/web/20250525221102/https://www.espncricinfo.com/story/ipl-2025-with-player-workload-in-mind-no-increase-in-number-of-matches-played-1452783 |url-status=live}}</ref> with it expected to expand to 94 matches from 2028 onwards with the return of the complete [[double round-robin]] format that was used until 2021.<ref>{{Cite web |title=Arun Dhumal hints at expanded 94-match IPL in 2028 but without new teams |url=https://www.cricinfo.com/story/ipl-could-expand-to-94-matches-in-2028-with-csk-dc-mi-rcb-kkr-gt-pbks-srh-rr-and-lsg-as-the-ten-teams-1483410 |archive-url=https://web.archive.org/web/20250429015210/https://www.espncricinfo.com/story/ipl-could-expand-to-94-matches-in-2028-with-csk-dc-mi-rcb-kkr-gt-pbks-srh-rr-and-lsg-as-the-ten-teams-1483410 |archive-date=29 April 2025 |access-date=2025-12-23 |publisher=[[ESPNcricinfo]] |language=en |url-status=live}}</ref> However, the number of matches was kept as 74 for two more editions as it was in the previous four seasons.<ref>{{cite web |title=IPL 2026 Full Schedule Release: BCCI Confirms 74-Game Format |url=https://news.abplive.com/sports/cricket/bcci-ipl-2026-full-schedule-release-no-expansion-to-84-matches-full-fixtures-expected-shortly-1832535 |work=[[ABP Live]] |date=23 March 2026 |access-date=31 March 2026}}</ref><ref>{{cite web |title=IPL 2026 Not Expanding Yet: 74 Matches Confirmed |url=https://www.ipl.com/cricket/news/ipl-2026-not-expanding-yet-74-matches-confirmed-full-schedule-coming-soon/ |date=23 March 2026 |access-date=31 March 2026 |website=[[IPLT20.com]]}}</ref>
+
+=== Schedule ===
+According to [[Cricinfo]], the dates of the tournament window for the three seasons between 2025 and 2027 were sent to franchises ahead of the [[List of 2025 Indian Premier League personnel changes|2025 auction]].<ref>{{Cite web |title=IPL 2025 to begin on March 14; dates for next three seasons revealed |url=https://www.cricinfo.com/story/ipl-2025-to-begin-on-march-14-dates-for-next-three-seasons-revealed-1460927 |access-date=22 November 2024 |publisher=[[ESPNcricinfo]] |language=en |archive-date=22 November 2024 |archive-url=https://web.archive.org/web/20241122030301/https://www.espncricinfo.com/story/ipl-2025-to-begin-on-march-14-dates-for-next-three-seasons-revealed-1460927 |url-status=live}}</ref> In November 2024, the tentative dates for the three seasons were announced, with the 2028 edition set to take place from 14 March to 30 May.<ref>{{Cite web |title=BCCI announces dates for IPL 2025, 2026 and 2027 all at once in never-before-heard move |url=https://www.hindustantimes.com/cricket/ipl-2025-to-start-on-march-14-as-dates-for-next-three-seasons-revealed-101732247112302.html |access-date=22 November 2024 |work=[[Hindustan Times]] |date=22 November 2024 |language=en |archive-date=22 November 2024 |archive-url=https://web.archive.org/web/20241122040833/https://www.hindustantimes.com/cricket/ipl-2025-to-start-on-march-14-as-dates-for-next-three-seasons-revealed-101732247112302.html |url-status=live}}</ref> In the meantime, the [[International Cricket Council]] (ICC) had consolidated the February–March window for its annual men's competitions,<ref>{{Cite journal |title=2023–2027 ICC Men's FTP |url=https://i.imgci.com/db/DOWNLOAD/0000/0045/men-s_ftp_2023_2027.pdf |date=17 August 2022 |journal=[[ICC Men's Future Tours Programme]] |publisher=[[International Cricket Council]] |volume=4 |via=[[ESPNcricinfo]]}}</ref> which led to the 2025 and 2026 IPL seasons being postponed from their originally announced dates to maintain a few weeks gap after [[2025 ICC Champions Trophy]] and [[2026 Men's T20 World Cup]] respectively.<ref>{{Cite web |title=Schedule Of PSL 2025 To Clash With IPL's. Here's The Reason Behind PCB's Move |url=https://sports.ndtv.com/cricket/schedule-of-psl-2025-to-clash-with-ipls-heres-the-reason-behind-pcbs-move-5589535 |access-date=25 December 2024 |work=[[NDTV Sports]] |language=en |archive-date=9 December 2024 |archive-url=https://web.archive.org/web/20241209193148/https://sports.ndtv.com/cricket/schedule-of-psl-2025-to-clash-with-ipls-heres-the-reason-behind-pcbs-move-5589535 |url-status=live}}</ref><ref>{{Cite web |title=IPL 2026 to be held between March 26 and May 31 |url=https://www.cricinfo.com/story/ipl-2026-to-be-held-between-march-26-and-may-31-1515758 |access-date=23 December 2025 |publisher=[[ESPNcricinfo]] |language=en |archive-date=23 December 2025 |archive-url=https://web.archive.org/web/20251223004319/https://www.espncricinfo.com/story/ipl-2026-to-be-held-between-march-26-and-may-31-1515758 |url-status=live}}</ref>
+
+In June 2026, it was announced that the BCCI was considering moving IPL to a September–October window from 2027 onwards to avoid the later part of the season clashing with the [[pre monsoon]] rain season.<ref>{{Cite web |last=Mamgaain |first=Tushar |date=2 June 2026 |title=IPL To Take Place In September-October Window From 2027? Chairman Makes Big Revelation |url=https://sports.ndtv.com/ipl-2026/ipl-to-take-place-in-september-october-window-from-2027-chairman-makes-big-revelation-11579305 |access-date=8 June 2026 |work=[[NDTV Sports]]}}</ref> However the following week, the ICC announced that the [[2027 Cricket World Cup]] and the [[2028 Men's T20 World Cup]] would be held in an October–November window.<ref>{{Cite web |date=11 June 2026 |title=Men's ODI World Cup 2027 set to run from October 4 to November 21 |url=https://www.cricinfo.com/story/mens-odi-world-cup-2027-dates-set-to-run-from-october-4-to-november-21-1540479 |access-date=18 November 2026 |publisher=[[Cricinfo]]}}</ref><ref>{{Cite web |title=ICC Men’s T20 World Cup 2028 Host City & Venue Selection Process |url=https://www.nzc.nz/news-items/icc-men-s-t20-world-cup-2028-host-city-venue-selection-process/ |access-date=2026-11-18 |publisher=[[New Zealand Cricket]] |language=en}}</ref> The following week, the BCCI announced that the IPL would move to a early March–early May window with the 2027 season taking place from 10 March to 15 May.<ref>{{Cite web |date=18 June 2026 |title=BCCI mulls early start to IPL to minimise matches in extreme summer |url=https://www.cricinfo.com/story/bcci-mulls-early-start-to-ipl-from-2027-to-minimise-matches-in-extreme-summer-1541664 |access-date=18 November 2026 |publisher=[[Cricinfo]]}}</ref>
+
+=== Marketing ===
+The [[Tata Group]] renewed their contract as the title sponsors of the IPL for a tenure of 5 years (2024–2028) for {{INRConvert|2500|c}}.<ref>{{cite news|title=TATA Group secures title sponsorship rights for IPL 2024-28|website=[[IPLT20.com]]|url=https://www.iplt20.com/news/3986/tata-group-secures-title-sponsorship-rights-for-ipl-2024-28|access-date=1 March 2024|date=20 January 2024|archive-date=21 February 2024|archive-url=https://web.archive.org/web/20240221053306/https://www.iplt20.com/news/3986/tata-group-secures-title-sponsorship-rights-for-ipl-2024-28|url-status=live}}</ref>
+
+=== Broadcasting ===
+[[JioStar]]'s [[Star Sports (India)|Star Sports]] and [[JioHotstar]], held the television and digital  rights respectively, for the remainder of the 2023–2027 cycle.<ref>{{Cite web |last=McCaskill |first=Steve |date=2025-12-08 |title=JioStar seeks exit from US$3bn ICC cricket deal |url=https://www.sportspro.com/news/broadcast-ott/jiostar-icc-cricket-india-rights-deal-december-2025/ |access-date=2025-12-23 |website=[[SportsPro]] |language=en-GB |quote=JioStar also owns the domestic broadcast and streaming rights to the IPL [...] |archive-date=8 December 2025 |archive-url=https://web.archive.org/web/20251208131607/https://www.sportspro.com/news/broadcast-ott/jiostar-icc-cricket-india-rights-deal-december-2025/ |url-status=live}}</ref>
+
+== Teams ==
+<!-- [[File:2027 Indian Premier League captains.jpg|thumb|upright=1.75|Team captains during a promotional event for the 2027 IPL.|alt=Ten team captains posing with the IPL trophy]]-->
+The same 10 teams from the previous season returned.
+{| class="wikitable"
+! scope="col" | Group || Team || [[2026 Indian Premier League|2026]] performance<ref>{{ESPNcricinfo 2|series-sub|id=ipl-2026-1510719|sub=points table|event=2026 Indian Premier League|access-date=1 June 2026|dynamic=y}}</ref> || Head coach || Captain
+|-
+! scope="rowgroup" rowspan="10" {{TBA}}
+| [[2027 Chennai Super Kings season|Chennai Super Kings]] || {{center|8th}} || [[Zaheer Khan]]<ref>{{Cite web |date=2026-09-21 |title=CSK bring in Zaheer Khan as head coach for IPL 2027 |url=https://www.cricinfo.com/story/chennai-super-kings-bring-zaheer-khan-head-coach-1555242 |access-date=2026-11-18 |publisher=[[Cricinfo]] |language=en}}</ref> || [[Ruturaj Gaikwad]]
+|-
+| [[2027 Kolkata Knight Riders season|Kolkata Knight Riders]] || {{center|7th}} || [[Abhishek Nayar]] || {{TBA}}
+|-
+| [[2027 Punjab Kings season|Punjab Kings]] || {{center|5th}} || [[Ricky Ponting]] || [[Shreyas Iyer]]
+|-
+| [[2027 Rajasthan Royals season|Rajasthan Royals]] || {{center|3rd}} || [[Kumar Sangakkara]] || [[Riyan Parag]]
+|-
+| [[2027 Royal Challengers Bengaluru season|Royal Challengers Bengaluru]] || {{center|Champions}} || [[Andy Flower]] || [[Rajat Patidar]]
+|-
+| [[2027 Delhi Capitals season|Delhi Capitals]] || {{center|6th}} || [[Sourav Ganguly]]<ref>{{Cite web |title=Sourav Ganguly appointed Delhi Capitals head coach |url=https://www.cricbuzz.com/cricket-news/140411/sourav-ganguly-appointed-delhi-capitals-head-coach |access-date=2026-11-18 |publisher=[[Cricbuzz]] |language=en}}</ref> || [[Axar Patel]]
+|-
+| [[2027 Gujarat Titans season|Gujarat Titans]] || {{center|Runners-up}} || [[Ashish Nehra]] || [[Shubman Gill]]
+|-
+| [[2027 Lucknow Super Giants season|Lucknow Super Giants]] || {{center|10th}} || [[Justin Langer]] || {{TBA}}
+|-
+| [[2027 Mumbai Indians season|Mumbai Indians]] || {{center|9th}} || [[Kieron Pollard]]<ref>{{Cite web |date=24 October 2026 |title=Mumbai Indians elevate Pollard to head coach ahead of IPL 2027 |url=https://www.cricinfo.com/story/ipl-2027-mi-promote-kieron-pollard-to-head-coach-position-1559798 |access-date=18 November 2026 |publisher=[[Cricinfo]]}}</ref> || [[Rohit Sharma]]
+|-
+| [[2027 Sunrisers Hyderabad season|Sunrisers Hyderabad]] || {{center|4th}} || [[Daniel Vettori]] || [[Pat Cummins]]
+|}
+
+=== Personnel changes ===
+{{Main|List of 2027 Indian Premier League personnel changes}}
+The franchises were required to submit their retention lists before 17 November 2026,<ref>{{Cite web |date=2026-11-02 |title=IPL 2027 retention deadline moved to November 17 |url=https://www.cricinfo.com/story/ipl-2027-retention-deadline-moved-november-17-1561149 |access-date=2026-11-18 |website=[[ESPN.com]] |language=en}}</ref> and a total of 184 players were retained ahead of the auction.<ref>{{Cite web |title=IPL 2027 - All retentions and releases |url=https://www.cricbuzz.com/cricket-news/140949/ipl-2027-all-retentions-and-releases |access-date=2026-11-18 |publisher=[[Cricbuzz]] |language=en}}</ref><ref>{{Cite web |date=17 November 2026 |title=Starc, Head, Bethell released by DC, SRH, RCB ahead of IPL 2027 player auction |url=https://www.cricinfo.com/story/starc-head-bethell-released-by-dc-srh-rcb-ahead-of-the-2027-player-auction-1562958 |access-date=18 November 2026 |publisher=[[Cricinfo]]}}</ref> The auction will be held on 16 December 2026 in [[Goa]], India, with the auction purse for each franchise set at {{INRConvert|157|c}}.<ref>{{Cite web |date=3 November 2026 |title=IPL 2027 auction set for December 16 in Goa; retention deadline November 17 |url=https://www.olympics.com/en/news/indian-premier-league-ipl-2027-auction-date-goa |access-date=18 November 2026 |website=[[Olympics.com]]}}</ref><ref>{{Cite web |last=Nalwala |first=Ali Asgar |date=17 November 2026 |title=IPL 2027 retention: All players retained and released |url=https://www.olympics.com/en/news/indian-premier-league-ipl-2027-retention-released-players-list-cricket |access-date=18 November 2026 |website=[[Olympics.com]]}}</ref>
+
+== Venues ==
+{| class="wikitable" style="text-align:center;margin:auto;font-size:85%;"
+! [[Ahmedabad]] || [[Bengaluru]] || [[Chennai]] || [[Delhi]] || [[Dharamshala]]
+|-
+| [[Gujarat Titans]] || [[Royal Challengers Bengaluru]] || [[Chennai Super Kings]] || [[Delhi Capitals]] || [[Punjab Kings]]
+|-
+| [[Narendra Modi Stadium]] || [[M. Chinnaswamy Stadium]] || [[M. A. Chidambaram Stadium]] || [[Arun Jaitley Cricket Stadium|Arun Jaitley Stadium]] || [[Himachal Pradesh Cricket Association Stadium|HPCA Cricket Stadium]]
+|-
+| Capacity: 132,000 || Capacity: 40,000 || Capacity: 39,000 || Capacity: 35,200 || Capacity: 21,200
+|-
+| [[File:Narendra modi stadium 2023 Final between India and Australia.jpg|alt=Narendra Modi Stadium in 2023|150px]] || [[File:Chinnaswamy Stadium.jpg|alt=M. Chinnaswamy Stadium in 2017|150px]] || [[File:M.A.Chidambaram Stadium before IND vs AUS 3rd ODI 2023.jpg|alt=M. A. Chidambaram Stadium in 2023|150px]] || [[File:India vs Afghanistan on 11th October 2023.jpg|alt=Arun Jaitley Stadium in 2023|150px]] || [[File:Dharamshala stadium,himachal pradesh.jpg|alt=HPCA Cricket Stadium in 2015|150px]]
+|-
+! [[Guwahati]] || colspan="3" rowspan="10" | {{location map+ |India |float=center|caption=|width=500|alt=A map of India with pin-points on 2027 Indian Premier League venues|places=
+{{location map~ |India |lat=23.05 |long=72.35 |label=[[Ahmedabad]] |position=left}}
+{{Location map~ |India |lat=12.96 |long=77.56 |label=[[Bengaluru]] |position=left}}
+{{location map~ |India |lat=13.08 |long=80.27 |label=[[Chennai]] |position=right}}
+{{Location map~ |India |lat=28.61 |long=77.23 |label=[[Delhi]] |position=left}}
+{{Location map~ |India |lat=32.20 |long=76.33 |label=[[Dharamshala]] |position=left}}
+{{Location map~ |India |lat=26.13 |long=91.73 |label=[[Guwahati]] |position=right}}
+{{Location map~ |India |lat=17.40 |long=78.45 |label=[[Hyderabad]] |position=left}}
+{{location map~ |India |lat=26.92 |long=75.82 |label=[[Jaipur]] |position=left}}
+{{Location map~ |India |lat=22.56 |long=88.34 |label=[[Kolkata]] |position=right}}
+{{location map~ |India |lat=26.84 |long=80.94 |label=[[Lucknow]] |position=right}}
+{{Location map~ |India |lat=30.78 |long=76.72 |label=[[Mullanpur Garibdass|Mullanpur]] |position=right}}
+{{Location map~ |India |lat=18.97 |long=72.82 |label=[[Mumbai]] |position=left}}
+{{location map~ |India |lat=21.16 |long=81.78 |label=[[Raipur]] |position=right}}
+}} || [[Hyderabad]]
+|-
+| [[Rajasthan Royals]] || [[Sunrisers Hyderabad]]
+|-
+| [[Assam Cricket Association Stadium|ACA Cricket Stadium]] || [[Rajiv Gandhi International Cricket Stadium|Rajiv Gandhi Stadium]]
+|-
+| Capacity: 46,000 || Capacity: 55,000
+|-
+| [[File:Barsapara Cricket Stadium match under floodlights.jpg|alt=ACA Cricket Stadium in 2018|150px]] || [[File:Uppal stadium Rajiv Gandhi International Cricket Stadium.jpg|alt=Rajiv Gandhi Stadium in 2024|150px]]
+|-
+! [[Jaipur]] || [[Kolkata]]
+|-
+| [[Rajasthan Royals]] || [[Kolkata Knight Riders]]
+|-
+| [[Sawai Mansingh Stadium]] || [[Eden Gardens]]
+|-
+| Capacity: 30,000 || Capacity: 68,000
+|-
+| [[File:Sawai-Mansingh-Stadium-Jaipur.jpg|alt=Sawai Mansingh Stadium in 2013|150px]] || [[File:ইডেন গার্ডেনে বাংলাদেশ ও পাকিস্তানের খেলা ৫.jpg|alt=Eden Gardens in 2023|150px]]
+|-
+! [[Lucknow]] || [[Mullanpur Garibdass|Mullanpur]] || [[Mumbai]] || [[Raipur]]
+|-
+| [[Lucknow Super Giants]] || [[Punjab Kings]] || [[Mumbai Indians]] || [[Royal Challengers Bengaluru]]
+|-
+| [[Ekana Cricket Stadium]] || [[Maharaja Yadavindra Singh International Cricket Stadium|Maharaja Yadavindra Singh Stadium]] || [[Wankhede Stadium]] || [[Shaheed Veer Narayan Singh International Cricket Stadium|Shaheed Veer Narayan Singh Stadium]]
+|-
+| Capacity: 50,000 || Capacity: 38,000 || Capacity: 33,108 || Capacity: 65,000
+|-
+| [[File:Ekana cricket stadium .jpg|alt=Ekana Cricket Stadium in 2018|150px]] || [[File:Maharaja Yadavindra Singh International Cricket Stadium.png|alt=Maharaja Yadavindra Singh Stadium in 2026|100px]] || [[File:Wankhede ICC WCF.jpg|alt=Wankhede Stadium in 2011|150px]] || [[File:Shaheed Veer Narayan Singh International Cricket Stadium, Raipur.jpg|alt=Shaheed Veer Narayan Singh Stadium in 2021|150px]]
+|}
+
+== League stage ==
+=== Points table ===
+<section begin="pt"/>{{#invoke:Sports table |main |style=CricketRR |show_tie=no |show_groups=yes |title=League stage standings |update=future
+|source=[[Cricinfo]]<ref name=pts>{{ESPNcricinfo 2|series-sub|id=ipl-2027-1559293|sub=points table|event=2027 Indian Premier League|access-date=17 November 2026|dynamic=y}}</ref> |class_rules=1) Points; 2) Wins; 3) [[Net run rate]]; 4) [[Wicket]]s taken per [[Delivery (cricket)|fair deliveries]]; 5) [[Drawing lots (decision making)|drawing lots]]<ref>{{Cite journal |title=TATA IPL 2026 |url=https://documents.iplt20.com/bcci/documents/1774265031558_TATA_IPL_2026_Match_Playing_Conditions.pdf |date=10 March 2026 |journal=[[Indian Premier League#Rules and format|Indian Premier League, playing conditions]] |publisher=[[Board of Control for Cricket in India]] |volume=19 |access-date=3 June 2026}}</ref>
+
+|team_order=CSK, DC, GT, KKR, LSG, MI, PBKS, RR, RCB, SRH
+
+
+
+|name_CSK=[[Chennai Super Kings]] |name_DC=[[Delhi Capitals]] |name_GT=[[Gujarat Titans]] |name_KKR=[[Kolkata Knight Riders]] |name_LSG=[[Lucknow Super Giants]] |name_MI=[[Mumbai Indians]] |name_PBKS=[[Punjab Kings]] |name_RR=[[Rajasthan Royals]] |name_RCB=[[Royal Challengers Bengaluru]] |name_SRH=[[Sunrisers Hyderabad]]
+
+|result1=Q |result2=Q |result3=A |result4=A |result5= |result6= |result7= |result8= |result9= |result10=
+
+|col_Q=green1 |col_A=yellow1 |res_col_header=Q
+|text_Q={{nobr|Advance to the}} [[#Qualifier 1|qualifier 1]] |text_A={{nobr|Advance to the}} [[#Eliminator|eliminator]] |text_E=Eliminated
+|status_text_C=Champions |status_text_R=Runners-up
+}}<section end="pt"/>
+
+=== Match summary ===
+{{Indian Premier League results summary|mode=progression/summary|dls=Y
+| Home team | Away team | result | margin | DLS
+
+
+| P1W = | P1L = 
+| P2W = | P2L = 
+| P3W = | P3L = 
+| P4W = | P4L = 
+}}
+
+=== Fixtures ===
+{{hatnote|All times are in [[Indian Standard Time]] ([[UTC+05:30]])}}
+
+== Playoffs ==
+{{see also|#Format}}
+=== Bracket ===
+<section begin="bracket"/>{{4TeamBracket-PagePlayoff
+| team-width = 150px | score-width = 150px
+
+| RD1 = '''[[2027 Indian Premier League#Qualifier 1|Qualifier 1]]'''
+| RD1-text1 = 
+| RD1-seed1 = 1
+| RD1-team1 = 1st placed team
+| RD1-score1 = 
+| RD1-seed2 = 2
+| RD1-team2 = 2nd placed team
+| RD1-score2 = 
+
+| RD1b = '''[[2027 Indian Premier League#Eliminator|Eliminator]]'''
+| RD1b-text1 = 
+| RD1b-seed1 = 3
+| RD1b-team1 = 3rd placed team
+| RD1b-score1 = 
+| RD1b-seed2 = 4
+| RD1b-team2 = 4th placed team
+| RD1b-score2 = 
+
+| RD2 = '''[[2027 Indian Premier League#Qualifier 2|Qualifier 2]]'''
+| RD2-text1 = 
+| RD2-seed1 = Q1L
+| RD2-team1 = Loser of qualifier 1
+| RD2-score1 = 
+| RD2-seed2 = EW
+| RD2-team2 = Winner of eliminator 1
+| RD2-score2 = 
+
+| RD3 = '''[[2027 Indian Premier League final|Final]]'''
+| RD3-text1 = 
+| RD3-seed1 = Q1W
+| RD3-team1 = Winner of qualifier 1
+| RD3-score1 = 
+| RD3-seed2 = Q2W
+| RD3-team2 = Winner of qualifier 2
+| RD3-score2 = 
+}}
+* Source: [[Cricinfo]]<ref name=IPL>{{ESPNcricinfo 2|series-sub|id=ipl-2027-1559293|event=2027 Indian Premier League |sub=fixtures and results|access-date=31 May 2026|dynamic=y}}</ref><section end="bracket"/>
+
+=== Qualifier 1 ===
+<section begin="match71"/>{{Single-innings cricket match
+| round = {{anchor|match71}} '''Qualifier 1'''
+| team1 = 1st placed team
+| team2 = 2nd placed team
+| score1 = 
+| score2 = 
+| result = 
+}}<section end="match71"/>
+
+=== Eliminator ===
+<section begin="match72"/>{{Single-innings cricket match
+| round = {{anchor|match72}} '''Eliminator'''
+| team1 = 3rd placed team
+| team2 = 4th placed team
+| score1 = 
+| score2 = 
+| result = 
+}}<section end="match72"/>
+
+=== Qualifier 2 ===
+<section begin="match73"/>{{Single-innings cricket match
+| round = {{anchor|match73}} '''Qualifier 2'''
+| team1 = Loser of qualifier 1
+| team2 = Winner of eliminator
+| score1 = 
+| score2 = 
+| result = 
+}}<section end="match73"/>
+
+=== Final ===
+{{Main|2027 Indian Premier League final}}
+<section begin="match74"/>{{Single-innings cricket match
+| round = {{anchor|match74}} '''Final'''
+| team1 = Winner of qualifier 1
+| team2 = Winner of qualifier 2
+| score1 = 
+| score2 = 
+| result = 
+}}<section end="match74"/>
+<!--
+== Statistics and awards ==
+{| class="wikitable"
+|+ Most runs<ref name="mr">{{ESPNcricinfo 2 |tournament-rec |id= |rec=most runs |access-date=31 May 2026 |dynamic=y}}</ref>
+! scope=col | [[Run (cricket)|Runs]]
+! scope=col | Player
+! scope=col | Team
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|}
+{| class="wikitable"
+|+ Most wickets<ref name="mw">{{ESPNcricinfo 2 |tournament-rec |id= |rec=most wickets |access-date=31 May 2026 |dynamic=y}}</ref>
+! scope=col | [[Wicket]]s
+! scope=col | Player
+! scope=col | Team
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|}
+{| class="wikitable"
+|+ Most valuable player<ref name="mvp">{{cite web |url=https://www.iplt20.com/stats/2027/playerPoints |title=IPL 2027 Stats – Most Valuable Player |website=[[IPLT20.com]] |access-date=31 May 2026}}</ref> 
+! scope=col | Points
+! scope=col | Player
+! scope=col | Team
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|-
+! scope=row | 
+|  || 
+|}-->
+
+== References ==
+{{reflist}}<!--
+=== General references ===
+* {{Cite journal |date=11 March 2026 |title=IPL Season Schedule 2026 Part 1 |url=https://documents.iplt20.com/bcci/documents/1773233174530_TATA%20IPL%20Schedule%202026_Part%201.pdf |journal=Indian Premier League Schedule |publisher=[[Board of Control for Cricket in India]] |volume=19 |issue=1}}
+* {{Cite journal |date=26 March 2026 |title=IPL Season Schedule 2026 Complete |url=https://scores.iplt20.com/TATA%20IPL%202026%20Season%20Schedule.pdf |journal=Indian Premier League Schedule |publisher=[[Board of Control for Cricket in India]] |volume=19 |issue=2}}-->
+
+== External links ==
+* {{Official website|https://www.iplt20.com/}}
+* {{ESPNcricinfo 2|series|id=ipl-2027-1559293}}
+* {{ESPNcricinfo 2|tournament|id=ipl-2027-18689}}
+
+{{2027 Indian Premier League}}
+{{Indian Premier League}}
+{{Portal bar|India|Cricket}}
+
+[[Category:2027 Indian Premier League|*]]

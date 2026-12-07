@@ -16,7 +16,7 @@ import json, math, os, re, sys, time, urllib.parse, urllib.request, hashlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, 'tools', 'raw', 'leagues')
 OUT = os.path.join(ROOT, 'data', 'career')
-TODAY = (2026, 11, 27)
+TODAY = (2026, 12, 7)
 UA = 'Mozilla/5.0 ipl-auction-sim data builder (local)'
 
 PAGES = {
@@ -104,8 +104,15 @@ HOME = {'ipl': 'India', 'psl': 'Pakistan', 'sa20': 'South Africa', 'hundred': 'E
 
 def http(url):
     req = urllib.request.Request(url, headers={'User-Agent': UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode('utf-8')
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return r.read().decode('utf-8')
+    except urllib.error.URLError as err:
+        # Python installs without a CA bundle fail TLS; curl uses the system's certificates.
+        if 'CERTIFICATE_VERIFY_FAILED' not in str(err):
+            raise
+        import subprocess
+        return subprocess.run(['curl', '-sfL', '-A', UA, url], check=True, capture_output=True).stdout.decode('utf-8')
 
 
 def raw_page(key):
@@ -115,7 +122,8 @@ def raw_page(key):
 def fetch_pages():
     for key, title in PAGES.items():
         url = 'https://en.wikipedia.org/w/index.php?title=' + urllib.parse.quote(title.replace(' ', '_')) + '&action=raw'
-        open(os.path.join(RAW, title.replace(' ', '_').replace("'", '_') + '.wiki'), 'w').write(http(url))
+        text = http(url)     # fetch first, so a failure never empties the saved page
+        open(os.path.join(RAW, title.replace(' ', '_').replace("'", '_') + '.wiki'), 'w').write(text)
         time.sleep(1)
 
 
@@ -197,7 +205,7 @@ IPL27_RETIRED = {'ajinkyarahane', 'msdhoni'}
 # Released players reported as NOT on the 2027 register.
 IPL27_NOT_REGISTERED = {'mustafizurrahman', 'shakibalhasan'}
 CODE_COUNTRY = {'IND': 'India', 'ENG': 'England', 'AUS': 'Australia', 'NZ': 'New Zealand', 'SA': 'South Africa', 'WI': 'West Indies',
-                'SL': 'Sri Lanka', 'AFG': 'Afghanistan', 'BAN': 'Bangladesh', 'ZIM': 'Zimbabwe', 'NAM': 'Namibia', 'PAK': 'Pakistan'}
+                'SL': 'Sri Lanka', 'AFG': 'Afghanistan', 'BAN': 'Bangladesh', 'ZIM': 'Zimbabwe', 'NAM': 'Namibia', 'PAK': 'Pakistan', 'USA': 'United States'}
 
 
 def parse_ipl27_retained():
@@ -227,13 +235,13 @@ def parse_ipl27_retained():
 
 
 def parse_ipl27_register():
-    """Players reported on the IPL 2027 auction register, with base prices where reported (lakh)."""
+    """The IPL 2027 auction list (BCCI shortlist, 3 Dec 2026): name, country, reserve price (lakh), role."""
     out = []
     for line in open(os.path.join(ROOT, 'tools', 'ipl2027_register.txt')):
         line = line.strip()
         if line and not line.startswith('#'):
-            name, code, base = (line.split('|') + ['', ''])[:3]
-            out.append(dict(name=name, title=name, flag=CODE_COUNTRY.get(code), base=int(base) if base else None))
+            name, code, base, role = (line.split('|') + ['', '', ''])[:4]
+            out.append(dict(name=name, title=name, flag=CODE_COUNTRY.get(code), base=int(base) if base else None, role=role or None))
     return out
 
 
@@ -692,7 +700,7 @@ def main():
             st = ib_stats(info)
             country = e['flag'] or (hp and hp['country']) or ib_country(info) or HOME[lg]
             bt = type_from_style((hp and hp['bowling']) or ib_field(info, 'bowling'))
-            role = (hp and hp['role']) or role_from(info, bt, st)
+            role = e.get('role') or (hp and hp['role']) or role_from(info, bt, st)
             x = features(st)
             fee = fees.get(norm(e['name']))
             # League fee is a second signal: a big buy is a good player even with thin numbers.
@@ -841,13 +849,7 @@ def main():
         players[p['id']] = p
         if p['id'] not in retained_ids:
             register[p['id']] = e['base']
-    for pid in squad26:
-        k = ipl_players[pid]
-        if pid in retained_ids or norm(k['name']) in IPL27_RETIRED or norm(k['name']) in IPL27_NOT_REGISTERED:
-            continue
-        p = players.get(pid) or resolve(dict(name=k['name'], title=k['name'], flag=None), 'ipl', {})
-        players[p['id']] = p
-        register.setdefault(p['id'], None)
+    # The pool is exactly the BCCI's shortlist: released players who aren't on it sit the auction out.
     retired = sorted(pid for pid in squad26 if norm(ipl_players[pid]['name']) in IPL27_RETIRED)
 
     # PSL 12 direct signings join their franchises.
