@@ -456,7 +456,8 @@ export function finishSeason(career, ev, season, scn) {
     const y = career.yearStats[id] || (career.yearStats[id] = { m: 0, inns: 0, r: 0, b: 0, w: 0, bb: 0, rc: 0 });
     for (const k of Object.keys(y)) y[k] += x[k] || 0;
     const p = career.players[id];
-    p.played = (p.played || []).filter((q) => daysBetween(q.date, end) <= 400).concat({ lg, date: end });
+    // Kept for two years and a bit: the PSL's direct-signing rule looks back two editions.
+    p.played = (p.played || []).filter((q) => daysBetween(q.date, end) <= 800).concat({ lg, date: end });
   }
   // Tenure and coach bonds grow with every season played together.
   for (const t of career.teams[lg]) {
@@ -944,9 +945,14 @@ export function directCandidates(career, lg, year) {
   const out = [];
   for (const [id, p] of Object.entries(P)) {
     const cp = career.players[id];
-    // Marquee means an established international.
-    if (p.team || !p.overseas || !cp.intl || p.retired || (p.age ?? 30) > 37 || p.ovr < rule.minRating) continue;
-    if (cp.tenure?.[lg] || (cp.played || []).some((x) => x.lg === lg && x.date[0] >= year - 2)) continue;
+    // Marquee means an established international: capped, or (for players who emerged during the
+    // career) good enough that he would be. Under contract in a league that clashes, he can't come.
+    const clash = LEAGUES[lg].clashesWith;
+    if (p.team || !p.overseas || p.retired || (p.age ?? 30) > 37 || p.ovr < rule.minRating) continue;
+    if (!cp.intl && cp.ovr < 72) continue;
+    if (clash && career.contracts[clash]?.[id]) continue;
+    // Not in either of the last two editions (the PSL season sits in March-May of its year).
+    if ((cp.played || []).some((x) => x.lg === lg && x.date[0] >= year - 2)) continue;
     // Base underlying rating (IPL scale) decides how keen he is: the best expect IPL money.
     const under = cp.ovr;
     const roll = (hash32(`direct:${id}:${year}`) % 1000) / 1000;

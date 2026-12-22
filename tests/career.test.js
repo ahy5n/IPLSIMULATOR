@@ -318,7 +318,25 @@ test('PSL 12: keep up to 7, and a club keeping 7 must release a top-tier player;
   }
   // The real 2027 direct signings are in, and future candidates are internationals not in the PSL.
   assert.ok(Object.values(c.contracts.psl).filter((x) => x.direct).length >= 6);
-  for (const x of directCandidates(c, 'psl', 2028).slice(0, 10)) assert.ok(c.players[x.id].intl && !c.contracts.psl[x.id]);
+  for (const x of directCandidates(c, 'psl', 2028).slice(0, 10)) {
+    const p = c.players[x.id];
+    assert.ok((p.intl || p.ovr >= 72) && !c.contracts.psl[x.id] && !c.contracts.ipl[x.id], p.name);
+  }
+  activateLeague('ipl');
+});
+
+test('PSL direct signings still have stars to approach years into a career (2029 window)', async () => {
+  const { directCandidates } = await import('../js/engine/career.js');
+  const c = fresh({ league: 'sa20', team: 'PR', seed: 5 });
+  let guard = 0;
+  while ((c.date[0] < 2028 || c.date[1] < 10) && guard++ < 120) runEvent(c, nextEvent(c));
+  const list = directCandidates(c, 'psl', 2029);
+  assert.ok(list.length >= 5, `only ${list.length} candidates`);
+  for (const x of list) {
+    const p = c.players[x.id];
+    assert.ok(!(p.played || []).some((q) => q.lg === 'psl' && q.date[0] >= 2027), `${p.name} played a recent PSL`);
+    assert.ok(!c.contracts.ipl[x.id] && !c.contracts.psl[x.id], `${p.name} is under contract`);
+  }
   activateLeague('ipl');
 });
 

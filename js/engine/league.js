@@ -45,7 +45,7 @@ export const LEAGUES = {
     calendar: { direct: [10, 23], retain: [1, 13], auction: [1, 23], season: [3, 18], seasonEnd: [5, 2], trade: [1, 6] },
     // The secondary league: lower standing with boards and players, but each club may sign one marquee
     // overseas star directly (one who hasn't played either of the last two PSLs), outside the auction.
-    secondary: true, clashesWith: 'ipl', directSignings: { perTeam: 1, minRating: 81 },
+    secondary: true, clashesWith: 'ipl', directSignings: { perTeam: 1, minRating:77 },
     prestige: 55, valueScale: 1.75, ratingOffset: 6.5,
   },
   sa20: {
