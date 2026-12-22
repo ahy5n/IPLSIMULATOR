@@ -31,31 +31,35 @@ The [[2026 Pakistan Super League personnel signings and auction|inaugural auctio
 ==Signing and auction rules==
 Each franchise is allowed to sign one [[marquee player]] who did not feature in either of the last two editions, under the direct signing rules.<ref name=Dawn2>{{cite news |title=PCB opens direct signings window for PSL teams, announces pre-season roadmap |url=https://www.dawn.com/news/2039227/pcb-opens-direct-signings-window-for-psl-teams-announces-pre-season-roadmap |work=Dawn |date=23 October 2026 |language=en}}</ref>
 
-Each franchise will operate under a salary cap of {{PKR|450 million}} during the auction. If a franchise makes a direct signing for the 12th edition, retains its direct signing from the 11th season, or opts for both, the salary cap will increase to {{PKR|505 million}}. Moreover, each franchise must allocate at least {{PKR|365 million}} towards its squad.<ref name="Dawn3"/><ref>{{cite news |title=PSL 12 auction framework finalised |url=https://tribune.com.pk/story/2637738/psl-12-auction-framework-finalised |work=The Express Tribune |date=30 October 2026 |language=en}}</ref>
+Each franchise will operate under a salary cap of {{USD|1.624 million}} during the auction. If a franchise makes a direct signing for the 12th edition, retains its direct signing from the 11th season, or opts for both, the salary cap will increase to {{USD|1.822 million}}. Moreover, each franchise must allocate at least {{USD|1.317 million}} towards its squad.<ref name="Dawn3"/><ref>{{cite news |title=PSL 12 auction framework finalised |url=https://tribune.com.pk/story/2637738/psl-12-auction-framework-finalised |work=The Express Tribune |date=30 October 2026 |language=en}}</ref>
 
 ==Direct signings==
-On 23 October 2026, PCB opened the direct signings window for all eight franchises until 23 November 2026.<ref name=Dawn2/> Hyderabad Kingsmen decided not to utilise the direct-signing option for the 12th season.<ref name="DawnSport">{{cite news |title=Rawalpindiz secure Matthew Short as direct signing; Hyderabad Kingsmen opt out |url=https://www.dawn.com/news/2047000/rawalpindiz-secure-matthew-short-as-direct-signing-hyderabad-kingsmen-opt-out |work=Dawn |date=25 November 2026 |language=en}}</ref>
-
+On 23 October 2026, PCB opened the direct signings window for all eight franchises until 23 November 2026.<ref name=Dawn2/> Hyderabad Kingsmen decided not to utilise the direct-signing option for the 12th season.<ref name="DawnSport">{{cite news |title=Rawalpindiz secure Matthew Short as direct signing; Hyderabad Kingsmen opt out |url=https://www.dawn.com/news/2047000/rawalpindiz-secure-matthew-short-as-direct-signing-hyderabad-kingsmen-opt-out |work=Dawn |date=25 November 2026 |language=en}}</ref> On 8 December 2026, the PCB announced that it has allowed the eight franchises to make additional direct signings ahead of the 12th edition.<ref>{{cite news |title=PCB reopens direct signing window for PSL 12 after franchise push |url=https://www.dawn.com/news/2049864 |work=Dawn |date=8 December 2026 |language=en}}</ref>
 {| class="wikitable sortable"
+! Team
 ! Player Name
 ! Salary
-! Team
+! Player Name
+! Salary
+! Player Name
+! Salary
 |-
-| Opted out || {{PKR|}} || [[Hyderabad Kingsmen]]
+| [[Hyderabad Kingsmen]] ||{{flag icon|AUS}}[[Mitchell Marsh]] || {{USD|2,785,860}}|| || || ||
 |-
-| [[Matt Henry (cricketer)|Matt Henry]] || {{PKR|70.70 million}} || [[Islamabad United]]
+|[[Islamabad United]]|| {{flag icon|NZL}}[[Matt Henry (cricketer)|Matt Henry]] || {{USD|255,793}} || {{flagicon|England}} [[Jonny Bairstow]]|| US$300,000 || {{flag icon|New Zealand}} [[Mark Chapman (cricketer)|Mark Chapman]] 
+|
 |-
-| [[Adil Rashid]] || {{PKR|62 million}} || [[Karachi Kings]]
+|[[Karachi Kings]] || {{flag icon|ENG}}[[Adil Rashid]] || {{USD|224,316}} ||{{flag icon|SRI}}[[Pathum Nissanka]] || {{USD|397,980}} || {{flagicon|England}} [[Liam Livingstone]]||US $1.17 million
 |-
-| [[Kamindu Mendis]] || {{PKR|63.80 million}} || [[Lahore Qalandars]]
+| [[Lahore Qalandars]] ||{{flag icon|SRI}}[[Kamindu Mendis]] || {{USD|230,828}} || {{flag icon|NZL}}[[Daryl Mitchell (New Zealand cricketer)|Daryl Mitchell]] || {{USD|500,008}} || {{flag icon|Zimbabwe}} [[Sikandar Raza]]||
 |-
-| [[Lance Morris]] || {{PKR|55 million}} || [[Multan Sultans]]
+| [[Multan Sultans]]|| {{flag icon|AUS}}[[Lance Morris]] || {{USD|198,990}} ||{{flag icon|AUS}}[[Jake Fraser-McGurk]] ||  || {{flag icon|Pakistan}} [[Sahibzada Farhan]]||
 |-
-|  || {{PKR|}} || [[Peshawar Zalmi]]
+|[[Peshawar Zalmi]]||{{flag icon|AUS}}[[Aaron Hardie]] || {{USD|500,008}} || {{flag icon|SRI}}[[Kusal Mendis]] || US$500,000 || {{flag icon|New Zealand}} [[Michael Bracewell (cricketer)|Michael Bracewell]]||
 |-
-| [[Lockie Ferguson]] || {{PKR|76.30 million}} || [[Quetta Gladiators]]
+| [[Quetta Gladiators]] ||  {{flag icon|NZL}}[[Lockie Ferguson]] || {{USD|276,053}} || {{flag icon|SRI}}[[Wanindu Hasaranga]] ||{{USD|360,353}} || {{flag icon|AUS}}[[Will Sutherland]] || undisclosed
 |-
-| [[Matthew Short]] || {{PKR|91.50 million}} || [[Rawalpindiz]]
+|[[Rawalpindiz]]|| {{flag icon|AUS}}[[Matthew Short]] || {{USD|331,047}} ||{{flag icon|AUS}}[[Riley Meredith]] || US$200,000 || ||   
 |}
 
 Sources: <ref>{{cite news |last1=Nagi |first1=Ahsan Iftikhar |title=PSL 2027: United select Henry, Gladiators grab Ferguson as marquee picks |url=https://www.cricinfo.com/story/psl-2027-islamabad-select-matt-henry-quetta-pick-up-lockie-ferguson-lance-morris-matt-short-adil-rashid-kamindu-mendis-1564146 |work=Cricinfo |date=25 November 2026 |language=en}}</ref><ref>{{cite news |title=Islamabad United snap up Henry, Rashid joins Karachi as direct signings |url=https://www.dawn.com/news/2046942/islamabad-united-snap-up-henry-rashid-joins-karachi-as-direct-signings |work=Dawn |date=25 November 2026 |language=en}}</ref><ref name="DawnSport"/>
@@ -63,7 +67,10 @@ Sources: <ref>{{cite news |last1=Nagi |first1=Ahsan Iftikhar |title=PSL 2027: Un
 ==Retentions==
 The player retentions window is set to end on 13 January 2027.<ref name="Dawn3"/>
 
-<!--==Transfer and trade==-->
+==Transfer and trade==
+The 12th season is set to feature two trade windows. The first trade window opened on 8 December 2026 and closes on 13 January 2027. The second trade window will open mid-season during the tournament.<ref>{{cite news |last1=Mohammed |first1=Shamseer |title=PSL 12 to have two trade windows for the first time, including one mid-tournament: Wasim Akram reveals the rules |url=https://gulfnews.com/sport/cricket/psl-12-to-have-two-trade-windows-for-the-first-time-including-one-mid-tournament-wasim-akram-reveals-the-rules-1.500778190 |work=Gulf News |date=10 December 2026 |language=en}}</ref>
+
+During the trade window, the eight franchises are allowed player trades under five options namely being the Player for Player, Player for Money, Player for Player and Money, Player for Multiple Players, and the Player for Multiple Players Plus Money.<ref>{{cite news |title=Trade window for PSL 12 opened until January 13 |url=https://www.geosuper.tv/latest/61894-trade-window-for-psl-12-opened-until-january-13 |work=www.geosuper.tv |date=December 8, 2026}}</ref><ref>{{cite news |title=PCB opens PSL 12 player trade window until January 13 |url=https://a-sports.tv/pcb-opens-psl-12-player-trade-window-until-january-13 |work=a-sports.tv |date=8 December 2026 |language=en}}</ref>
 
 ==Auction==
 The player auction is scheduled for 23 January 2027.<ref name=Dawn2/>

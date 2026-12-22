@@ -4,29 +4,32 @@
 {{Infobox sports draft
 | name = 2027 Indian Premier League auction
 | sport = [[Cricket]]
-| dates = 16 December 2026 <ref name="CricinfoIPLAuction2027">{{cite web |last=Cricinfo Staff |title=IPL 2027 auction to be held in Goa in December |url=https://www.cricinfo.com/story/ipl-2027-auction-to-be-held-in-goa-in-december-1555498 |website=[[ESPNcricinfo]] |date=September 23, 2026 |access-date=October 21, 2026 |language=en}}</ref>
-
+| dates = 16 December 2026
 | time = 11:00 [[Indian Standard Time|IST]]
-| location = [[Goa]], [[India]] <ref name="CricbuzzAuctionDate2027">{{cite web |last=Cricbuzz Staff |title=IPL 2027 mini-auction to be hosted in Goa on December 16 |url=https://thesportstak.com/cricket/ipl/story/ipl-auction-returns-to-india-goa-to-host-2027-mini-auction-on-december-16-abste-3554276-2026-10-18 |website=The Sports Tak (via Cricbuzz) |date=October 18, 2026 |access-date=October 21, 2026 |language=en}}</ref>
-
+| location = [[Goa]], India
 | network = [[Star Sports (India)|Star Sports]] (TV)<br/>[[JioHotstar]] (Digital)
-| overall = 
-| rounds = 
+| overall = 68
+| rounds = 13
 | league = [[2027 Indian Premier League]]
 | teams = 10
-| most = 
-| fewest = 
+| most = 9 by [[Delhi Capitals]]
+| fewest = 3 by [[Gujarat Titans]]
 | prev = [[List of 2026 Indian Premier League personnel changes|2026]]
 | next = [[List of 2028 Indian Premier League personnel changes|2028]]
 }}
+{{2027 Indian Premier League Teams}}
 
-The [[2027 Indian Premier League]] was the 20th edition of the [[Indian Premier League]] (IPL), a professional [[Twenty20]] (T20) [[cricket]] league held in India, which was organised by the [[Board of Control for Cricket in India]] (BCCI). It has been held annually since the [[2008 Indian Premier League|first edition in 2008]].
+The [[2027 Indian Premier League]] will be the 20th edition of the [[Indian Premier League]] (IPL), a professional [[Twenty20]] (T20) [[cricket]] league held in India, which was organised by the [[Board of Control for Cricket in India]] (BCCI). It has been held annually since the [[2008 Indian Premier League|first edition in 2008]].<ref>{{Cite web |title=Indian Premier League |url=https://www.britannica.com/topic/Indian-Premier-League |access-date=16 December 2025 |website=[[Britannica.com]] |language=en-uk}}</ref> In July 2024, the [[Indian Premier League#Organization|IPL Governing Council]] announced that a mega auction would be conducted for the 2025 season followed by mini auctions in 2026 and 2027.<ref>{{cite news|date=31 July 2024|title=IPL Owners Meeting – Update|url=https://www.iplt20.com/news/4107/ipl-owners-meeting-update|access-date=28 October 2024|website=[[IPLT20.com]]|archive-date=27 November 2024|archive-url=https://web.archive.org/web/20241127050427/https://www.iplt20.com/news/4107/ipl-owners-meeting-update|url-status=live}}</ref>
 
-The franchises were required to submit their retention lists before 17 November 2026<ref>{{Cite web|url=https://www.olympics.com/en/news/indian-premier-league-ipl-2027-auction-date-goa|title=IPL 2027 auction set for December 16 in Goa; retention deadline November 15|access-date=26 October 2026|work=Olympic}}</ref> (initially it was 15 November). The auction will be held on 16 December 2026 in [[Goa]], [[India]].<ref>{{Cite web|url=https://www.cricinfo.com/story/ipl-2027-auction-to-be-held-on-december-16-1560085|title=IPL 2027 auction to be held on December 16|access-date=26 October 2026|work=Cricinfo}}</ref>
+The franchises were required to submit their retention lists before 17 November 2026, and a total of 184 players were retained ahead of the auction.<ref>{{Cite web |title=IPL 2027 - All retentions and releases |date=17 November 2026 |url=https://www.cricbuzz.com/cricket-news/140949/ipl-2027-all-retentions-and-releases |access-date=2026-11-18 |publisher=[[Cricbuzz]] |language=en}}</ref> The auction was held on 16 December 2026 in [[Goa]], India, with the auction purse for each franchise set at {{INRConvert|130|c|lk=on}}. A total of 1,220 players registered for the auction, of which 282 players were initially shortlisted for the auction. On the day of the auction, the BCCI released a revised auction list featuring 296 players. 162 players went up for auction and 68 of them were sold.
 
-==Pre-auction==
+Ahead of the auction, South African [[Marco Jansen]] announced his retirement from the IPL although he had already been retained by [[Punjab Kings]].<ref name="Jansen">{{Cite web |date=2026-11-30 |title=Marco Jansen retires from IPL at the age of 26 |url=https://www.cricinfo.com/story/south-africa-allrounder-marco-jansen-retires-from-ipl-with-immediate-effect-1564729 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref> Few days before the auction, overseas players [[Mitchell Marsh]], [[Kusal Mendis]], [[Jake Fraser-McGurk]], [[Pathum Nissanka]], [[Michael Bracewell (cricketer)|Michael Bracewell]], [[Daryl Mitchell (New Zealand cricketer)|Daryl Mitchell]], [[Wanindu Hasaranga]] and [[Liam Livingstone]] opted to play in the [[Pakistan Super League]] (PSL) instead of the IPL; while players such as [[Harry Brook]] and [[Matheesha Pathirana]] opted to remain in the IPL.{{efn-lg|Attributed to multiple references:<ref name="Marsh">{{Cite web |title=Mitchell Marsh retires from IPL to play PSL |url=https://www.cricinfo.com/story/ipl-2027-australia-s-mitchell-marsh-retires-from-ipl-to-play-in-psl-1566803 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref><ref>{{Cite web |title=Kusal Mendis considering re-entering IPL auction despite PSL deal with Zalmi |url=https://www.cricinfo.com/story/ipl-2027-auction-kusal-mendis-considering-re-entering-ipl-auction-despite-psl-deal-with-zalmi-1566176 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref><ref>{{Cite web |title=Fraser-McGurk pulls out of IPL auction, signs PSL deal with Sultans |url=https://www.cricinfo.com/story/jake-fraser-mcgurk-pulls-out-of-ipl-2027-auction-signs-psl-deal-with-multan-sultans-1566954 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref><ref>{{Cite web |title=Pathum Nissanka signs for PSL, will remain part of IPL auction |url=https://www.cricinfo.com/story/pathum-nissanka-signs-psl-remain-part-ipl-auction-1567033 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref><ref>{{Cite web |date=2026-12-15 |title=Bracewell, Mitchell sign PSL deals despite being in IPL auction; Brook declines Sultans offer |url=https://www.cricinfo.com/story/ipl-vs-psl-michael-bracewell-signs-psl-deal-harry-brook-turns-down-multan-sultans-offer-1567079 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref><ref>{{Cite web |date=2026-12-15 |title=Hasaranga signs deal with Gladiators; Pathirana opts for IPL over PSL |url=https://www.cricinfo.com/story/ipl-2027-auction-matheesha-pathirana-rejects-psl-wanindu-hasaranga-signs-with-quetta-gladiators-1567117 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref><ref name="Livingstone">{{Cite web |title=Liam Livingstone set to give up IPL contract for lucrative PSL offer |url=https://www.cricinfo.com/story/ipl-2027-auction-liam-livingstone-on-the-verge-of-leaving-ipl-contract-after-karachi-kings-offer-1567151 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref>}} Players who withdrew from the IPL cited shorter tournament and higher payments as reasons for opting for the PSL.{{efn-lg|Attributed to multiple references:<ref>{{Cite web |title=PSL-IPL tussle over players heats up |url=https://www.cricinfo.com/story/psl-ipl-tussle-over-players-heats-up-1566873 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref><ref>{{Cite web |date=2026-12-14 |title=IPL open to reviewing players' salaries to deter overseas talent exodus |url=https://www.cricinfo.com/story/ahead-of-ipl-2027-auction-arun-dhumal-says-ipl-is-open-to-reviewing-player-contracts-if-needed-1566963 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref><ref>{{Cite web |date=2026-12-14 |title=Explainer: How PSL has found a way to poach players from IPL |url=https://www.cricinfo.com/story/how-psl-has-found-a-way-to-poach-players-from-ipl-1566972 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref><ref>{{Cite web |date=2026-12-15 |title=IPL vs PSL: Who are the players to have switched leagues? |url=https://www.cricinfo.com/story/ipl-vs-psl-marsh-mitchell-bracewell-nissanka-mendis-raza-all-the-players-to-have-switched-leagues-1567091 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref>}} After the auction, BCCI secretary [[Devajit Saikia]], stated that actions would be taken against Jansen, Marsh and Livingstone for breaching contracts as they had already been retained by their franchises.<ref>{{Cite web |title='Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone |url=https://www.cricinfo.com/story/ipl-2027-auction-doors-closed-forever-bcci-secretary-on-marco-jansen-mitchell-marsh-liam-livingstone-1567273 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref>
+
+Pathirana became the most expensive player in the history of the IPL when he was bought by [[Mumbai Indians]] for {{INRConvert|28|c}}.<ref>{{Cite web |date=16 December 2026 |title=Matheesha Pathirana and Siddharth Joon smash IPL auction records |url=https://www.cricinfo.com/story/ipl-auction-2027-kkr-buy-ben-stokes-for-inr-14-crore-1567177 |access-date=16 December 2026 |publisher=[[Cricinfo]]}}</ref> [[Siddharth Joon]] became the most expensive uncapped player in the history of the IPL when he was bought by [[Lucknow Super Giants]] for {{INRConvert|19.75|c}} while [[Bailapudi Yeswanth]] became the second most expensive uncapped player in the history of the IPL when he was bought by [[Sunrisers Hyderabad]] for {{INRConvert|15.25|c}}.<ref>{{Cite web |date=16 December 2026 |title=Siddharth Joon breaks IPL auction record for most expensive uncapped player |url=https://www.cricinfo.com/story/siddharth-joon-breaks-ipl-auction-record-for-most-expensive-uncapped-player-1567274 |access-date=16 December 2026 |publisher=[[Cricinfo]]}}</ref> The 94 unsold players included [[Devon Conway]], [[Rahmanullah Gurbaz]], [[Mujeeb Ur Rahman]], [[Wiaan Mulder]], [[Will O'Rourke]] and [[Allah Ghazanfar]] among others.<ref>{{Cite web |date=2026-12-16 |title=IPL 2027 Auction: Full List Of Unsold Players |url=https://www.wisden.com/series/ipl-2027/cricket-news/ipl-2027-auction-full-list-unsold-players |access-date=2026-12-17 |website=Wisden |language=en}}</ref>
+
+== Pre-auction ==
 {| class="wikitable plainrowheaders"
-|+ Retired players
+|+ Retired players 
 ! scope="col" | Date
 ! scope="col" | Name
 ! scope="col" | [[2026 Indian Premier League|2026 team]]
@@ -35,16 +38,25 @@ The franchises were required to submit their retention lists before 17 November 
 |-
 | 30 July 2026
 ! scope="row" | {{sortname|Ajinkya|Rahane}}
-| [[Kolkata Knight Riders]] || 38 || <ref name="CricbuzzRahaneRetire">{{cite web |last=Cricbuzz Staff |title=Ajinkya Rahane announces retirement from all forms of the game |url=https://www.cricbuzz.com/cricket-news/139698/ajinkya-rahane-announces-retirement-from-all-forms-of-the-game-cricbuzzcom |website=[[Cricbuzz]] |date=July 29, 2026 |access-date=October 21, 2026 |language=en}}</ref>
+| [[Kolkata Knight Riders]] || 38 || <ref>{{cite web |title=Ajinkya Rahane announces retirement from all forms of the game |url=https://www.cricbuzz.com/cricket-news/139698/ajinkya-rahane-announces-retirement-from-all-forms-of-the-game-cricbuzzcom |work=[[Cricbuzz]] |date=29 July 2026 |access-date=21 October 2026 |language=en}}</ref>
 |-
 | 17 November 2026
 ! scope="row" | {{sortname|MS|Dhoni}}
-| [[Chennai Super Kings]] || 45 || <ref>{{cite web |access-date=17 November 2026 |title=Dhoni ends IPL playing career as CSK appoints him team mentor |url-access=limited |url=https://www.thehindu.com/sport/cricket/chennai-super-kings-ms-dhoni-team-mentor-retire-nov-17-2026/article71711142.ece/amp/ |work=[[The Hindu]]}}</ref>
+| [[Chennai Super Kings]] || 45 || <ref>{{cite web |access-date=17 November 2026 |title=Dhoni ends IPL playing career as CSK appoints him team mentor |url-access=limited |url=https://www.thehindu.com/sport/cricket/chennai-super-kings-ms-dhoni-team-mentor-retire-nov-17-2026/article71711142.ece/amp/ |work=[[The Hindu]] |date=17 November 2026 }}</ref>
 |-
 | 30 November 2026
 ! scope="row" | {{sortname|Marco|Jansen}}
-| [[Punjab Kings]] || 26 || <ref>{{cite web |date=30 November 2026 |title=Marco Jansen 'retires' from IPL to prioritise well-being |url=https://www.cricbuzz.com/cricket-news/141111/marco-jansen-retires-from-ipl-to-prioritise-well-being. |work=[[Cricbuzz]]}}</ref>
+| [[Punjab Kings]]{{efn|name=Punjab|[[Marco Jansen]] had already been retained by [[Punjab Kings]] for the 2027 season when he announced his retirement.<ref name="retain2"/><ref name="Jansen"/>}} || 26 || <ref>{{cite web |date=30 November 2026 |title=Marco Jansen 'retires' from IPL to prioritise well-being |url=https://www.cricbuzz.com/cricket-news/141111/marco-jansen-retires-from-ipl-to-prioritise-well-being. |work=[[Cricbuzz]]}}</ref><ref name="Jansen"/>
+|-
+| 13 December 2026
+! scope="row" | {{sortname|Mitchell|Marsh}}
+| [[Lucknow Super Giants]]{{efn|name=Lucknow|[[Mitchell Marsh]] had already been retained by [[Lucknow Super Giants]] for the 2027 season when he announced his retirement.<ref name="retain2"/><ref name="Marsh"/>}} || 35 || <ref name="Marsh"/>
+|-
+| 16 December 2026
+! scope="row" | {{sortname|Liam|Livingstone}}
+| [[Sunrisers Hyderabad]]{{efn|name=Chennai|[[Liam Livingstone]] had already been traded to and retained by [[Chennai Super Kings]] for the 2027 season when he announced his retirement.<ref name="CSK-SRH"/><ref name="retain2"/><ref name="Livingstone"/>}} || 33 || <ref name="Livingstone"/>
 |}
+{{notelist}}
 
 {| class="wikitable plainrowheaders"
 |+ Traded players
@@ -57,21 +69,21 @@ The franchises were required to submit their retention lists before 17 November 
 |-
 | rowspan="2" | 23 June 2026
 ! scope="row" | {{sortname|Rishabh|Pant}}
-| {{INRConvert|15|c|lk=on}} || [[Lucknow Super Giants]] || rowspan="1" | [[Delhi Capitals]] || rowspan="2" | <ref>{{cite press release|url=https://www.iplt20.com/news/article/rishabh-pant-and-kuldeep-yadav-complete-high-profile-trade-between-dc-and-lsg|title=Rishabh Pant and Kuldeep Yadav complete high-profile trade between DC and LSG|date=23 June 2026|website=iplt20.com}}</ref>
+| {{INRConvert|15|c|lk=on}} || [[Lucknow Super Giants]] || [[Delhi Capitals]] || rowspan="2" | <ref>{{Cite web |date=2026-06-23 |title=Big pay cut for Pant as LSG, DC complete high-profile trade with Kuldeep |url=https://www.cricinfo.com/story/ipl-2027-lsg-and-dc-complete-high-profile-rishabh-pant-kuldeep-yadav-trade-1542519 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref>
 |-
 ! scope="row" | {{sortname|Kuldeep|Yadav}}
-| {{INRConvert|13.50|c|lk=on}} || rowspan="2" | [[Delhi Capitals]] || rowspan="1" | [[Lucknow Super Giants]]
+| {{INRConvert|13.50|c|lk=on}} || rowspan="2" | [[Delhi Capitals]] || [[Lucknow Super Giants]]
 |-
 | rowspan="2" | 14 October 2026
 ! scope="row" | {{sortname|T.|Natarajan}}
-| {{INRConvert|5|c|lk=on}} || rowspan="1" | [[Sunrisers Hyderabad]] || rowspan="2" | <ref>{{cite press release|url=https://www.iplt20.com/news/article/t-natarajan-returns-to-sunrisers-hyderabad-zeeshan-ansari-moves-to-delhi-capitals|title=T. Natarajan returns to Sunrisers Hyderabad; Zeeshan Ansari moves to Delhi Capitals|date=14 October 2026|website=iplt20.com}}</ref>
+| {{INRConvert|5|c|lk=on}} || [[Sunrisers Hyderabad]] || rowspan="2" | <ref>{{Cite web |date=2026-10-14 |title=T. Natarajan traded to Sunrisers Hyderabad for spinner Zeeshan Ansari ahead of IPL 2027 |url=https://sportstar.thehindu.com/cricket/ipl/ipl-news/natarajan-ansari-trade-ipl-2027-capitals-sunrisers-news/article71583545.ece |access-date=2026-12-16 |work=[[Sportstar]] |language=en}}</ref>
 |-
 ! scope="row" | {{sortname|Zeeshan|Ansari}}
-| {{INRConvert|40|l|lk=on}} || rowspan="3" | [[Sunrisers Hyderabad]] || rowspan="1" | [[Delhi Capitals]] 
+| {{INRConvert|40|l|lk=on}} || rowspan="3" | [[Sunrisers Hyderabad]] || [[Delhi Capitals]] 
 |-
 | rowspan="4" | 5 November 2026
 ! scope="row" | {{sortname|Liam|Livingstone}}
-| {{INRConvert|6|c|lk=on}} || rowspan="2" | [[Chennai Super Kings]] || rowspan="4" | <ref>{{cite press release|url=https://www.iplt20.com/news/article/csk-and-srh-agree-to-four-player-trade|title=CSK and SRH agree to four-player trade|date=5 November 2026|website=iplt20.com}}</ref>
+| {{INRConvert|6|c|lk=on}} || rowspan="2" | [[Chennai Super Kings]] || rowspan="4" | <ref name="CSK-SRH">{{Cite web |date=2026-11-05 |title=CSK and SRH agree to four-player trade |url=https://www.iplt20.com/news/article/csk-and-srh-agree-to-four-player-trade |access-date=2026-12-16 |website=[[IPLT20.com]] |language=en}}</ref>
 |-
 ! scope="row" | [[Jack Edwards (cricketer, born 2000)|Jack Edwards]]
 | {{INRConvert|3|c|lk=on}}
@@ -84,43 +96,45 @@ The franchises were required to submit their retention lists before 17 November 
 |-
 | rowspan="2" | 11 November 2026
 ! scope="row" | {{sortname|Hardik|Pandya}}
-| {{INRConvert|18|c|lk=on}} || [[Mumbai Indians]] || rowspan="1" | [[Punjab Kings]] || rowspan="2" | <ref>{{cite press release|url=https://www.iplt20.com/news/article/hardik-pandya-and-arshdeep-singh-complete-major-trade-between-pbks-and-mi|title=Hardik Pandya and Arshdeep Singh complete major trade between PBKS and MI|date=11 November 2026|website=iplt20.com}}</ref>
+| {{INRConvert|18|c|lk=on}} || [[Mumbai Indians]] || [[Punjab Kings]] || rowspan="2" | <ref>{{Cite web |title=Hardik-Arshdeep trade gets formal go-ahead |url=https://www.cricbuzz.com/cricket-news/140857/hardik-arshdeep-trade-gets-formal-go-ahead |access-date=2026-12-16 |work=[[Cricbuzz]] |date=10 November 2026 |language=en}}</ref>
 |-
 ! scope="row" | {{sortname|Arshdeep|Singh}}
-| {{INRConvert|18|c|lk=on}} || rowspan="1" | [[Punjab Kings]] || rowspan="1" | [[Mumbai Indians]]
+| {{INRConvert|18|c|lk=on}} || [[Punjab Kings]] || [[Mumbai Indians]]
 |-
 | rowspan="4" | 17 November 2026
 ! scope="row" | {{sortname|Harshal|Patel}}
-| {{INRConvert|4|c|lk=on}} || [[Sunrisers Hyderabad]] || rowspan="1" | [[Gujarat Titans]] || <ref>{{cite press release|url=https://www.iplt20.com/news/article/harshal-patel-traded-to-gujarat-titans-from-sunrisers-hyderabad|title=Harshal Patel traded to Gujarat Titans from Sunrisers Hyderabad|date=17 November 2026|website=iplt20.com}}</ref>
+| {{INRConvert|4|c|lk=on}} || [[Sunrisers Hyderabad]] || rowspan="1" | [[Gujarat Titans]] || <ref>{{Cite web |title=Harshal Patel traded to Gujarat Titans in all-cash deal |url=https://www.cricbuzz.com/cricket-news/140938/harshal-patel-traded-to-gujarat-titans-in-all-cash-deal |access-date=2026-12-16 |work=[[Cricbuzz]] |date=17 November 2026 |language=en}}</ref>
 |-
 ! scope="row" | {{sortname|Mohammed|Shami}}
-| {{INRConvert|8|c|lk=on}} || rowspan="2" |[[Lucknow Super Giants]] || rowspan="2" | [[Rajasthan Royals]] || rowspan="3" | <ref>{{cite press release|url=https://www.iplt20.com/news/article/mohd-shami-and-m-siddharth-traded-to-rajasthan-royals-sam-curran-traded-to-lucknow-super-giants|title=Mohd Shami and M. Siddharth traded to Rajasthan Royals, Sam Curran traded to Lucknow Super Giants|date=17 November 2026|website=iplt20.com}}</ref>
+| {{INRConvert|8|c|lk=on}} || rowspan="2" | [[Lucknow Super Giants]] || rowspan="2" | [[Rajasthan Royals]] || rowspan="3" | <ref>{{Cite web |date=2026-11-16 |title=LSG trade Shami to RR for Sam Curran |url=https://www.cricinfo.com/story/ipl-2027-lsg-set-to-trade-shami-to-rr-for-sam-curran-1562524 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref>
 |-
-! scope="row" | 
-{{sortname|Manimaran|Siddharth}}
+! scope="row" | {{sortname|Manimaran|Siddharth}}
 | {{INRConvert|75|l|lk=on}}
 |-
 ! scope="row" | {{sortname|Sam|Curran}}
-| {{INRConvert|2.4|c|lk=on}} || rowspan="1" | [[Rajasthan Royals]] || rowspan="1" | [[Lucknow Super Giants]]
+| {{INRConvert|2.4|c|lk=on}} || [[Rajasthan Royals]] || [[Lucknow Super Giants]]
 |-
-| rowspan="2" | 6 December 2026
+| rowspan="2" | 9 December 2026
 ! scope="row" | {{sortname|Gurnoor|Brar}}
-| {{INRConvert|1.3|c|lk=on}} || [[Gujarat Titans]] || rowspan="1" | [[Punjab Kings]] || rowspan="2" | <ref>{{cite press release|url=https://www.cricinfo.com/story/ipl-2027-punjab-kings-trade-suryansh-shedge-to-gt-for-gurnoor-brar-1565743|title=PBKS set to trade Shedge to Gujarat Titans for Gurnoor Brar|date=6 December 2026|website=cricinfo.com}}</ref>
+| {{INRConvert|1.3|c|lk=on}} || [[Gujarat Titans]] || [[Punjab Kings]] || rowspan="2" | <ref>{{Cite web |date=2026-12-09 |title=Blessing from above to play for Gujarat Titans, says Suryansh Shedge after IPL trade |url=https://www.indiatoday.in/sports/cricket/story/suryansh-shedge-gujarat-titans-ipl-2027-trade-finisher-role-3057828-2026-12-09 |access-date=2026-12-16 |work=[[India Today]] |language=en}}</ref>
 |-
 ! scope="row" | {{sortname|Suryansh|Shedge}}
-| {{INRConvert|1|c|lk=on}} || rowspan="1" | [[Punjab Kings]] || rowspan="1" | [[Gujarat Titans]]
-|-
+| {{INRConvert|1|c|lk=on}} || [[Punjab Kings]] || [[Gujarat Titans]]
 |}
 
-==Player retention==
+== Player retention ==
 === Retention policy ===
-The ten franchises could retain any number of players from their previous year's roster, including those who were traded or signed as replacements. The franchises were instructed to submit their retention lists before 17 November 2026.<ref>{{Cite web |title=IPL 2027 Retention: All you need to know ahead of deadline on November 17 |url=https://www.olympics.com/en/news/indian-premier-league-ipl-2027-auction-date-goa |access-date=16 November 2026 |work=[[Olympics]]}}</ref> The retentions were announced on 17 September 2026.
+The ten franchises were allowed to retain any number of players from their squad, including traded players. The auction purse for each franchise was set at {{INRConvert|130|c|lk=on}}. Franchises were deducted a specific amount from the auction purse for every retained player.<ref name="dl">{{Cite web |date=2026-11-02 |title=IPL 2027 retention deadline moved to November 17 |url=https://www.cricinfo.com/story/ipl-2027-retention-deadline-moved-november-17-1561149 |access-date=2026-11-18 |website=[[ESPN.com]] |language=en}}</ref><ref>{{Cricinfo 2|auction|id=ipl-2027-auction-1565567|access-date=16 December 2026|dynamic=y|event=2027 Indian Premier League auction}}</ref><ref name="retain3"/>
+
+=== Retained players ===
+The franchises were required to submit their retention lists before 17 November 2026,<ref name="dl"/> and a total of 184 players were retained ahead of the auction.<ref>{{Cite web |date=2026-11-18 |title=TATA IPL 2027 Player Retentions announced |url=https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced |access-date=2026-12-16 |website=[[IPLT20.com]] |language=en}}</ref>
+
+* Sources: [[Board of Control for Cricket in India|BCCI]],<ref name="retain1">[[#Retention List|IPL Retained Players 2027]]</ref> [[Cricinfo]],<ref name="retain2">{{Cite web |date=2026-11-17 |title=Starc, Head, Bethell released by DC, SRH, RCB ahead of IPL 2027 player auction |url=https://www.cricinfo.com/story/starc-head-bethell-released-by-dc-srh-rcb-ahead-of-the-2027-player-auction-1562958 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref> [[Olympics.com]]<ref name="retain3">{{Cite web |date=17 November 2026 |title=IPL 2027 retention: All players retained and released |url=https://www.olympics.com/en/news/indian-premier-league-ipl-2027-retention-released-players-list-cricket |access-date=18 November 2026 |website=[[Olympics.com]]}}</ref>
 
 {{col-begin}}
 {{col-break|width=50%}}
 {| class="wikitable plainrowheaders"
 |+ style="background:#{{IPL Team colors 1|csk}}" | [[Chennai Super Kings|<span style="color:{{IPL Team colors 2|csk}}">Chennai Super Kings</span>]]
-|-
 ! scope="col" | No.
 ! scope="col" | Player
 ! scope="col" | Nationality
@@ -147,65 +161,60 @@ The ten franchises could retain any number of players from their previous year's
 | {{cr|AFG}} || {{INRConvert|10|c|lk=on}}
 |-
 | 6
-! scope="row" | {{sortname|Liam|Livingstone}}
-| {{cr|ENG}} || {{INRConvert|6|c|lk=on}}
-|-
-| 7
 ! scope="row" | {{sortname|Rahul|Chahar}}
 | {{cr|IND}} || {{INRConvert|5.2|c|lk=on}}
 |-
-| 8
+| 7
 ! scope="row" | {{sortname|Anshul|Kamboj}}
 | {{cr|IND}} || {{INRConvert|3.4|c|lk=on}}
 |-
-| 9
+| 8
 ! scope="row" | [[Jack Edwards (cricketer, born 2000)|Jack Edwards]]
 | {{cr|AUS}} || {{INRConvert|3|c|lk=on}}
 |-
-| 10
+| 8
 ! scope="row" | {{sortname|Dewald|Brevis}}
 | {{cr|SA}} || {{INRConvert|2.2|c|lk=on}}
 |-
-| 11
+| 10
 ! scope="row" | {{sortname|Gurjapneet|Singh}}
 | {{cr|IND}} || {{INRConvert|2.2|c|lk=on}}
 |-
-| 12
+| 11
 ! scope="row" | {{sortname|Akeal|Hosein}}
 | {{cr|WIN}} || {{INRConvert|2|c|lk=on}}
 |-
-| 13
+| 12
 ! scope="row" | {{sortname|Jamie|Overton}}
 | {{cr|ENG}} || {{INRConvert|1.5|c|lk=on}}
 |-
-| 14
+| 13
 ! scope="row" | {{sortname|Sarfaraz|Khan}}
 | {{cr|IND}} || {{INRConvert|75|l|lk=on}}
 |-
-| 15
+| 14
 ! scope="row" | {{sortname|Mukesh|Choudhary}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
 |-
-| 16
+| 15
 ! scope="row" | {{sortname|Ramakrishna|Ghosh}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
 |-
-| 17
+| 16
 ! scope="row" | {{sortname|Shreyas|Gopal}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
 |-
-| 18
+| 17
 ! scope="row" | {{sortname|Ayush|Mhatre}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
 |-
-| 19
+| 18
 ! scope="row" | {{sortname|Urvil|Patel}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
 |}
 {{col-break|width=50%}}
 {| class="wikitable plainrowheaders"
 |+ style="background:#{{IPL Team colors 1|dc}}" | [[Delhi Capitals|<span style="color:{{IPL Team colors 2|dc}}">Delhi Capitals</span>]]
-|-
 ! scope="col" | No.
 ! scope="col" | Player
 ! scope="col" | Nationality
@@ -240,7 +249,7 @@ The ten franchises could retain any number of players from their previous year's
 | {{cr|IND}} || {{INRConvert|3.8|c|lk=on}}
 |-
 | 8
-! scope="row" | {{sortname|David|Miller}}
+! scope="row" | {{sortname|David|Miller|dab=South African cricketer}}
 | {{cr|SA}} || {{INRConvert|2|c|lk=on}}
 |-
 | 9
@@ -274,7 +283,6 @@ The ten franchises could retain any number of players from their previous year's
 | 16
 ! scope="row" | {{sortname|Vipraj|Nigam}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
-|-
 |}
 {{col-end}}
 {{clear}}
@@ -282,7 +290,6 @@ The ten franchises could retain any number of players from their previous year's
 {{col-break|width=50%}}
 {| class="wikitable plainrowheaders"
 |+ style="background:#{{IPL Team colors 1|gt}}" | [[Gujarat Titans|<span style="color:{{IPL Team colors 2|gt}}">Gujarat Titans</span>]]
-|-
 ! scope="col" | No.
 ! scope="col" | Player
 ! scope="col" | Nationality
@@ -353,7 +360,7 @@ The ten franchises could retain any number of players from their previous year's
 | {{cr|IND}} || {{INRConvert|1|c|lk=on}}
 |-
 | 17
-! scope="row" | {{sortname|Ashok|Sharma}}
+! scope="row" | {{sortname|Ashok|Sharma|dab=cricketer}}
 | {{cr|IND}} || {{INRConvert|90|l|lk=on}}
 |-
 | 18
@@ -375,12 +382,10 @@ The ten franchises could retain any number of players from their previous year's
 | 22
 ! scope="row" | {{sortname|Nishant|Sindhu}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
-|-
 |}
 {{col-break|width=50%}}
 {| class="wikitable plainrowheaders"
 |+ style="background:#{{IPL Team colors 1|kkr}}" | [[Kolkata Knight Riders|<span style="color:{{IPL Team colors 2|kkr}}">Kolkata Knight Riders</span>]]
-|-
 ! scope="col" | No.
 ! scope="col" | Player
 ! scope="col" | Nationality
@@ -451,9 +456,8 @@ The ten franchises could retain any number of players from their previous year's
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
 |-
 | 17
-! scope="row" | {{sortname|Saurabh|Dubey}}
+! scope="row" | {{sortname|Saurabh|Dubey|dab=Maharashtra cricketer}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
-|-
 |}
 {{col-end}}
 {{clear}}
@@ -461,7 +465,6 @@ The ten franchises could retain any number of players from their previous year's
 {{col-break|width=50%}}
 {| class="wikitable plainrowheaders"
 |+ style="background:#{{IPL Team colors 1|lsg}}" | [[Lucknow Super Giants|<span style="color:{{IPL Team colors 2|lsg}}">Lucknow Super Giants</span>]]
-|-
 ! scope="col" | No.
 ! scope="col" | Player
 ! scope="col" | Nationality
@@ -496,53 +499,48 @@ The ten franchises could retain any number of players from their previous year's
 | {{cr|IND}} || {{INRConvert|4|c|lk=on}}
 |-
 | 8
-! scope="row" | {{sortname|Mitchell|Marsh}}
-| {{cr|AUS}} || {{INRConvert|3.4|c|lk=on}}
-|-
-| 9
 ! scope="row" | {{sortname|Mukul|Choudhary}}
 | {{cr|IND}} || {{INRConvert|2.6|c|lk=on}}
 |-
-| 10
+| 9
 ! scope="row" | {{sortname|Shahbaz|Ahmed|dab=cricketer}}
 | {{cr|IND}} || {{INRConvert|2.4|c|lk=on}}
 |-
-| 11
+| 10
 ! scope="row" | {{sortname|Sam|Curran}}
 | {{cr|ENG}} || {{INRConvert|2.4|c|lk=on}}
 |-
-| 12
+| 11
 ! scope="row" | {{sortname|Akshat|Raghuwanshi}}
 | {{cr|IND}} || {{INRConvert|2.2|c|lk=on}}
 |-
-| 13
+| 12
 ! scope="row" | {{sortname|Aiden|Markram}}
 | {{cr|SA}} || {{INRConvert|2|c|lk=on}}
 |-
-| 14
+| 13
 ! scope="row" | {{sortname|Akash|Singh|dab=cricketer, born 2002}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
 |-
-| 15
+| 14
 ! scope="row" | {{sortname|Arjun|Tendulkar}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
 |-
-| 16
+| 15
 ! scope="row" | {{sortname|Arshin|Kulkarni}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
 |-
-| 17
+| 16
 ! scope="row" | {{sortname|Digvesh|Rathi}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
 |-
-| 18
+| 17
 ! scope="row" | {{sortname|Prince|Yadav}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
 |}
 {{col-break|width=50%}}
 {| class="wikitable plainrowheaders"
 |+ style="background:#{{IPL Team colors 1|mi}}" | [[Mumbai Indians|<span style="color:{{IPL Team colors 2|mi}}">Mumbai Indians</span>]]
-|-
 ! scope="col" | No.
 ! scope="col" | Player
 ! scope="col" | Nationality
@@ -611,7 +609,6 @@ The ten franchises could retain any number of players from their previous year's
 | 16
 ! scope="row" | {{sortname|Raghu|Sharma|dab=cricketer}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
-|-
 |}
 {{col-end}}
 {{clear}}
@@ -619,7 +616,6 @@ The ten franchises could retain any number of players from their previous year's
 {{col-break|width=50%}}
 {| class="wikitable plainrowheaders"
 |+ style="background:#{{IPL Team colors 1|pbks}}" | [[Punjab Kings|<span style="color:{{IPL Team colors 2|pbks}}">Punjab Kings</span>]]
-|-
 ! scope="col" | No.
 ! scope="col" | Player
 ! scope="col" | Nationality
@@ -696,12 +692,10 @@ The ten franchises could retain any number of players from their previous year's
 | 18
 ! scope="row" | {{sortname|Musheer|Khan}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
-|-
 |}
 {{col-break|width=50%}}
 {| class="wikitable plainrowheaders"
 |+ style="background:#{{IPL Team colors 1|rr}}" | [[Rajasthan Royals|<span style="color:{{IPL Team colors 2|rr}}">Rajasthan Royals</span>]]
-|-
 ! scope="col" | No.
 ! scope="col" | Player
 ! scope="col" | Nationality
@@ -782,7 +776,6 @@ The ten franchises could retain any number of players from their previous year's
 | 19
 ! scope="row" | {{sortname|Yash Raj|Punja}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
-|-
 |}
 {{col-end}}
 {{clear}}
@@ -790,7 +783,6 @@ The ten franchises could retain any number of players from their previous year's
 {{col-break|width=50%}}
 {| class="wikitable plainrowheaders"
 |+ style="background:#{{IPL Team colors 1|rcb}}" | [[Royal Challengers Bengaluru|<span style="color:{{IPL Team colors 2|rcb}}">Royal Challengers Bengaluru</span>]]
-|-
 ! scope="col" | No.
 ! scope="col" | Player
 ! scope="col" | Nationality
@@ -875,12 +867,10 @@ The ten franchises could retain any number of players from their previous year's
 | 20
 ! scope="row" | {{sortname|Vicky|Ostwal}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
-|-
 |}
 {{col-break|width=50%}}
 {| class="wikitable plainrowheaders"
 |+ style="background:#{{IPL Team colors 1|srh}}" | [[Sunrisers Hyderabad|<span style="color:{{IPL Team colors 2|srh}}">Sunrisers Hyderabad</span>]]
-|-
 ! scope="col" | No.
 ! scope="col" | Player
 ! scope="col" | Nationality
@@ -957,20 +947,505 @@ The ten franchises could retain any number of players from their previous year's
 | 18
 ! scope="row" | {{sortname|Shivang|Kumar}}
 | {{cr|IND}} || {{INRConvert|30|l|lk=on}}
-|-
 |}
 {{col-end}}
 {{clear}}
 
-==Auction==
+== Auction ==
+Any player willing to play in the IPL was required to register for the auction. Players who did not register for the 2025 mega auction are ineligible to participate in the mini-auctions held in the subsequent years.<ref>{{cite web |date=29 April 2024 |title=IPL 2025: The logic behind Rs 18 crore cap on foreign players and why they have to register for this year's auction |url=https://indianexpress.com/article/sports/cricket/ipl-auction-2025-retention-foreign-player-register-9594869/ |access-date=1 October 2024 |work=[[The Indian Express]] |archive-date=30 September 2024 |archive-url=https://web.archive.org/web/20240930211005/https://indianexpress.com/article/sports/cricket/ipl-auction-2025-retention-foreign-player-register-9594869/ |url-status=live}}</ref> The auction was held on 16 December 2026 in [[Goa]], India.<ref>{{Cite web |date=3 November 2026 |title=IPL 2027 auction set for December 16 in Goa; retention deadline November 17 |url=https://www.olympics.com/en/news/indian-premier-league-ipl-2027-auction-date-goa |access-date=18 November 2026 |website=[[Olympics.com]]}}</ref> [[Mallika Sagar]] was appointed as the [[auctioneer]] for the fourth consecutive year, after she hosted the [[List of 2024 Indian Premier League personnel changes|2024]], [[List of 2025 Indian Premier League personnel changes|2025]] and [[List of 2026 Indian Premier League personnel changes|2026]] auctions.<ref>{{Cite web |date=2026-12-16 |title=IPL 2027 auction: Who is the auctioneer? |url=https://sportstar.thehindu.com/cricket/ipl/ipl-news/ipl-2027-auction-who-is-the-auctioneer/article71819524.ece |access-date=2026-12-16 |work=[[Sportstar]] |language=en}}</ref> A total of 1,220 players registered for the auction, of which 282 players were initially shortlisted for the auction.<ref>{{Cite web |date=2026-11-25 |title=1,220 players feature on Auction Register for TATA IPL 2027 Player Auction |url=https://www.iplt20.com/news/article/1-220-players-feature-on-auction-register-for-tata-ipl-2027-player-auction |access-date=2026-12-16 |website=[[IPLT20.com]] |language=en}}</ref><ref>{{Cite web |date=2026-12-03 |title=IPL 2027 auction - 282 players set to go under the hammer for 66 available slots |url=https://www.cricinfo.com/story/ipl-2027-mini-auction-282-players-set-to-go-under-the-hammer-for-66-available-slots-1565595 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref> On the day of the auction, the BCCI released a revised auction list featuring 296 players.<ref>{{Cite web |title=IPL 2027 Auction: 18 new names added to register; 4 players removed |url=https://www.cricbuzz.com/cricket-news/141299/ipl-2027-auction-18-new-names-added-to-register-4-players-removed |access-date=2026-12-16 |work=[[Cricbuzz]] |language=en}}</ref><ref>{{Cite web |date=2026-12-16 |title=IPL 2027 auction: Full list of players after late additions and withdrawals |url=https://sportstar.thehindu.com/cricket/ipl/ipl-news/ipl-2027-auction-updated-full-list-of-players-base-prices-article/article71820943.ece |access-date=2026-12-16 |work=[[Sportstar]] |language=en}}</ref> 162 players went up for auction and 68 of them were sold.<ref>{{cite web|access-date=16 December 2026 |date=16 December 2026 |title=Full list of sold and unsold players at IPL 2027 auction: From Matheesha Pathirana's record deal to Siddarth Joon's big payday |url=https://www.hindustantimes.com/cricket/full-list-of-sold-and-unsold-players-at-ipl-2027-auction-updated-live-101797394614572-amp.html |work=[[Hindustan Times]]}}</ref>
 
-==Support staff changes==
+=== Summary ===
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col1left"
+|+ Summary by teams
+! scope="col" rowspan="2" | Team
+! scope="colgroup" colspan="3" | Retained<ref name="retain1"/><ref name="retain2"/><ref name="retain3"/>
+! scope="colgroup" colspan="3" | Bought<ref name="sold1"/><ref name="sold2"/><ref name="sold3"/>
+! scope="colgroup" colspan="3" | Overall
+|-
+! scope="col" | Domestic
+! scope="col" | Overseas
+! scope="col" | Total
+! scope="col" | Domestic
+! scope="col" | Overseas
+! scope="col" | Total
+! scope="col" | Domestic
+! scope="col" | Overseas
+! scope="col" | Total
+|-
+! scope="row" | [[Chennai Super Kings]]
+| 13 || 5{{efn|name=retire}} || 18 || 6 || 1 || 7 || 19 || 6 || 25
+|-
+! scope="row" | [[Delhi Capitals]]
+| 12 || 4 || 16 || 6 || 3 || 9 || 18 || 7 || 25
+|-
+! scope="row" | [[Gujarat Titans]]
+| 16 || 6 || 22 || 2 || 1 || 3 || 18 || 7 || 25
+|-
+! scope="row" | [[Kolkata Knight Riders]]
+| 12 || 5 || 17 || 5 || 3 || 8 || 17 || 8 || 25
+|-
+! scope="row" | [[Lucknow Super Giants]]
+| 13 || 4{{efn|name=retire}} || 17 || 6 || 2 || 8 || 19 || 6 || 25
+|-
+! scope="row" | [[Mumbai Indians]]
+| 10 || 6 || 16 || 7 || 1 || 8 || 17 || 7 || 24
+|-
+! scope="row" | [[Punjab Kings]]
+| 13 || 5{{efn|name=retire}} || 18 || 4 || 3 || 7 || 17 || 8 || 25
+|-
+! scope="row" | [[Rajasthan Royals]]
+| 14 || 5 || 19 || 3 || 3 || 6 || 17 || 8 || 25
+|-
+! scope="row" | [[Royal Challengers Bengaluru]]
+| 13 || 7 || 20 || 4 || 1 || 5 || 17 || 8 || 25
+|-
+! scope="row" | [[Sunrisers Hyderabad]]
+| 13 || 5 || 18 || 4 || 3 || 7 || 17 || 8 || 25
+|- class="sortbottom"
+! scope="row" | Total
+| 129 || 52{{efn|name=retire|[[Marco Jansen]], [[Mitchell Marsh]] and [[Liam Livingstone]] were also originally retained by [[Punjab Kings]], [[Lucknow Super Giants]] and [[Chennai Super Kings]] but they retired from the IPL before the auction.<ref name="Jansen"/><ref name="Marsh"/><ref name="Livingstone"/>}} || 181 || 47 || 21 || 68 || 176 || 73 || 249
+|}
+{{notelist}}
+
+=== Sold players ===
+Twelve sets of players were divided based on their specialisation: [[Batting (cricket)|batters]], [[all-rounder]]s, [[wicket keeper batter]]s, [[Fast bowling|fast bowlers]] and [[Spin bowling|spin bowlers]]; and status: [[capped]] and uncapped. The capped players went up for bidding first followed by the uncapped players. After player no. 87, the auction entered its accelerated phase, covering all the remaining players. During the accelerated round, players were presented based on the franchises' preference.<ref>{{Cite web |date=2026-12-14 |title=IPL 2027 auction: the what, when, where and how |url=https://www.cricinfo.com/story/ipl-2027-auction-faqs-the-what-when-where-and-how-1566989 |access-date=2026-12-16 |publisher=[[Cricinfo]] |language=en}}</ref>
+
+* Sources: [[Cricinfo]],<ref name="sold1">{{ESPNcricinfo 2|auction-sub|id=ipl-2027-auction-1565567|sub=sold players|event=2027 Indian Premier League auction|access-date=16 December 2026|dynamic=y}}</ref> [[Olympics.com]],<ref name="sold2">{{Cite web |last=Andre |first=Pitts |date=16 December 2026 |title=IPL 2027 player list - full squads of each team |url=https://www.olympics.com/en/news/ipl-2027-teams-squads-list-player-prices |access-date=17 December 2026 |website=[[Olympics.com]]}}</ref> [[Hindustan Times]]<ref name="sold3">{{Cite web |date=2026-12-16 |title=Full list of sold and unsold players at IPL 2027 auction: From Matheesha Pathirana's record deal to Siddarth Joon's big payday |url=https://www.hindustantimes.com/cricket/full-list-of-sold-and-unsold-players-at-ipl-2027-auction-updated-live-101797394614572.html |access-date=2026-12-17 |work=[[Hindustan Times]] |language=en}}</ref>
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Set 1: capped batters (BA1)
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | No. of IPL matches
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 6
+! scope="row" | {{sortname|Shimron|Hetmyer}}
+| {{cr|WIN}} || 94 || 200 || [[Sunrisers Hyderabad]] || 200 || [[Rajasthan Royals]]
+|}
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Set 2: capped all-rounders (AL1)
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | No. of IPL matches
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 8
+! scope="row" | {{sortname|Ben|Stokes}}
+| {{cr|ENG}} || 45 || 200 || [[Kolkata Knight Riders]] || 1400 || {{N/A}}
+|-
+| 12
+! scope="row" | {{sortname|Nathan|Smith|dab=New Zealand cricketer}}
+| {{cr|NZ}} || {{N/A}} || 100 || [[Chennai Super Kings]] || 200 || {{N/A}}
+|-
+| 13
+! scope="row" | {{sortname|Rachin|Ravindra}}
+| {{cr|NZ}} || 18 || 200 || [[Sunrisers Hyderabad]] || 200 || [[Kolkata Knight Riders]]
+|}
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Set 3: capped wicket-keepers (WK1)
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | No. of IPL matches
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 18
+! scope="row" | {{sortname|Rahul|Tripathi}}
+| {{cr|IND}} || 102 || 75 || [[Kolkata Knight Riders]] || 75 || [[Kolkata Knight Riders]]
+|-
+| 19
+! scope="row" | {{sortname|Shai|Hope}}
+| {{cr|WIN}} || 9 || 200 || [[Sunrisers Hyderabad]] || 380 || {{N/A}}
+|}
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Set 4: capped fast bowlers (FA1)
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | No. of IPL matches
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 20
+! scope="row" | {{sortname|Akash|Deep}}
+| {{cr|IND}} || 14 || 100 || [[Punjab Kings]] || 320 || [[Kolkata Knight Riders]]
+|-
+| 21
+! scope="row" | {{sortname|Anrich|Nortje}}
+| {{cr|SA}} || 49 || 200 || [[Gujarat Titans]] || 320 || [[Lucknow Super Giants]]
+|-
+| 22
+! scope="row" | {{sortname|Avesh|Khan}}
+| {{cr|IND}} || 83 || 200 || [[Chennai Super Kings]] || 320 || [[Lucknow Super Giants]]
+|-
+| 23
+! scope="row" | {{sortname|Deepak|Chahar}}
+| {{cr|IND}} || 103 || 200 || [[Lucknow Super Giants]] || 400 || [[Mumbai Indians]]
+|-
+| 24
+! scope="row" | {{sortname|Jaydev|Unadkat}}
+| {{cr|IND}} || 116 || 100 || [[Delhi Capitals]] || 100 || [[Sunrisers Hyderabad]]
+|-
+| 25
+! scope="row" | {{sortname|Matheesha|Pathirana}}
+| {{cr|SL}} || 33 || 200 || [[Mumbai Indians]] || 2800 || [[Kolkata Knight Riders]]
+|-
+| 26
+! scope="row" | {{sortname|Trent|Boult}}
+| {{cr|NZ}} || 125 || 200 || [[Punjab Kings]] || 520 || [[Mumbai Indians]]
+|-
+| 27
+! scope="row" | {{sortname|Tushar|Deshpande}}
+| {{cr|IND}} || 53 || 100 || [[Chennai Super Kings]] || 320 || [[Rajasthan Royals]]
+|}
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Set 6: uncapped batters (UBA1)
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | No. of IPL matches
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 34
+! scope="row" | {{sortname|Nitish|Rana}}
+| {{cr|IND}} || 129 || 50 || [[Chennai Super Kings]] || 50 || [[Delhi Capitals]]
+|-
+| 35
+! scope="row" | {{sortname|Pukhraj|Mann}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Rajasthan Royals]] || 30 || {{N/A}}
+|-
+| 36
+! scope="row" | {{sortname|Sahil|Parakh}}
+| {{cr|IND}} || 4 || 30 || [[Delhi Capitals]] || 30 || [[Delhi Capitals]]
+|-
+| 37
+! scope="row" | {{sortname|Shahrukh|Khan}}
+| {{cr|IND}} || 65 || 30 || [[Royal Challengers Bengaluru]] || 160 || [[Gujarat Titans]]
+|-
+| 38
+! scope="row" | {{sortname|Uday|Saharan}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Lucknow Super Giants]] || 640 || {{N/A}}
+|}
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Set 7: uncapped all-rounders (UAL1)
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | No. of IPL matches
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 41
+! scope="row" | {{sortname|Krish|Bhagat}}
+| {{cr|IND}} || 3 || 30 || [[Mumbai Indians]] || 30 || [[Mumbai Indians]]
+|-
+| 43
+! scope="row" | {{sortname|Manvanth|Kumar}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Royal Challengers Bengaluru]] || 30 || {{N/A}}
+|-
+| 44
+! scope="row" | {{sortname|Nehal|Wadhera}}
+| {{cr|IND}} || 44 || 30 || [[Kolkata Knight Riders]] || 600 || [[Punjab Kings]]
+|-
+| 45
+! scope="row" | {{sortname|Prashant|Veer}}
+| {{cr|IND}} || 6 || 30 || [[Chennai Super Kings]] || 30 || [[Chennai Super Kings]]
+|-
+| 46
+! scope="row" | {{sortname|Sukhdeep Singh|Bajwa}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Delhi Capitals]] || 100 || {{N/A}}
+|-
+| 47
+! scope="row" | {{sortname|Vikalp|Tiwari}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Rajasthan Royals]] || 260 || {{N/A}}
+|}
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Set 8: uncapped wicket-keepers (UWK1)
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | No. of IPL matches
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 48
+! scope="row" | {{sortname|Abhishek|Porel}}
+| {{cr|IND}} || 35 || 40 || [[Sunrisers Hyderabad]] || 300 || [[Delhi Capitals]]
+|-
+| 51
+! scope="row" | {{sortname|Ravi|Singh}}
+| {{cr|IND}} || 1 || 30 || [[Sunrisers Hyderabad]] || 320 || [[Rajasthan Royals]]
+|-
+| 52
+! scope="row" | {{sortname|SDNV|Prasad}}
+| {{cr|IND}} || 1 || 30 || [[Sunrisers Hyderabad|Mumbai Indians]] || 30 || [[Rajasthan Royals]]
+|-
+| 53
+! scope="row" | {{sortname|Siddharth|Joon}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Mumbai Indians]] || 30 || {{N/A}}
+|-
+| 54
+! scope="row" | {{sortname|Tejasvi|Dahiya}}
+| {{cr|IND}} || 2 || 30 || [[Punjab Kings]] || 80 || [[Kolkata Knight Riders]]
+|}
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Set 9: uncapped fast bowlers (UFA1)
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | No. of IPL matches
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 56
+! scope="row" | {{sortname|Abhilash|Shetty}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Sunrisers Hyderabad]] || 30 || {{N/A}}
+|-
+| 60
+! scope="row" | {{sortname|Onkar|Tarmale}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Kolkata Knight Riders]] || 30 || {{N/A}}
+|-
+| 61
+! scope="row" | {{sortname|Pratyush|Kumar}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Royal Challengers Bengaluru]] || 30 || {{N/A}}
+|-
+| 62
+! scope="row" | {{sortname|Raj|Limbani}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Lucknow Super Giants]] || 30 || {{N/A}}
+|}
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Set 10: uncapped spin bowlers (USP1)
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | No. of IPL matches
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 64
+! scope="row" | {{sortname|Badal|Rawat}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Royal Challengers Bengaluru]] || 30 || {{N/A}}
+|-
+| 65
+! scope="row" | {{sortname|Bailapudi|Yeswanth}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Sunrisers Hyderabad]] || 1525 || {{N/A}}
+|-
+| 67
+! scope="row" | {{sortname|Kartik|Chadha}}
+| {{cr|IND}} || {{N/A}} || 30 || [[Punjab Kings]] || 65 || {{N/A}}
+|}
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Set 11: capped all-rounders (AL2)
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | No. of IPL matches
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 72
+! scope="row" | {{sortname|Dan|Lawrence}}
+| {{cr|ENG}} || {{N/A}} || 200 || [[Kolkata Knight Riders]] || 900 || {{N/A}}
+|-
+| 73
+! scope="row" | {{sortname|James|Coles}}
+| {{cr|ENG}} || {{N/A}} || 75 || [[Rajasthan Royals]] || 720 || {{N/A}}
+|-
+| 76
+! scope="row" | {{sortname|Nikhil|Chaudhary}}
+| {{cr|AUS}} || {{N/A}} || 100 || [[Punjab Kings]] || 100 || {{N/A}}
+|-
+| 77
+! scope="row" | {{sortname|Tom|Curran}}
+| {{cr|ENG}} || 13 || 200 || [[Royal Challengers Bengaluru]] || 200 || {{N/A}}
+|}
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Set 12: capped fast bowlers (FA2)
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | No. of IPL matches
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 81
+! scope="row" | {{sortname|Mahli|Beardman}}
+| {{cr|AUS}} || {{N/A}} || 200 || [[Delhi Capitals]] || 440 || {{N/A}}
+|-
+| 83
+! scope="row" | {{sortname|Shamar|Joseph}}
+| {{cr|WIN}} || 1 || 75 || [[Kolkata Knight Riders]] || 75 || {{N/A}}
+|-
+| 85
+! scope="row" | {{sortname|Sonny|Baker}}
+| {{cr|ENG}} || {{N/A}} || 200 || [[Delhi Capitals]] || 2400 || {{N/A}}
+|-
+| 86
+! scope="row" | {{sortname|Spencer|Johnson}}
+| {{cr|AUS}} || 12 || 200 || [[Lucknow Super Giants]] || 200 || [[Chennai Super Kings]]
+|}
+
+{{table alignment}}
+{| class="wikitable sortable plainrowheaders defaultcenter col2left col3left" style="font-size:85%;"
+|+ Accelerated round
+! scope="col" | No.
+! scope="col" | Name
+! scope="col" | Country
+! scope="col" | Role
+! scope="col" | No. of IPL matches
+! scope="col" | Category
+! scope="col" | Base price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2027 IPL team
+! scope="col" | Auctioned price<br>({{INR|link=yes}}{{nbsp}}[[lakh]]s)
+! scope="col" | 2026 IPL team
+|-
+| 90
+! scope="row" | {{sortname|Ashwin|Hebbar}}
+| {{cr|IND}} || Batter || {{N/A}} || Uncapped || 30 || [[Delhi Capitals]] || 30 || {{N/A}}
+|-
+| 93
+! scope="row" | {{sortname|Kodimela|Himateja}}
+| {{cr|IND}} || Batter || {{N/A}} || Uncapped || 30 || [[Rajasthan Royals]] || 30 || {{N/A}}
+|-
+| 96
+! scope="row" | {{sortname|Emanjot Singh|Chahal}}
+| {{cr|IND}} || All-rounder || {{N/A}} || Uncapped || 30 || [[Lucknow Super Giants]] || 30 || [[Rajasthan Royals]]
+|-
+| 99
+! scope="row" | {{sortname|Md Kounain|Quraishi}}
+| {{cr|IND}} || All-rounder || {{N/A}} || Uncapped || 30 || [[Gujarat Titans]] || 30 || {{N/A}}
+|-
+| 101
+! scope="row" | {{sortname|Samant|Jakhar}}
+| {{cr|IND}} || All-rounder || {{N/A}} || Uncapped || 30 || [[Chennai Super Kings]]|| 520 || {{N/A}}
+|-
+| 103
+! scope="row" | {{sortname|Yudhvir|Singh|dab=cricketer}}
+| {{cr|IND}} || All-rounder || 9 || Uncapped || 30 || [[Kolkata Knight Riders]] || 30 || [[Rajasthan Royals]]
+|-
+| 119
+! scope="row" | {{sortname|Vivek|Shelar}}
+| {{cr|IND}} || Bowler || {{N/A}} || Uncapped || 30 || [[Delhi Capitals]] || 30 || {{N/A}}
+|-
+| 121
+! scope="row" | {{sortname|Jhathavedh|Subramanyan}}
+| {{cr|IND}} || Bowler || {{N/A}} || Uncapped || 30 || [[Mumbai Indians]] || 30 || {{N/A}}
+|-
+| 148
+! scope="row" | {{sortname|Paul|Walter}}
+| {{cr|ENG}} || Batter || {{N/A}} || Uncapped || 50 || [[Delhi Capitals]] || 520 || {{N/A}}
+|-
+| 149
+! scope="row" | {{sortname|Rahul|Kumar|dab=cricketer}}
+| {{cr|IND}} || Batter || {{N/A}} || Uncapped || 30 || [[Mumbai Indians]] || 30 || {{N/A}}
+|-
+| 153
+! scope="row" | {{sortname|Kartik|Yadav}}
+| {{cr|IND}} || All-rounder || {{N/A}} || Uncapped || 30 || [[Mumbai Indians]] || 30 || {{N/A}}
+|-
+| 169
+! scope="row" | {{sortname|Navpreet|Singh|dab=cricketer}}
+| {{cr|IND}} || All-rounder || {{N/A}} || Uncapped || 30 || [[Mumbai Indians]] || 30 || {{N/A}}
+|-
+| 188
+! scope="row" | {{sortname|Dushmantha|Chameera}}
+| {{cr|SL}} || Bowler || 20 || Capped || 100 || [[Lucknow Super Giants]] || 100 || [[Delhi Capitals]]
+|-
+| 202
+! scope="row" | {{sortname|Aryaman Singh|Dhaliwal}}
+| {{cr|IND}} || All-rounder || {{N/A}} || Uncapped || 30 || [[Delhi Capitals]] || 30 || {{N/A}}
+|-
+| 202
+! scope="row" | {{sortname|JJ|Basson}}
+| {{cr|SA}} || All-rounder || {{N/A}} || Uncapped || 30 || [[Rajasthan Royals]] || 30 || {{N/A}}
+|-
+| 220
+! scope="row" | {{sortname|Richard|Gleeson}}
+| {{cr|ENG}} || Batter  || 3 || Capped || 150 || [[Punjab Kings]] || 150 || [[Royal Challengers Bengaluru]]
+|-
+| 227
+! scope="row" | {{sortname|Daksh|Kamra}}
+| {{cr|IND}} || All-rounder || {{N/A}} || Uncapped || 30 || [[Chennai Super Kings]] || 30 || {{N/A}}
+|-
+| 232
+! scope="row" | {{sortname|Sairaj|Patil}}
+| {{cr|IND}} || All-rounder || {{N/A}} || Uncapped || 30 || [[Kolkata Knight Riders]] || 30 || {{N/A}}
+|-
+| 245
+! scope="row" | {{sortname|Aman|Khan|Aman Hakim Khan}}
+| {{cr|IND}} || All-rounder || 12 || Uncapped || 30 || [[Punjab Kings]] || 30 || [[Chennai Super Kings]]
+|-
+| 259
+! scope="row" | {{sortname|Divyansh|Joshi}}
+| {{cr|IND}} || All-rounder || {{N/A}} || Uncapped || 30 || [[Mumbai Indians]] || 30 || {{N/A}}
+|-
+| 280
+! scope="row" | {{sortname|Rohan|Rana}}
+| {{cr|IND}} || All-rounder || {{N/A}} || Uncapped || 30 || [[Lucknow Super Giants]] || 30 || {{N/A}}
+|-
+| 287
+! scope="row" | {{sortname|Nahid|Rana}}
+| {{cr|BAN}} || Bowler || {{N/A}} || Capped || 200 || [[Lucknow Super Giants]] || 1500 || {{N/A}}
+|}
+
+== Support staff changes ==
 <!-- only noteworthy staff changes should be included here; not everything needs to be mentioned here -->
 {| class="wikitable sortable plainrowheaders"
 |+ Support staff changes for the 2027 Indian Premier League
 ! scope="col" | Team
 ! scope="col" | Position
-! scope="col" | Outgoing
+! scope="col" | Outgoing<ref>{{Cite web |date=2026-03-18 |title=IPL 2026: Head Coaches And Support Staff Of All 10 Teams {{!}} Check Full List |url=https://www.news18.com/cricket/ipl-2026-head-coaches-and-support-staff-of-all-10-teams-check-full-list-ws-l-9984830.html |access-date=2026-04-05 |work=[[News18]] |language=en}}</ref>
 ! scope="col" | Incoming
 ! scope="col" class="unsortable" | {{Ref.}}
 |-
@@ -1012,15 +1487,41 @@ The ten franchises could retain any number of players from their previous year's
 | Development bowling coach || {{NA}} || {{sortname|Dhawal|Kulkarni}}
 |}
 
-==Withdrawn players==
+== Withdrawn players ==
+The following players were ruled out and/or unavailable for the rest of the season due to either injury or national duties. The franchises were allowed to pick a replacement player from the unsold players at the auction to replace the withdrawn players.<ref>{{Cite journal |title=TATA IPL 2026 |url=https://documents.iplt20.com/bcci/documents/1774265031558_TATA_IPL_2026_Match_Playing_Conditions.pdf |date=10 March 2026 |journal=[[Indian Premier League#Rules and format|Indian Premier League, playing conditions]] |publisher=[[Board of Control for Cricket in India]] |volume=19 |access-date=3 June 2026 }}</ref>{{bsn|date=December 2026}}
 
-==References==
+{| class="wikitable sortable plainrowheaders" style="font-size:85%;"
+|+ Withdrawn players from the 2027 Indian Premier League
+! scope="col" | Player
+! scope="col" | Team
+! scope="col" | Auctioned/retention price
+! scope="col" | Reason
+! scope="col" | Withdrawal<br/>announcement<br/>date
+! scope="col" | Replacement player
+! scope="col" | Replacement player's price<ref>[[#Auction List|2027 IPL Auction List]]</ref>
+! scope="col" | Signing date
+! scope="col" class="unsortable" | {{Ref.}}
+|-
+|}
+
+== References ==
+{{notelist-lg}}
+
+=== Citations ===
 {{reflist}}
 
-<!-- {{2027 Indian Premier League}} -->
+=== General references ===
+* {{Anchor|Retention List}}{{Cite journal |date=2026-11-17 |title=IPL Retained Players 2027 |url=https://www.iplt20.com/cms/files/jot2qw8s50z1/1YiPT45UgZ1olwgjsAjlG4/923c2a85f32a8e6b054a4b553ed98fe0/TATA_IPL_2027_-_Retained_Player_List.pdf |journal=Indian Premier League Retained Players |publisher=[[Board of Control for Cricket in India]] |volume=20 |issue=1}}
+* {{Anchor|Release List}}{{Cite journal |date=2026-11-17 |title=IPL Released Players 2027 |url=https://www.iplt20.com/cms/files/jot2qw8s50z1/3gFAJ4z1USxcXYhaZVl65L/2a463a9c02a5bb7fd12fa3fbe91cc299/TATA_IPL_2027-_Release_Player_List.pdf |journal=Indian Premier League Released Players |publisher=[[Board of Control for Cricket in India]] |volume=20 |issue=1}}
+* {{Anchor|Auction List}}{{Cite journal |date=2026-12-16 |title=IPL Auction List 2027 |url=https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/b633d1609992f6d5e4b1ba340ecf1be2/TATA_IPL_2027_Auction_List_16th_December.pdf |journal=Indian Premier League Auction List |publisher=[[Board of Control for Cricket in India]] |volume=20 |issue=2}}
+
+== External links ==
+* [https://www.iplt20.com/auction/2027 2027 IPL Auction] at [[IPLT20.com]]
+* {{ESPNcricinfo 2|auction|id=ipl-2027-auction-1565567|event=2027 Indian Premier League auction}}
+
+{{2027 Indian Premier League}}
 {{Indian Premier League}}
 {{Portal bar|India|Cricket}}
 
-<!-- [[Category:2027 Indian Premier League|auction]] -->
+[[Category:2027 Indian Premier League|auction]]
 [[Category:Indian Premier League personnel changes]]
-[[Category:2027 Indian Premier League]]

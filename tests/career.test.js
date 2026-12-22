@@ -157,12 +157,12 @@ test('trade ideas: suggestions are deals the other side accepts and that help yo
   activateLeague('ipl');
 });
 
-test('ratings: each league reads on its own scale, and Babar Azam is the PSL\'s top-rated player', () => {
+test('ratings: each league reads on its own scale, and Babar Azam is the PSL\'s top-rated Pakistani', () => {
   const c = fresh();
   activateLeague('psl');
   const P = leaguePlayers(c, 'psl');
-  const top = Object.keys(c.contracts.psl).sort((a, b) => P[b].ovr - P[a].ovr)[0];
-  assert.equal(top, 'babar-azam', `top PSL player is ${P[top].name}`);
+  const top = Object.keys(c.contracts.psl).filter((id) => P[id].country === 'Pakistan').sort((a, b) => P[b].ovr - P[a].ovr)[0];
+  assert.equal(top, 'babar-azam', `top Pakistani in the PSL is ${P[top].name}`);
   assert.equal(P['babar-azam'].bat, Math.round(c.players['babar-azam'].bat + LEAGUES.psl.ratingOffset));
   activateLeague('ipl');
   const I = leaguePlayers(c, 'ipl');
@@ -320,7 +320,7 @@ test('PSL 12: keep up to 7, and a club keeping 7 must release a top-tier player;
   assert.ok(Object.values(c.contracts.psl).filter((x) => x.direct).length >= 6);
   for (const x of directCandidates(c, 'psl', 2028).slice(0, 10)) {
     const p = c.players[x.id];
-    assert.ok((p.intl || p.ovr >= 72) && !c.contracts.psl[x.id] && !c.contracts.ipl[x.id], p.name);
+    assert.ok((p.intl || p.ovr >= 72) && !c.contracts.psl[x.id], p.name);
   }
   activateLeague('ipl');
 });
@@ -335,7 +335,8 @@ test('PSL direct signings still have stars to approach years into a career (2029
   for (const x of list) {
     const p = c.players[x.id];
     assert.ok(!(p.played || []).some((q) => q.lg === 'psl' && q.date[0] >= 2027), `${p.name} played a recent PSL`);
-    assert.ok(!c.contracts.ipl[x.id] && !c.contracts.psl[x.id], `${p.name} is under contract`);
+    assert.ok(!c.contracts.psl[x.id], `${p.name} is under PSL contract`);
+    assert.equal(!!x.poach, !!c.contracts.ipl[x.id], `${p.name}: IPL contract flagged`);
   }
   activateLeague('ipl');
 });
@@ -346,11 +347,11 @@ test('IPL 2027: real retained squads, official purses, and an auction from the r
   assert.equal(teamSquad(c, 'ipl', 'GT').length, 22);
   assert.ok(!c.players['ms-dhoni'] || c.players['ms-dhoni'].retired, 'Dhoni has retired');
   assert.ok(!('ms-dhoni' in c.registers.ipl['2027']));
-  // The BCCI's final list (3 Dec 2026): 282 players, 74 overseas, 25 at ₹2 Cr.
+  // The BCCI's list (3 Dec 2026: 282), with the auction-day additions (Nahid Rana, Taskin Ahmed, ...)
+  // and without the players who took PSL direct deals instead (Hasaranga, Mitchell, Nissanka, ...).
   const reg = c.registers.ipl['2027'];
-  assert.equal(Object.keys(reg).length, 282);
-  assert.equal(Object.keys(reg).filter((id) => c.players[id].country !== 'India').length, 74);
-  assert.equal(Object.values(reg).filter((b) => b === 200).length, 25);
+  assert.equal(Object.keys(reg).length, 279);
+  assert.ok('nahid-rana' in reg && !('wanindu-hasaranga' in reg));
   assert.ok(!('david-warner' in reg), 'not shortlisted');
   // Late changes: Jansen pulled out of the IPL; PBKS and GT swapped Brar and Shedge.
   assert.ok(!teamSquad(c, 'ipl', 'PBKS').includes('marco-jansen'));
@@ -363,5 +364,70 @@ test('IPL 2027: real retained squads, official purses, and an auction from the r
   assert.ok(scn.pool.every((id) => id in c.registers.ipl['2027']), 'only registered players');
   assert.ok(!scn.pool.includes('mustafizur-rahman'));
   c.pending = null;
+  activateLeague('ipl');
+});
+
+test('IPL walkouts: Jansen, Marsh and Livingstone are banned from the IPL for good; PSL direct deals keep players out of the IPL', () => {
+  const c = fresh();
+  for (const id of ['marco-jansen', 'mitchell-marsh', 'liam-livingstone']) {
+    assert.ok(c.players[id].bans?.ipl, `${id} banned`);
+    assert.ok(!c.contracts.ipl[id] && !(id in c.registers.ipl['2027']), `${id} not in the IPL`);
+    assert.ok(!eligible(c, 'ipl', id), `${id} can't sign`);
+  }
+  c.date = [2030, 11, 1];
+  assert.ok(!eligible(c, 'ipl', 'mitchell-marsh'), 'still banned years later');
+  // The real PSL 12 direct deals: Marsh at Hyderabad to 2029; Hasaranga and the others out of the IPL auction.
+  assert.equal(c.contracts.psl['mitchell-marsh'].team, 'HK');
+  assert.equal(c.contracts.psl['mitchell-marsh'].until, 2029);
+  for (const id of ['wanindu-hasaranga', 'daryl-mitchell', 'jake-fraser-mcgurk', 'pathum-nissanka', 'kusal-mendis', 'michael-bracewell']) {
+    assert.ok(c.contracts.psl[id]?.direct, `${id} on a PSL direct deal`);
+    assert.ok(!(id in c.registers.ipl['2027']) && !eligible(c, 'ipl', id), `${id} not in the IPL auction`);
+  }
+});
+
+test('PSL 2027: Brook, Jansen and Head are not available (they are for later editions)', () => {
+  const c = fresh();
+  for (const id of ['harry-brook', 'marco-jansen', 'travis-head']) {
+    assert.ok(!eligible(c, 'psl', id, { ignoreClash: true }), `${id} out of PSL 2027`);
+    assert.ok(!leaguePlayers(c, 'psl')[id], `${id} not in the PSL pool`);
+  }
+  c.date = [2027, 10, 1];   // building PSL 2028
+  assert.ok(eligible(c, 'psl', 'harry-brook'), 'Brook can be signed for 2028');
+  activateLeague('ipl');
+});
+
+test('PSL direct signings: up to three a club, stars under IPL contract can be poached (and are banned)', async () => {
+  const { directCandidates, signDirect, finishDirect, directSignedBy } = await import('../js/engine/career.js');
+  assert.equal(LEAGUES.psl.directSignings.perTeam, 3);
+  const c = fresh();
+  const list = directCandidates(c, 'psl', 2028);
+  const poach = list.find((x) => x.poach);
+  assert.ok(poach, 'an IPL-contracted star is on the list');
+  assert.ok(list.slice(0, 5).some((x) => c.players[x.id].ovr >= 78), 'big names at the top');
+  signDirect(c, 'psl', 'MS', poach, 2028);
+  assert.ok(!c.contracts.ipl[poach.id] && c.players[poach.id].bans.ipl, 'walked out and banned');
+  assert.ok(c.contracts.psl[poach.id].direct);
+  finishDirect(c, { lg: 'psl', year: 2028, done: false });
+  for (const t of c.teams.psl) assert.ok(directSignedBy(c, 'psl', t.id, 2028).length <= 3, t.id);
+  activateLeague('ipl');
+});
+
+test('PSL direct deals sit outside retentions and the cap, survive the auction, and end on time', async () => {
+  const { beginRetain, leagueWorld } = await import('../js/engine/career.js');
+  const c = fresh();
+  let guard = 0;
+  while (guard++ < 40) {
+    const ev = nextEvent(c);
+    runEvent(c, ev);
+    if (ev.kind === 'auction' && ev.lg === 'psl') break;
+  }
+  const k = c.contracts.psl['mitchell-marsh'];
+  assert.ok(k && k.direct && k.team === 'HK' && k.until === 2029, 'Marsh still on his direct deal after retentions and the auction');
+  activateLeague('psl');
+  assert.equal(leagueWorld(c, 'psl', 2027).players['mitchell-marsh'].price, 0, 'his fee is outside the cap');
+  // One-season deals end at the next retentions.
+  const r = beginRetain(c, { lg: 'psl', year: 2028 });
+  assert.ok(!c.contracts.psl['wanindu-hasaranga']?.direct, 'Hasaranga\'s one-season deal is over');
+  assert.ok(c.contracts.psl['mitchell-marsh']?.direct && !r.world.players['mitchell-marsh'], 'Marsh is not part of the retention decision');
   activateLeague('ipl');
 });

@@ -12,7 +12,7 @@ const choice = { game: 'career', scenario: 'ipl-2026', team: null, mode: 'full',
 
 const LEAGUE_TEXT = {
   ipl: '10 teams · 25-man squads, 8 overseas · two impact players · auction every December, mega every third year.',
-  psl: '8 teams · 16 to 20 players, up to 7 overseas · PSL 12 rules: keep up to 7 (keep all 7 and one top-tier player must go), one direct signing, only 4 kept in a reset year (2028, 2031, ...).',
+  psl: '8 teams · 16 to 20 players, up to 7 overseas · PSL 12 rules: keep up to 7 (keep all 7 and one top-tier player must go), up to three direct signings, only 4 kept in a reset year (2028, 2031, ...).',
   sa20: '6 teams · 17 to 19 players, 7 overseas · January season · keep up to 8, only 4 in a reset year (2030, 2033, ...).',
   hundred: '8 teams · 100-ball matches, 3 overseas in the XI · keep up to 8, only 4 in a reset year (2029, 2032, ...).',
 };

@@ -16,7 +16,8 @@ import json, math, os, re, sys, time, urllib.parse, urllib.request, hashlib
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, 'tools', 'raw', 'leagues')
 OUT = os.path.join(ROOT, 'data', 'career')
-TODAY = (2026, 12, 7)
+# The world as it stood on the eve of the IPL 2027 auction (16 Dec), so a career opens with it.
+TODAY = (2026, 12, 15)
 UA = 'Mozilla/5.0 ipl-auction-sim data builder (local)'
 
 PAGES = {
@@ -115,6 +116,14 @@ def http(url):
         return subprocess.run(['curl', '-sfL', '-A', UA, url], check=True, capture_output=True).stdout.decode('utf-8')
 
 
+def section(s, name):
+    """Where a wiki heading starts, written either '==Name==' or '== Name =='."""
+    m = re.search(r'^==+\s*' + re.escape(name) + r'\s*==+\s*$', s, re.M)
+    if not m:
+        raise ValueError('no section ' + name)
+    return m.start()
+
+
 def raw_page(key):
     return open(os.path.join(RAW, PAGES[key].replace(' ', '_').replace("'", '_') + '.wiki')).read()
 
@@ -202,16 +211,32 @@ IPL_TEAM_IDS = {'Chennai Super Kings': 'CSK', 'Mumbai Indians': 'MI', 'Royal Cha
 # Remaining purses before the 2027 auction (iplt20.com, Nov 2026), in lakh.
 IPL27_PURSE = {'CSK': 2805, 'DC': 3950, 'GT': 875, 'KKR': 4165, 'LSG': 4745, 'MI': 3025, 'PBKS': 1860, 'RR': 2705, 'RCB': 1415, 'SRH': 4015}
 IPL27_RETIRED = {'ajinkyarahane', 'msdhoni'}
+# Walked out on IPL contracts for 2027 (Jansen retired from the IPL; Marsh and Livingstone left for PSL
+# deals). The BCCI banned all three from the IPL for life (16 Dec 2026).
+IPL_BANNED = {'marcojansen', 'mitchellmarsh', 'liamlivingstone'}
+# Not available to the PSL in 2027: Brook (no ECB NoC; turned down Multan Sultans), Jansen (chose
+# South Africa duty over franchise cricket in that window), Travis Head (stayed with the IPL; turned down
+# Multan Sultans' three-season offer).
+PSL_UNAVAILABLE = {'harrybrook': 2027, 'marcojansen': 2027, 'travishead': 2027}
+# Added to the IPL 2027 auction list on auction day (the BCCI's revised list of 296): name, code, base, role.
+IPL27_LATE = [('Nahid Rana', 'BAN', 200, 'BOWL'), ('Taskin Ahmed', 'BAN', 200, 'BOWL'), ('Towhid Hridoy', 'BAN', 100, 'BAT'),
+              ('Hasan Mahmud', 'BAN', 100, 'BOWL'), ('Aryaman Singh Dhaliwal', 'IND', 30, 'AR')]
+# PSL 12 direct deals that run past 2027 (Cricinfo, Dawn, Dec 2026): last PSL season covered.
+PSL27_DIRECT_UNTIL = {'mitchellmarsh': 2029, 'pathumnissanka': 2029, 'kusalmendis': 2029, 'liamlivingstone': 2028,
+                      'darylmitchell': 2028, 'jonnybairstow': 2028}
+USD_PKR = 277.2   # PSL 12: the PKR 505m cap was restated as USD 1.822m
 # Released players reported as NOT on the 2027 register.
 IPL27_NOT_REGISTERED = {'mustafizurrahman', 'shakibalhasan'}
 CODE_COUNTRY = {'IND': 'India', 'ENG': 'England', 'AUS': 'Australia', 'NZ': 'New Zealand', 'SA': 'South Africa', 'WI': 'West Indies',
-                'SL': 'Sri Lanka', 'AFG': 'Afghanistan', 'BAN': 'Bangladesh', 'ZIM': 'Zimbabwe', 'NAM': 'Namibia', 'PAK': 'Pakistan', 'USA': 'United States'}
+                'SL': 'Sri Lanka', 'AFG': 'Afghanistan', 'BAN': 'Bangladesh', 'ZIM': 'Zimbabwe', 'NAM': 'Namibia', 'PAK': 'Pakistan', 'USA': 'United States',
+                'NZL': 'New Zealand', 'SRI': 'Sri Lanka', 'WIN': 'West Indies', 'Zimbabwe': 'Zimbabwe', 'Pakistan': 'Pakistan',
+                'England': 'England', 'New Zealand': 'New Zealand'}
 
 
 def parse_ipl27_retained():
     """Each team's retained players for IPL 2027 with salaries (lakh), from the personnel-changes page."""
     s = raw_page('ipl27')
-    block = s[s.index('==Player retention=='):s.index('==Auction==')]
+    block = s[section(s, 'Player retention'):section(s, 'Auction')]
     out = {}
     for tbl in block.split('{| class')[1:]:
         cap = re.search(r'\|\+[^\n]*\[\[([^|\]]+)', tbl)
@@ -246,18 +271,34 @@ def parse_ipl27_register():
 
 
 def parse_psl27_direct():
-    """PSL 12 direct signings (Oct-Nov 2026): one marquee player per franchise, fee in PKR lakh."""
+    """PSL 12 direct signings (two windows, Oct-Dec 2026): up to three per franchise; fee in PKR lakh a season."""
     s = raw_page('psl27-signings')
-    sec = s[s.index('==Direct signings=='):s.index('==Retentions==')]
+    sec = s[section(s, 'Direct signings'):section(s, 'Retentions')]
     out = []
-    for row in re.split(r'\n\|-', sec):
-        m = LINK.search(row)
-        fee = re.search(r'\{\{PKR\|([\d.]+) million\}\}', row)
-        team = re.findall(r'\[\[([^|\]]+)\]\]', row)
-        if m and fee and team:
-            tid = team_lookup('psl').get(team[-1])
-            if tid and m.group(1) not in team_lookup('psl'):
-                out.append(dict(team=tid, name=(m.group(2) or m.group(1)).strip(), title=m.group(1).strip(), flag=None, fee=round(float(fee.group(1)) * 10)))
+    for row in re.split(r'\n\|-', sec)[1:]:
+        cells = [c.strip() for c in re.split(r'\|\|', row.strip().lstrip('|'))]
+        if not cells or '[[' not in cells[0]:
+            continue
+        tid = team_lookup('psl').get(LINK.search(cells[0]).group(1))
+        if not tid:
+            continue
+        for k in range(1, len(cells), 2):
+            m = LINK.search(cells[k])
+            if not m:
+                continue
+            flag = re.search(r'\{\{flag ?icon\|([^}]+)\}\}', cells[k], re.I)
+            country = CODE_COUNTRY.get(flag.group(1).strip()) if flag else None
+            if country == 'Pakistan':
+                continue            # a local player kept as a "direct" signing: already in the squad
+            money = cells[k + 1] if k + 1 < len(cells) else ''
+            usd = re.search(r'USD\|([\d,]+)|US ?\$ ?([\d.,]+) ?(million)?', money)
+            fee = None
+            if usd:
+                v = float((usd.group(1) or usd.group(2)).replace(',', '')) * (1e6 if usd.group(3) else 1)
+                fee = round(v * USD_PKR / 1e5)
+            name = (m.group(2) or m.group(1)).strip()
+            out.append(dict(team=tid, name=name, title=m.group(1).strip(), flag=country, fee=fee,
+                            until=PSL27_DIRECT_UNTIL.get(norm(name), 2027)))
     return out
 
 
@@ -844,21 +885,47 @@ def main():
             contracts['ipl'][tid].append({'id': p['id'], 'price': e['price']})
     squad26 = [pid for t in teams26 for pid in t['retained']] + [pid for pid, a in actual.items() if a.get('team')]
     register = {}
+    register27 = register27 + [dict(name=n, title=n, flag=CODE_COUNTRY[c], base=b, role=r) for n, c, b, r in IPL27_LATE]
     for e in register27:
         p = resolve(e, 'ipl', {})
         players[p['id']] = p
         if p['id'] not in retained_ids:
             register[p['id']] = e['base']
-    # The pool is exactly the BCCI's shortlist: released players who aren't on it sit the auction out.
+    # The pool is exactly the BCCI's list: released players who aren't on it sit the auction out.
+    # Banned players are out of the IPL for good.
+    for pid, p in players.items():
+        if norm(p['name']) in IPL_BANNED:
+            p.setdefault('bans', {})['ipl'] = True
+            register.pop(pid, None)
+            for cs in contracts['ipl'].values():
+                cs[:] = [c for c in cs if c['id'] != pid]
     retired = sorted(pid for pid in squad26 if norm(ipl_players[pid]['name']) in IPL27_RETIRED)
 
     # PSL 12 direct signings join their franchises.
+    # A player already in a squad (Raza, Bracewell, Hardie) is re-signed on his direct deal; anyone else
+    # joins. Players on PSL direct deals left the IPL auction (the seasons clash).
     for d in direct27:
         p = resolve(d, 'psl', {})
         p.setdefault('status', {})['psl'] = 'overseas' if p['country'] != 'Pakistan' else 'local'
         players[p['id']] = p
-        if not any(c['id'] == p['id'] for cs in contracts['psl'].values() for c in cs):
-            contracts['psl'].setdefault(d['team'], []).append({'id': p['id'], 'price': d['fee'], 'direct': True})
+        old = None
+        for tid, cs in contracts['psl'].items():
+            for c in cs:
+                if c['id'] == p['id']:
+                    old = c
+                    if tid != d['team']:
+                        cs.remove(c); old = None
+                    break
+        fee = d['fee'] or (old and old['price']) or 600
+        k = {'id': p['id'], 'price': fee, 'direct': True, 'until': d['until']}
+        if old:
+            old.update(k)
+        else:
+            contracts['psl'].setdefault(d['team'], []).append(k)
+        register.pop(p['id'], None)
+    for pid, p in players.items():
+        if norm(p['name']) in PSL_UNAVAILABLE:
+            p['unavailable'] = {'psl': PSL_UNAVAILABLE[norm(p['name'])]}
 
     # Coaches
     coaches = {}

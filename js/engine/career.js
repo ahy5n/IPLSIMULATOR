@@ -64,7 +64,7 @@ export function createCareer(data, { league, team, mode = 'offers', difficulty =
       for (const r of rows) {
         // A player can't be under IPL and PSL contract at once (the seasons clash): the IPL deal stands.
         if (lg === 'psl' && Object.values(data.contracts.ipl).some((rs) => rs.some((x) => x.id === r.id))) continue;
-        contracts[lg][r.id] = { team: tid, price: Math.max(LEAGUES[lg].minPrice, Math.round((r.price ?? 0) / rate)), since: r.direct ? 2027 : 2026, ...(r.direct ? { direct: true } : {}) };
+        contracts[lg][r.id] = { team: tid, price: Math.max(LEAGUES[lg].minPrice, Math.round((r.price ?? 0) / rate)), since: r.direct ? 2027 : 2026, ...(r.direct ? { direct: true, until: r.until ?? 2027 } : {}) };
       }
     }
   }
@@ -125,6 +125,13 @@ export function refreshPlayerFacts(career, data) {
     for (const f of ['pos', 'bs', 'br', 'status', 'country', 'role', 'bt', 'bowlType', 'name', 'intl']) {
       if (d[f] !== undefined && JSON.stringify(p[f]) !== JSON.stringify(d[f])) { p[f] = d[f]; n++; }
     }
+    // Real-world bans and absences reach saved careers too (bans only ever add); a banned player's
+    // contract in that league ends.
+    for (const lg of Object.keys(d.bans || {})) {
+      if (!p.bans?.[lg]) { p.bans = { ...(p.bans || {}), [lg]: true }; n++; }
+      if (career.contracts[lg]?.[d.id]) { delete career.contracts[lg][d.id]; n++; }
+    }
+    if (d.unavailable && JSON.stringify(p.unavailable) !== JSON.stringify(d.unavailable)) { p.unavailable = d.unavailable; n++; }
   }
   return n;
 }
@@ -186,30 +193,38 @@ const inbox = (career, item) => { career.inbox.unshift({ id: `m${career.nextId++
 // Can this player sign in this league now? Pakistani players are not picked in the IPL, the BCCI does
 // not release Indian players for overseas leagues, and the IPL and PSL seasons overlap, so nobody holds
 // both contracts.
-export function eligible(career, lg, id) {
+export function eligible(career, lg, id, { ignoreClash = false } = {}) {
   const p = career.players[id];
   if (!p || p.retired) return false;
   if (lg !== 'ipl' && p.country === 'India') return false;
   if (lg === 'ipl' && p.country === 'Pakistan') return false;
-  if (lg === 'psl' && career.contracts.ipl[id]) return false;
+  // Banned for life (walked out on an IPL contract), or not available for this edition (no NoC, etc.).
+  if (p.bans?.[lg]) return false;
+  if (p.unavailable?.[lg] && p.unavailable[lg] >= editionYear(career)) return false;
+  if (lg === 'psl' && career.contracts.ipl[id] && !ignoreClash) return false;
+  // A PSL direct deal is a commitment for the season, which clashes with the IPL's.
+  if (lg === 'ipl' && career.contracts.psl?.[id]?.direct) return false;
   return true;
 }
 
+// The edition being put together: from June the off-season is building next year's.
+export function editionYear(career) { return career.date[1] >= 6 ? career.date[0] + 1 : career.date[0]; }
+
 // The players one league sees: copies with `team`, `price` and `overseas` from this league's point of view.
 // Players who can't sign here (and aren't already here) are left out.
-export function leaguePlayers(career, lg) {
+export function leaguePlayers(career, lg, opts = {}) {
   const L = LEAGUES[lg];
   const out = {};
   for (const [id, p] of Object.entries(career.players)) {
     const c = career.contracts[lg][id];
-    if (!c && !eligible(career, lg, id)) continue;
+    if (!c && !eligible(career, lg, id, opts)) continue;
     // Overseas as the league registers him (from the squad lists: UK passport holders are local in The
     // Hundred, Pakistani-origin players can be local in the PSL); otherwise by country.
     const overseas = p.status?.[lg] ? p.status[lg] === 'overseas' : !L.homes.includes(p.country);
     // Ratings on this league's scale (see league.js).
     const off = L.ratingOffset || 0;
     const bat = Math.min(99, Math.round(p.bat + off)), bowl = Math.min(99, Math.round(p.bowl + off));
-    out[id] = { ...p, bat, bowl, ovr: off ? D.overall(p.role, bat, bowl) : p.ovr, overseas, team: c ? c.team : null, price: c ? c.price : null, releasedBy: p.releasedBy?.[lg] || null };
+    out[id] = { ...p, bat, bowl, ovr: off ? D.overall(p.role, bat, bowl) : p.ovr, overseas, team: c ? c.team : null, price: c ? (c.direct ? 0 : c.price) : null, fee: c ? c.price : null, direct: !!c?.direct, releasedBy: p.releasedBy?.[lg] || null };
   }
   return out;
 }
@@ -252,7 +267,9 @@ function commitWorld(career, lg, w, year) {
   const C = career.contracts[lg];
   for (const [id, p] of Object.entries(w.players)) {
     const before = C[id];
-    if (p.team) {
+    if (p.team && before?.direct && before.team === p.team) {
+      continue;   // a direct deal stands as signed (its fee sits outside the cap, which is why price reads 0)
+    } else if (p.team) {
       C[id] = { team: p.team, price: p.price ?? before?.price ?? LEAGUES[lg].minPrice, since: before && before.team === p.team ? before.since : year };
     } else if (before) {
       delete C[id];
@@ -266,7 +283,16 @@ function commitWorld(career, lg, w, year) {
 // Returns { world, base, kind, suggested } for the retention screen (or the AI).
 export function beginRetain(career, ev) {
   activateLeague(ev.lg);
+  // Direct deals that have run their course end: the player goes back into the pool.
+  for (const [id, k] of Object.entries(career.contracts[ev.lg])) {
+    if (k.direct && (k.until ?? k.since) < ev.year) {
+      delete career.contracts[ev.lg][id];
+      career.players[id].releasedBy = { ...(career.players[id].releasedBy || {}), [ev.lg]: k.team };
+    }
+  }
   const w = leagueWorld(career, ev.lg, ev.year);
+  // Players on current direct deals aren't part of the retention decision (and don't use a slot).
+  for (const [id, k] of Object.entries(career.contracts[ev.lg])) if (k.direct) delete w.players[id];
   return { world: w, base: leagueBase(career, ev.lg), kind: D.nextKind(w) };
 }
 
@@ -343,6 +369,7 @@ export function finishAuction(career, ev, state) {
     const fee = Object.fromEntries(t.bought.map((b) => [b.id, b.price]));
     for (const id of t.squad) {
       const before = C[id];
+      if (before?.direct && before.team === t.id) continue;   // direct deals stand as signed
       C[id] = { team: t.id, price: fee[id] ?? before?.price ?? LEAGUES[ev.lg].minPrice, since: before && before.team === t.id ? before.since : ev.year };
     }
   }
@@ -934,66 +961,101 @@ function aiOfferTo(career, lg, state, scn, me, b, rng) {
 }
 
 // ---------- direct signings (PSL) ----------
-// Each club may sign one marquee overseas player outside the auction, as long as he hasn't played either
-// of the last two editions. Fees run PKR 55m-92m (the 2027 signings); big names who expect an IPL deal
-// are harder to persuade. Returns candidates sorted best first: { id, fee, interest 0..1 }.
+// PSL 12 rules: each club may sign up to three marquee overseas players outside the auction (two
+// windows in 2026; the later signings with PCB help and no cap), as long as they haven't played either
+// of the last two editions. Fees sit outside the auction cap. Returns candidates sorted best first:
+// { id, fee, interest 0..1, years, poach: IPL club he would walk out on, or null }.
 export function directCandidates(career, lg, year) {
   const rule = LEAGUES[lg].directSignings;
   if (!rule) return [];
   activateLeague(lg);
-  const P = leaguePlayers(career, lg);
+  const clash = LEAGUES[lg].clashesWith;
+  // Players under contract in the clashing league can be approached too: signing means walking out
+  // on that deal (and, as Marsh, Livingstone and Jansen found in 2026, a lifetime IPL ban).
+  const P = leaguePlayers(career, lg, { ignoreClash: true });
   const out = [];
   for (const [id, p] of Object.entries(P)) {
     const cp = career.players[id];
-    // Marquee means an established international: capped, or (for players who emerged during the
-    // career) good enough that he would be. Under contract in a league that clashes, he can't come.
-    const clash = LEAGUES[lg].clashesWith;
     if (p.team || !p.overseas || p.retired || (p.age ?? 30) > 37 || p.ovr < rule.minRating) continue;
+    // Marquee means an established international: capped, or (for players who emerged during the
+    // career) good enough that he would be.
     if (!cp.intl && cp.ovr < 72) continue;
-    if (clash && career.contracts[clash]?.[id]) continue;
     // Not in either of the last two editions (the PSL season sits in March-May of its year).
     if ((cp.played || []).some((x) => x.lg === lg && x.date[0] >= year - 2)) continue;
-    // Base underlying rating (IPL scale) decides how keen he is: the best expect IPL money.
+    const held = clash ? career.contracts[clash]?.[id] : null;
+    // Base underlying rating (IPL scale) decides how keen he is: the best expect IPL money, and
+    // walking out on a contract is a big step.
     const under = cp.ovr;
     const roll = (hash32(`direct:${id}:${year}`) % 1000) / 1000;
-    const interest = Math.max(0.1, Math.min(0.95, (under >= 84 ? 0.35 : under >= 79 ? 0.6 : 0.85) + (roll - 0.5) * 0.3));
-    const fee = Math.round(Math.max(1350, Math.min(2300, marketValue({ ...p, base: 30 }) * 0.45)) / 5) * 5;
-    out.push({ id, fee, interest });
+    let interest = (under >= 84 ? 0.5 : under >= 79 ? 0.7 : 0.85) + (roll - 0.5) * 0.3;
+    if (held) interest *= 0.45;
+    interest = Math.max(0.08, Math.min(0.95, interest));
+    // Fees: the first window's marquee deals ran PKR 55-92m; stars in the second window got far more
+    // (Marsh USD 2.8m a season). Direct fees sit outside the auction cap.
+    let fee = 1350 * Math.pow(1.12, Math.max(0, p.ovr - rule.minRating));
+    if (held) fee = Math.max(fee * 1.4, held.price * 3);
+    // Marsh's USD 2.8m a season is the record: nobody gets more.
+    fee = Math.round(Math.min(19000, fee) / 50) * 50;
+    // Stars sign for longer.
+    const years = p.ovr >= 86 ? 3 : p.ovr >= 82 ? 2 : 1;
+    out.push({ id, fee, interest, years, poach: held ? held.team : null });
   }
   return out.sort((a, b) => P[b.id].ovr - P[a.id].ovr);
 }
 
 export function interestLabel(x) { return x >= 0.75 ? 'Keen' : x >= 0.5 ? 'Open to it' : x >= 0.3 ? 'Needs convincing' : 'Unlikely'; }
 
-// Approach a candidate for your club. Returns { signed, name }.
+export const DIRECT_TRIES = 5;
+export function directSignedBy(career, lg, teamId, year) {
+  return Object.entries(career.contracts[lg]).filter(([, k]) => k.team === teamId && k.direct && k.since === year).map(([id]) => id);
+}
+
+// Approach a candidate for your club. Returns { signed, name, fee }.
 export function approachDirect(career, ev, id) {
   const lg = ev.lg, me = career.coaches[USER].jobs[lg];
+  if (directSignedBy(career, lg, me, ev.year).length >= LEAGUES[lg].directSignings.perTeam) throw new Error('You have used all your direct signings');
   const tries = (career.pending?.directTries ?? 0) + 1;
+  if (tries > DIRECT_TRIES) throw new Error('No approaches left');
   if (career.pending) career.pending.directTries = tries;
   const c = directCandidates(career, lg, ev.year).find((x) => x.id === id);
   if (!c) throw new Error('He is no longer available');
   const signed = withRng(career, (rng) => rng.next() < c.interest);
   if (signed) signDirect(career, lg, me, c, ev.year);
-  return { signed, name: career.players[id].name, fee: c.fee };
+  return { signed, name: career.players[id].name, fee: c.fee, poach: c.poach };
 }
 
-function signDirect(career, lg, teamId, c, year) {
-  career.contracts[lg][c.id] = { team: teamId, price: c.fee, since: year, direct: true };
-  career.players[c.id].tenure[lg] = { team: teamId, seasons: 0 };
+export function signDirect(career, lg, teamId, c, year) {
+  const p = career.players[c.id];
+  const clash = LEAGUES[lg].clashesWith;
+  const held = clash ? career.contracts[clash]?.[c.id] : null;
+  if (held) {
+    // He walks out on his IPL deal: the BCCI bans him for life.
+    delete career.contracts[clash][c.id];
+    p.bans = { ...(p.bans || {}), [clash]: true };
+    for (const reg of Object.values(career.registers?.[clash] || {})) delete reg[c.id];
+    const club = career.teams[clash].find((t) => t.id === held.team);
+    news(career, { lg: clash, text: `${p.name} quits ${club.name} and the ${LEAGUES[clash].short} for the ${LEAGUES[lg].short}. The board bans him for life.` });
+  }
+  career.contracts[lg][c.id] = { team: teamId, price: c.fee, since: year, direct: true, until: year + (c.years || 1) - 1 };
+  p.tenure[lg] = { team: teamId, seasons: 0 };
   const team = career.teams[lg].find((t) => t.id === teamId);
-  news(career, { lg, text: `${team.name} sign ${career.players[c.id].name} as their direct signing.` });
+  news(career, { lg, text: `${team.name} sign ${p.name} as a direct signing (${c.years || 1} season${(c.years || 1) > 1 ? 's' : ''}).` });
 }
 
-// The window closes: AI clubs that haven't signed anyone try for the best players who'll come.
+// AI clubs use their direct signings when the window closes: most take one, the ambitious go for
+// two or three. They rarely talk players out of IPL contracts.
 export function finishDirect(career, ev) {
-  const lg = ev.lg;
+  const lg = ev.lg, per = LEAGUES[lg].directSignings.perTeam;
   withRng(career, (rng) => {
     for (const t of rng.shuffle(career.teams[lg])) {
       if (coachOf(career, lg, t.id)?.user) continue;
-      if (Object.values(career.contracts[lg]).some((c) => c.team === t.id && c.direct && c.since === ev.year)) continue;
-      if (rng.next() < 0.15) continue;   // some clubs pass (Hyderabad did in 2027)
-      for (const c of directCandidates(career, lg, ev.year).slice(0, 12)) {
-        if (rng.next() < c.interest) { signDirect(career, lg, t.id, c, ev.year); break; }
+      for (let k = directSignedBy(career, lg, t.id, ev.year).length; k < per; k++) {
+        if (rng.next() < [0.15, 0.5, 0.7][k]) break;     // some clubs pass (Hyderabad did in the first 2027 window)
+        let signed = false;
+        for (const c of directCandidates(career, lg, ev.year).slice(0, 14)) {
+          if (rng.next() < c.interest * (c.poach ? 0.35 : 1)) { signDirect(career, lg, t.id, c, ev.year); signed = true; break; }
+        }
+        if (!signed) break;
       }
     }
   });
